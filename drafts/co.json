@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-28T22:58:27+00:00",
- "today": "2026-11-28",
+ "asOf": "2026-11-29T14:32:11+00:00",
+ "today": "2026-11-29",
  "sources": [
   {
    "id": "minambiente",
@@ -697,17 +697,6 @@
    "published": "2026-09-25",
    "from": "2026-09-28",
    "until": "2026-09-30",
-   "firstSeen": "2026-10-10"
-  },
-  {
-   "id": "a621b6ab211a",
-   "src": "minenergia",
-   "entity": "MinEnergía",
-   "kind": "resolución",
-   "title": "proyecto de resolución \"Por la cual se declara el cese del Racionamiento Programado de Gas Natural declarado mediante Resolución 40524 del 25 de septiembre de 2026",
-   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/declarar-el-cese-del-racionamiento-programado-de-gas-natural-declarado-mediante-resolucion-40524-del-25-de-septiembre-de-2026/",
-   "from": "2026-09-29",
-   "until": "2026-09-29",
    "firstSeen": "2026-10-10"
   }
  ]
