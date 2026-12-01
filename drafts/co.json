@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T17:21:48+00:00",
- "today": "2026-11-30",
+ "asOf": "2026-12-01T07:54:39+00:00",
+ "today": "2026-12-01",
  "sources": [
   {
    "id": "minambiente",
@@ -69,10 +69,10 @@
    "id": "dian",
    "entity": "DIAN",
    "url": "https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx",
-   "ok": false,
-   "n": 0,
-   "dated": 0,
-   "error": "La página no trajo proyectos (¿cambió el formato?)"
+   "ok": true,
+   "n": 31,
+   "dated": 31,
+   "error": null
   },
   {
    "id": "dnp",
@@ -673,18 +673,6 @@
    "published": "2026-09-17",
    "from": "2026-09-18",
    "until": "2026-10-02",
-   "firstSeen": "2026-10-10"
-  },
-  {
-   "id": "fe3dae173f6a",
-   "src": "mincit-dec",
-   "entity": "MinCIT",
-   "kind": "decreto",
-   "title": "Proyecto de Decreto, \"por el cual se modifica y adiciona el Decreto 1074 de 2015 en materia de mecanismos de votación para las elecciones de las juntas directivas de las cámaras de comercio y se dictan otras disposiciones",
-   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/16-09-2026-pd-mecanismos-votacion-elecciones-junta.aspx",
-   "published": "2026-09-16",
-   "from": "2026-09-17",
-   "until": "2026-10-01",
    "firstSeen": "2026-10-10"
   }
  ]
