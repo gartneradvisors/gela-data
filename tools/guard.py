@@ -21,7 +21,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ALLOWED = re.compile(r'^(dane/|drafts/|arancel/|\.github/|\.githooks/|tools/|README\.md$|\.gitignore$)')
+ALLOWED = re.compile(r'^(dane/|drafts/|arancel/|fondos/|\.github/|\.githooks/|tools/|README\.md$|\.gitignore$)')
 BAD_NAME = re.compile(r'(^|/)(data(\.backup[^/]*)?\.json|.*\.backup.*|\.env.*|.*\.(sqlite3?|db|pem|key|p12|pfx|keychain)|id_rsa.*|credentials.*|secrets?\..*|token.*)$', re.I)
 SECRETS = [
     (r'sk-ant-[A-Za-z0-9_-]{10,}', 'clave de Anthropic'),
