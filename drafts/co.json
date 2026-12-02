@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-01T07:54:39+00:00",
- "today": "2026-12-01",
+ "asOf": "2026-12-02T14:36:36+00:00",
+ "today": "2026-12-02",
  "sources": [
   {
    "id": "minambiente",
@@ -24,18 +24,17 @@
    "id": "minhacienda",
    "entity": "MinHacienda",
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-decretos",
-   "ok": true,
-   "n": 8,
-   "dated": 7,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.minhacienda.gov.co/normativa/proyectos-de-decretos\nCall log:\n  - navigating to \"https://www.minhacienda.gov.co/normativa/proyectos-de-decretos\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "mincit-dec",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026",
    "ok": true,
-   "n": 42,
-   "dated": 42,
+   "n": 43,
+   "dated": 43,
    "error": null
   },
   {
@@ -89,7 +88,7 @@
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026",
    "ok": false,
    "n": 0,
-   "error": "La página bloqueó la lectura (anti-bots); se reintenta en la próxima corrida"
+   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026\nCall log:\n  - navigating to \"https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026\", waiting until \"domcontentloaded\"\n"
   }
  ],
  "items": [
@@ -122,6 +121,18 @@
    "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD%2BMJ_Meddas_aduaneras_terremoto_110826.pdf/8f2eaecf-9089-44d6-0943-ab125a099d5b?t=1786469011230",
    "published": "2026-08-11",
    "firstSeen": "2026-11-03"
+  },
+  {
+   "id": "1d317a4c1e1e",
+   "src": "mincit-dec",
+   "entity": "MinCIT",
+   "kind": "decreto",
+   "title": "Proyecto de Decreto, \"por el cual se reglamenta el Decreto Legislativo 1413 de 2026, que adoptó medidas excepcionales para incentivar la inversión privada con el propósito de mitigar los efectos de la emergencia ocasionada por el sismo del 10 de agosto de 2026",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/01-12-2026-pd-reglamenta-decreto-legislativo-1413.aspx",
+   "published": "2026-12-01",
+   "from": "2026-12-02",
+   "until": "2026-12-16",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "a8f747a76d5f",
@@ -661,18 +672,6 @@
    "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/por-la-cual-se-expide-el-codigo-de-seguridad-del-gas-licuado-de-petroleo-glp/",
    "from": "2026-09-03",
    "until": "2026-10-03",
-   "firstSeen": "2026-10-10"
-  },
-  {
-   "id": "854d40b1df41",
-   "src": "mincit-dec",
-   "entity": "MinCIT",
-   "kind": "decreto",
-   "title": "Proyecto de Decreto, \"por el cual se reglamentan los artículos 7, 8, 9 y 17 de la Ley 2437 de 2024 en relación con los procedimientos de recuperación empresarial (PRES), se sustituyen los títulos del Capítulo 10 y de la Sección 4, se adiciona la Sección 5 al Capítulo 10 del Título 2 de la Parte 2 del Libro 2 del Decreto 1074 de 2015, Único Reglamentario del Sector Comercio, Industria y Turismo, y ",
-   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/17-09-2026-pd-procedimientos-de-recuperacion-empre.aspx",
-   "published": "2026-09-17",
-   "from": "2026-09-18",
-   "until": "2026-10-02",
    "firstSeen": "2026-10-10"
   }
  ]
