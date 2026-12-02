@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: 'Solo estas fuentes (sedia, ted, watch; vacío = todas)'
+        description: 'Solo estas fuentes (sedia, ted, ungm, worldbank, secop, reliefweb, watch; vacío = todas)'
         type: string
         default: ''
 
@@ -30,6 +30,9 @@ jobs:
       - name: Dependencias
         run: pip install beautifulsoup4 lxml requests
       - name: Leer las fuentes
+        env:
+          # Opcional: appname aprobado de ReliefWeb (sin él, esa fuente se salta)
+          RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
         run: python fondos/update.py ${{ inputs.only && format('--only {0}', inputs.only) || '' }}
       - name: Guardar si cambió
         if: always()

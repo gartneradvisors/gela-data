@@ -9,15 +9,20 @@ y para la página de fondos del portal:
      de acción exterior (EuropeAid).
   2. Licitaciones de servicios de consultoría, estudios, medio ambiente e I+D en
      TED (API v3, pública): sirven sobre todo a consultoras.
-  3. Páginas oficiales vigiladas (IKI, develoPPP, DEG, Global Gateway, fundaciones):
+  3. Consultorías individuales y expresiones de interés para firmas en América Latina:
+     UNGM (ONU), Banco Mundial (API de avisos), SECOP II (Colombia, datos abiertos) y
+     ReliefWeb (si hay appname). Cada aviso trae `who` (individual, empresa, ambos) y
+     `req`, los requisitos que el texto dice explícitamente (profesión, años, idiomas…).
+  4. Páginas oficiales vigiladas (IKI, develoPPP, DEG, Global Gateway, fundaciones):
      huella del texto para saber cuándo cambian y las fechas futuras que mencionan.
 
 Solo información pública. Nunca nombres de clientes ni perfiles: el cruce con
 proyectos se hace en la app y en el portal, no aquí.
 
-Uso: python fondos/update.py [--only sedia,ted,watch]
+Uso: python fondos/update.py [--only sedia,ted,ungm,worldbank,secop,reliefweb,watch]
 """
 import argparse
+import os
 import hashlib
 import json
 import re
@@ -185,7 +190,7 @@ def sedia():
                 title = first(m.get('title')) or it.get('title') or it.get('summary') or ident
                 is_tender = kind == 'licitacion'
                 rows.append({
-                    'id': f'eu:{ident}', 'src': 'sedia', 'kind': kind,
+                    'id': f'eu:{ident}', 'src': 'sedia', 'kind': kind, 'who': 'empresa',
                     'title': plain(title, 300), 'ident': ident,
                     'call': first(m.get('callIdentifier')), 'callTitle': plain(first(m.get('callTitle')), 200) or None,
                     'programme': programme(ident) or ('Acción exterior de la UE' if is_tender else 'Programa de la UE'),
@@ -253,7 +258,7 @@ def ted():
             except Exception:
                 budget = {}
             rows.append({
-                'id': f'ted:{pub}', 'src': 'ted', 'kind': 'licitacion', 'title': plain(tval(n.get('notice-title')), 300) or pub, 'ident': pub,
+                'id': f'ted:{pub}', 'src': 'ted', 'kind': 'licitacion', 'who': 'empresa', 'title': plain(tval(n.get('notice-title')), 300) or pub, 'ident': pub,
                 'buyer': plain(tval(n.get('buyer-name')), 160), 'buyerCountry': first(n.get('buyer-country')),
                 'programme': 'Contratación pública en Europa (TED)', 'status': 'abierta',
                 'opens': iso(n.get('publication-date')), 'deadline': up[0] if up else None, 'deadlines': dls,
@@ -266,6 +271,254 @@ def ted():
         page += 1
     return rows
 
+
+
+# ------------------------------------------------------------------ consultorías (individuales y firmas)
+LATAM_ISO = {'Argentina': 'AR', 'Bolivia': 'BO', 'Brazil': 'BR', 'Chile': 'CL', 'Colombia': 'CO', 'Costa Rica': 'CR', 'Cuba': 'CU',
+             'Dominican Republic': 'DO', 'Ecuador': 'EC', 'El Salvador': 'SV', 'Guatemala': 'GT', 'Honduras': 'HN', 'Mexico': 'MX',
+             'Nicaragua': 'NI', 'Panama': 'PA', 'Paraguay': 'PY', 'Peru': 'PE', 'Uruguay': 'UY', 'Venezuela': 'VE', 'Haiti': 'HT',
+             'Jamaica': 'JM', 'Guyana': 'GY', 'Suriname': 'SR', 'Belize': 'BZ', 'Germany': 'DE', 'Spain': 'ES'}
+MON = {m: i + 1 for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'])}
+
+
+def dmy_en(s):
+    """'03-Dec-2026 04:30 (GMT -4.00)' -> '2026-12-03'."""
+    m = re.search(r'(\d{1,2})-([A-Za-z]{3})-(\d{4})', s or '')
+    if not m:
+        return None
+    try:
+        return date(int(m[3]), MON[m[2].lower()], int(m[1])).isoformat()
+    except Exception:
+        return None
+
+
+def requirements(text):
+    """Requisitos explícitos de un aviso de consultoría (español e inglés). Solo lo que el texto dice."""
+    t = text or ''
+    low = t.lower()
+    r = {}
+    prof = []
+    for k, rx in (('abogado', r'abogad|\blawyer|law degree|degree in law|licenciatura en derecho|ciencias jur[ií]dicas|jurist'), ('economista', r'economista|economist|degree in economics|en econom[ií]a|economics'),
+                  ('administrador', r'administraci[oó]n de empresas|business administration|\bmba\b'),
+                  ('ingeniero', r'ingenier|engineer'), ('finanzas', r'finanz|financ'), ('ambiental', r'ambiental|environment'),
+                  ('ciencias sociales', r'ciencias sociales|social sciences|sociolog|antropolog'), ('comunicaciones', r'comunicaci|communication|periodis'),
+                  ('psicología', r'psicolog|psycholog'), ('salud', r'medicin|enfermer|salud p[uú]blica|public health'), ('diseño', r'dise[nñ]o gr[aá]fico|graphic design|audiovisual')):
+        if re.search(rx, low):
+            prof.append(k)
+    if prof:
+        r['professions'] = prof[:5]
+    m = re.search(r'(?:m[ií]nimo|at least|minimum of|al menos)?\s*(\d{1,2})\s*(?:\(\w+\)\s*)?(?:años|years)\s*(?:de|of)?\s*(?:experiencia|(?:relevant |professional |progressive )*experience)', low)
+    if m:
+        r['years'] = int(m[1])
+    lv = re.search(r'\b(maestr[ií]a|master|posgrado|postgrad|doctorado|ph\.?d)', low)
+    if lv:
+        r['degree'] = {'m': 'maestría', 'p': 'posgrado', 'd': 'doctorado'}.get(lv[1][0], 'maestría')
+    langs = [k for k, rx in (('es', r'espa[nñ]ol|spanish'), ('en', r'ingl[eé]s|english'), ('fr', r'franc[eé]s|french'), ('pt', r'portugu[eé]s|portuguese'), ('de', r'alem[aá]n|german')) if re.search(rx, low)]
+    if langs:
+        r['languages'] = langs
+    if re.search(r'home[- ]based|remot|teletrabajo|virtual', low):
+        r['remote'] = True
+    if re.search(r'presencial|on[- ]site|in[- ]person|duty station|lugar de (trabajo|ejecuci)', low):
+        r['onsite'] = True
+    m = re.search(r'(\d{1,3})\s*(meses|months|d[ií]as|days|semanas|weeks)', low)
+    if m:
+        r['duration'] = f"{m[1]} {m[2]}"
+    m = re.search(r'(nacionalidad \w+|nationals? of [A-Z][a-z]+|ciudadan[oa]s? \w+)', t)
+    if m:
+        r['nationality'] = m[1][:60]
+    return r
+
+
+UNGM = 'https://www.ungm.org'
+# Ids de país de la búsqueda pública de UNGM (leídos del formulario el 02.12.2026)
+UNGM_COUNTRIES = ['2301', '2317', '2320', '2333', '2336', '2340', '2343', '2350', '2352', '2354', '2377', '2382', '2425', '2441', '2449', '2451', '2452', '2509', '2512']
+
+
+def ungm(state):
+    """Consultorías individuales y solicitudes de expresión de interés de la ONU en América Latina (búsqueda pública de UNGM).
+    No hay API documentada: se usa el mismo pedido que hace la página, con su token antifalsificación."""
+    s = requests.Session()
+    s.headers.update(UA)
+    page = s.get(f'{UNGM}/Public/Notice', timeout=45)
+    page.raise_for_status()
+    tok = BeautifulSoup(page.text, 'lxml').select_one('input[name=__RequestVerificationToken]')
+    if not tok:
+        raise RuntimeError('UNGM: no encontré el token del formulario')
+    head = {'Content-Type': 'application/json', 'Accept': 'text/html, */*', 'X-Requested-With': 'XMLHttpRequest', 'RequestVerificationToken': tok['value'], 'Referer': f'{UNGM}/Public/Notice'}
+    cache = state.setdefault('ungmText', {})
+    rows = []
+    for types, kind, who in ((['IndividualConsultant'], 'consultoria', 'individual'), (['RequestForEoi'], 'licitacion', 'empresa')):
+        for pg in range(0, 20):
+            body = {'PageIndex': pg, 'PageSize': 50, 'Title': '', 'Description': '', 'Reference': '', 'PublishedFrom': '', 'PublishedTo': '',
+                    'DeadlineFrom': TODAY.strftime('%d-%b-%Y'), 'DeadlineTo': '', 'Countries': UNGM_COUNTRIES, 'Agencies': [], 'UNSPSCs': [],
+                    'NoticeTypes': types, 'SortField': 'Deadline', 'SortAscending': True, 'isPicker': False, 'IsSustainable': False,
+                    'IsActive': True, 'NoticeDisplayType': None, 'TypeOfCompetitions': []}
+            r = s.post(f'{UNGM}/Public/Notice/Search', json=body, headers=head, timeout=60)
+            if r.status_code != 200:
+                raise RuntimeError(f'UNGM {r.status_code}')
+            if pg == 0:
+                DEBUG.mkdir(exist_ok=True)
+                (DEBUG / f'ungm-{kind}.html').write_text(r.text[:30000])
+            soup = BeautifulSoup(r.text, 'lxml')
+            found = 0
+            for row in soup.select('[data-noticeid]'):
+                nid = row.get('data-noticeid')
+                cells = row.select('.tableCell')
+                txt = [re.sub(r'\s+', ' ', c.get_text(' ', strip=True)) for c in cells]
+                tnode = row.select_one('.resultTitle') or (cells[1] if len(cells) > 1 else row)
+                title = re.sub(r'\s+Open$', '', tnode.get_text(' ', strip=True))
+                dl = row.select_one('.deadline')
+                deadline = dmy_en(dl.get_text(' ', strip=True) if dl else ' '.join(txt))
+                agency = (row.select_one('.resultAgency') or row).get_text(' ', strip=True)[:60]
+                ref = txt[6] if len(txt) > 6 else ''
+                country = txt[7] if len(txt) > 7 else ''
+                found += 1
+                if deadline and deadline < TODAY.isoformat():
+                    continue
+                text = cache.get(nid)
+                if text is None and kind == 'consultoria' and len([k for k in cache if cache[k]]) < 4000:
+                    try:  # el detalle trae la descripción y los requisitos
+                        d = s.get(f'{UNGM}/Public/Notice/{nid}', timeout=30)
+                        ds = BeautifulSoup(d.text, 'lxml')
+                        box = ds.select_one('#noticeDescription, .noticeDescription, #description, .ungm-notice-description') or ds.select_one('main') or ds
+                        text = re.sub(r'\s+', ' ', box.get_text(' ', strip=True))[:2500]
+                        time.sleep(0.4)
+                    except Exception:
+                        text = ''
+                    cache[nid] = text
+                text = text or ''
+                rows.append({
+                    'id': f'ungm:{nid}', 'src': 'ungm', 'kind': kind, 'who': who, 'title': plain(title, 300), 'ident': ref or nid,
+                    'buyer': agency, 'buyerCountry': country[:60], 'countries': [LATAM_ISO[c.strip()] for c in country.split(',') if c.strip() in LATAM_ISO],
+                    'programme': f'{agency} (ONU)' if agency else 'Naciones Unidas', 'status': 'abierta',
+                    'deadline': deadline, 'deadlines': [deadline] if deadline else [], 'budget': {}, 'keywords': [],
+                    'text': text[:900], 'req': requirements(f'{title} {text}'), 'url': f'{UNGM}/Public/Notice/{nid}',
+                })
+            if found < 50:
+                break
+            time.sleep(0.6)
+    keep = {r['id'].split(':', 1)[1] for r in rows}
+    state['ungmText'] = {k: v for k, v in cache.items() if k in keep}
+    return rows
+
+
+WB = 'https://search.worldbank.org/api/v2/procnotices'
+
+
+def worldbank():
+    """Avisos de proyectos del Banco Mundial en América Latina: consultor individual (INDV) y expresiones de interés de consultoría (CS)."""
+    rows, seen = [], set()
+    for os_ in range(0, 3000, 500):
+        r = requests.get(WB, params={'format': 'json', 'rows': 500, 'os': os_, 'srt': 'noticedate', 'order': 'desc'}, headers=UA, timeout=60)
+        r.raise_for_status()
+        j = r.json()
+        notes = j.get('procnotices') or []
+        if os_ == 0:
+            DEBUG.mkdir(exist_ok=True)
+            (DEBUG / 'worldbank.json').write_text(json.dumps(notes[:3], ensure_ascii=False, indent=1)[:30000])
+        for n in notes:
+            ctry = n.get('project_ctry_name') or ''
+            iso2 = LATAM_ISO.get(ctry)
+            if not iso2 or iso2 in ('DE', 'ES'):
+                continue
+            code = n.get('procurement_method_code') or ''
+            indiv = code == 'INDV'
+            eoi = n.get('procurement_group') == 'CS' and 'Expression of Interest' in (n.get('notice_type') or '')
+            if not (indiv or eoi) or n['id'] in seen:
+                continue
+            dl = iso(n.get('submission_deadline_date'))
+            if not dl or dl < TODAY.isoformat():
+                continue
+            seen.add(n['id'])
+            text = plain(n.get('notice_text'), 2500)
+            rows.append({
+                'id': f'wb:{n["id"]}', 'src': 'worldbank', 'kind': 'consultoria' if indiv else 'licitacion', 'who': 'individual' if indiv else 'empresa',
+                'title': plain(n.get('bid_description') or n.get('project_name'), 300), 'ident': n.get('bid_reference_no') or n['id'],
+                'buyer': plain(n.get('contact_organization'), 160), 'buyerCountry': ctry, 'countries': [iso2],
+                'programme': f'Banco Mundial · {plain(n.get("project_name"), 90)}', 'status': 'abierta', 'method': n.get('procurement_method_name'),
+                'opens': iso(n.get('submission_date')), 'deadline': dl, 'deadlines': [dl], 'budget': {}, 'keywords': [],
+                'text': text[:900], 'req': requirements(text) if indiv else {},
+                'url': f'https://projects.worldbank.org/en/projects-operations/procurement-detail/{n["id"]}',
+            })
+        log(f'Banco Mundial: desde {os_}, {len(notes)} avisos')
+        if len(notes) < 500 or (notes and (iso(notes[-1].get('submission_date')) or '9') < (TODAY - timedelta(days=60)).isoformat()):
+            break
+        time.sleep(0.5)
+    return rows
+
+
+SECOP = 'https://www.datos.gov.co/resource/p6dx-8zbt.json'
+
+
+def secop():
+    """SECOP II (Colombia): concursos de méritos abiertos (la modalidad de consultoría) y procesos de mínima cuantía de
+    consultoría, estudios o asesoría, en etapa de presentación de ofertas. Pueden ofertar personas naturales o firmas."""
+    hoy = TODAY.isoformat()
+    where = (f"estado_del_procedimiento='Publicado' AND fecha_de_recepcion_de >= '{hoy}' AND ("
+             "starts_with(modalidad_de_contratacion, 'Concurso de méritos') OR (modalidad_de_contratacion='Mínima cuantía' AND "
+             "(upper(descripci_n_del_procedimiento) like '%CONSULTOR%' OR upper(descripci_n_del_procedimiento) like '%ESTUDIO%' "
+             "OR upper(descripci_n_del_procedimiento) like '%ASESOR%' OR upper(descripci_n_del_procedimiento) like '%INTERVENTOR%')))")
+    params = {'$where': where, '$limit': 2000, '$order': 'fecha_de_recepcion_de ASC',
+              '$select': 'id_del_proceso,referencia_del_proceso,entidad,departamento_entidad,ciudad_entidad,nombre_del_procedimiento,'
+                         'descripci_n_del_procedimiento,modalidad_de_contratacion,precio_base,fecha_de_recepcion_de,fecha_de_publicacion_del,duracion,unidad_de_duracion,urlproceso'}
+    r = requests.get(SECOP, params=params, headers=UA, timeout=90)
+    if r.status_code != 200:
+        raise RuntimeError(f'SECOP {r.status_code}: {r.text[:200]}')
+    data = r.json()
+    DEBUG.mkdir(exist_ok=True)
+    (DEBUG / 'secop.json').write_text(json.dumps(data[:3], ensure_ascii=False, indent=1)[:20000])
+    rows = []
+    for p in data:
+        dl = iso(p.get('fecha_de_recepcion_de'))
+        url = p.get('urlproceso')
+        url = url.get('url') if isinstance(url, dict) else url
+        desc = plain(p.get('descripci_n_del_procedimiento'), 900)
+        try:
+            val = round(float(p.get('precio_base') or 0))
+        except Exception:
+            val = 0
+        rows.append({
+            'id': f'secop:{p.get("id_del_proceso")}', 'src': 'secop', 'kind': 'licitacion' if 'Concurso' in (p.get('modalidad_de_contratacion') or '') else 'consultoria',
+            'who': 'ambos', 'title': plain(p.get('nombre_del_procedimiento') or desc, 300), 'ident': p.get('referencia_del_proceso') or p.get('id_del_proceso'),
+            'buyer': plain(p.get('entidad'), 160), 'buyerCountry': 'Colombia', 'countries': ['CO'], 'place': ', '.join(x for x in (p.get('ciudad_entidad'), p.get('departamento_entidad')) if x),
+            'programme': f'SECOP II · {p.get("modalidad_de_contratacion")}', 'status': 'abierta', 'opens': iso(p.get('fecha_de_publicacion_del')),
+            'deadline': dl, 'deadlines': [dl] if dl else [], 'budget': ({'total': val, 'currency': 'COP'} if val else {}),
+            'keywords': [], 'text': desc, 'req': requirements(desc),
+            'url': url or 'https://community.secop.gov.co/Public/Tendering/ContractNoticeManagement/Index',
+        })
+    return rows
+
+
+RW = 'https://api.reliefweb.int/v2/jobs'
+
+
+def reliefweb():
+    """ReliefWeb (ONU OCHA): consultorías abiertas en América Latina. Necesita un appname aprobado (secreto RELIEFWEB_APPNAME)."""
+    app = os.environ.get('RELIEFWEB_APPNAME', '').strip()
+    if not app:
+        raise RuntimeError('falta el appname de ReliefWeb (secreto RELIEFWEB_APPNAME)')
+    body = {'limit': 500, 'profile': 'list', 'preset': 'latest',
+            'fields': {'include': ['title', 'date.closing', 'source.name', 'country.name', 'country.iso3', 'url_alias', 'url', 'body', 'experience.name', 'city.name']},
+            'filter': {'operator': 'AND', 'conditions': [
+                {'field': 'type.name', 'value': 'Consultancy'},
+                {'field': 'date.closing', 'value': {'from': f'{TODAY.isoformat()}T00:00:00+00:00'}},
+                {'field': 'country.iso3', 'value': ['ARG', 'BOL', 'BRA', 'CHL', 'COL', 'CRI', 'CUB', 'DOM', 'ECU', 'SLV', 'GTM', 'HND', 'MEX', 'NIC', 'PAN', 'PRY', 'PER', 'URY', 'VEN', 'HTI', 'WLD'], 'operator': 'OR'}]}}
+    r = requests.post(RW, params={'appname': app}, json=body, headers=UA, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f'ReliefWeb {r.status_code}: {r.text[:200]}')
+    rows = []
+    for it in r.json().get('data') or []:
+        f = it.get('fields') or {}
+        text = plain(f.get('body'), 2500)
+        dl = iso((f.get('date') or {}).get('closing'))
+        rows.append({
+            'id': f'rw:{it.get("id")}', 'src': 'reliefweb', 'kind': 'consultoria', 'who': 'individual', 'title': plain(f.get('title'), 300), 'ident': str(it.get('id')),
+            'buyer': ', '.join(s.get('name', '') for s in (f.get('source') or []))[:160], 'buyerCountry': ', '.join(c.get('name', '') for c in (f.get('country') or []))[:80],
+            'countries': [], 'programme': 'ReliefWeb · consultoría', 'status': 'abierta', 'deadline': dl, 'deadlines': [dl] if dl else [],
+            'budget': {}, 'keywords': [], 'text': text[:900], 'req': {**requirements(text), **({'experienceBand': f['experience'][0]['name']} if f.get('experience') else {})},
+            'url': f.get('url_alias') or f.get('url') or f'https://reliefweb.int/job/{it.get("id")}',
+        })
+    return rows
 
 # ------------------------------------------------------------------ páginas vigiladas
 WATCH = [
@@ -358,7 +611,8 @@ def main():
     health, calls, watched = {}, [], prev.get('watch', [])
     old = {c['id']: c for c in prev.get('calls', [])}
 
-    for name, fn in (('sedia', sedia), ('ted', ted)):
+    SOURCES = (('sedia', sedia), ('ted', ted), ('ungm', lambda: ungm(state)), ('worldbank', worldbank), ('secop', secop), ('reliefweb', reliefweb))
+    for name, fn in SOURCES:
         if only and name not in only:
             calls += [c for c in prev.get('calls', []) if c.get('src') == name]
             health[name] = prev.get('health', {}).get(name, {})
@@ -373,7 +627,7 @@ def main():
             log(name, 'falló:', e)
             kept = [c for c in prev.get('calls', []) if c.get('src') == name]  # se conserva lo anterior
             calls += kept
-            health[name] = {'ok': False, 'error': str(e)[:300], 'at': now(), 'kept': len(kept)}
+            health[name] = {'ok': False, 'error': str(e)[:300], 'at': now(), 'kept': len(kept), 'skipped': 'falta el appname' in str(e)}
 
     if not only or 'watch' in only:
         watched = watch(state)
@@ -395,11 +649,11 @@ def main():
 
     calls.sort(key=lambda c: (c.get('deadline') or '9999', c['title']))
     out = {'updated': now(), 'health': health, 'calls': calls, 'watch': watched,
-           'note': 'Fuentes públicas: API de búsqueda del Funding & Tenders Portal (SEDIA), API v3 de TED y páginas oficiales vigiladas.'}
+           'note': 'Fuentes públicas: Funding & Tenders Portal de la UE (SEDIA), TED, UNGM (ONU), Banco Mundial, SECOP II (datos.gov.co), ReliefWeb y páginas oficiales vigiladas.'}
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
     log(f'Listo: {len(calls)} convocatorias, {len(watched)} páginas vigiladas')
-    if not only and not any(health.get(k, {}).get('ok') for k in ('sedia', 'ted')):
+    if not only and not any(health.get(k, {}).get('ok') for k in ('sedia', 'ted', 'ungm', 'worldbank', 'secop')):
         sys.exit(1)
 
 
