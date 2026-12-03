@@ -333,6 +333,9 @@ UNGM = 'https://www.ungm.org'
 # Ids de país de la búsqueda pública de UNGM (leídos del formulario el 02.12.2026)
 UNGM_COUNTRIES = ['2301', '2317', '2320', '2333', '2336', '2340', '2343', '2350', '2352', '2354', '2377', '2382', '2425', '2441', '2449', '2451', '2452', '2509', '2512']
 
+# Probado el 03.12.2026: con 15 por página responde; con 20 o más, 400
+UNGM_PAGE = 15
+
 
 def ungm(state):
     """Consultorías individuales y solicitudes de expresión de interés de la ONU en América Latina (búsqueda pública de UNGM).
@@ -348,8 +351,8 @@ def ungm(state):
     cache = state.setdefault('ungmText', {})
     rows = []
     for types, kind, who in ((['IndividualConsultant'], 'consultoria', 'individual'), (['RequestForEoi'], 'licitacion', 'empresa')):
-        for pg in range(0, 20):
-            body = {'PageIndex': pg, 'PageSize': 50, 'Title': '', 'Description': '', 'Reference': '', 'PublishedFrom': '', 'PublishedTo': '',
+        for pg in range(0, 70):
+            body = {'PageIndex': pg, 'PageSize': UNGM_PAGE, 'Title': '', 'Description': '', 'Reference': '', 'PublishedFrom': '', 'PublishedTo': '',
                     'DeadlineFrom': TODAY.strftime('%d-%b-%Y'), 'DeadlineTo': '', 'Countries': UNGM_COUNTRIES, 'Agencies': [], 'UNSPSCs': [],
                     'NoticeTypes': types, 'SortField': 'Deadline', 'SortAscending': True, 'isPicker': False, 'IsSustainable': False,
                     'IsActive': True, 'NoticeDisplayType': None, 'TypeOfCompetitions': []}
@@ -361,7 +364,7 @@ def ungm(state):
                 (DEBUG / f'ungm-{kind}.html').write_text(r.text[:30000])
             soup = BeautifulSoup(r.text, 'lxml')
             found = 0
-            for row in soup.select('[data-noticeid]'):
+            for row in soup.select('.dataRow[data-noticeid]'):
                 nid = row.get('data-noticeid')
                 cells = row.select('.tableCell')
                 txt = [re.sub(r'\s+', ' ', c.get_text(' ', strip=True)) for c in cells]
@@ -394,7 +397,7 @@ def ungm(state):
                     'deadline': deadline, 'deadlines': [deadline] if deadline else [], 'budget': {}, 'keywords': [],
                     'text': text[:900], 'req': requirements(f'{title} {text}'), 'url': f'{UNGM}/Public/Notice/{nid}',
                 })
-            if found < 50:
+            if found < UNGM_PAGE:
                 break
             time.sleep(0.6)
     keep = {r['id'].split(':', 1)[1] for r in rows}
