@@ -1,0 +1,360 @@
+[
+ {
+  "apiVersion": "2.160",
+  "reference": "187862PROSPECTSEN",
+  "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862",
+  "contentType": "text/plain",
+  "language": "en",
+  "databaseLabel": "SEDIA",
+  "database": "SEDIA",
+  "summary": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
+  "weight": 3.0,
+  "groupById": "1",
+  "content": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola",
+  "accessRestriction": false,
+  "checksum": "6ECDDEE622C446829ADBDA95FD69FE6CEE3EA4A4918F4AAD01FA1C91B3E44DA3",
+  "metadata": {
+   "updateDate": [
+    "2026-10-22T11:37:50.000+0000"
+   ],
+   "es_SortDate": [
+    "2026-10-22T14:00:10.000+0000"
+   ],
+   "beneficiaryAdministration": [],
+   "sortStatus": [
+    "1"
+   ],
+   "contractType": [
+    "42893160"
+   ],
+   "language": [
+    "en"
+   ],
+   "title": [
+    "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola"
+   ],
+   "type": [
+    "2"
+   ],
+   "esST_checksum": [
+    "6ECDDEE622C446829ADBDA95FD69FE6CEE3EA4A4918F4AAD01FA1C91B3E44DA3"
+   ],
+   "esST_FileName": [
+    "file.txt"
+   ],
+   "callIdentifier": [
+    "187862"
+   ],
+   "DATASOURCE": [
+    "SEDIA"
+   ],
+   "REFERENCE": [
+    "187862PROSPECTSEN"
+   ],
+   "currency": [
+    "EUR"
+   ],
+   "frameworkProgramme": [
+    "111111"
+   ],
+   "budget": [
+    "1000000"
+   ],
+   "identifier": [
+    "EuropeAid/187862/DD/ACT/Multi"
+   ],
+   "es_ContentType": [
+    "text/plain"
+   ],
+   "geographicalZones": [
+    "31085485"
+   ],
+   "publicationDocuments": [
+    "[{\"nameDoc\":\"Annex A.2 Grant Application Form (full)\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:12.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2235104&lang=EN\"},{\"nameDoc\":\"Guidelines for Applicants\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:05.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2235103&lang=EN\"},{\"nameDoc\":\"Annex B - Budget\",\"typeDoc\":\"xlsx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:01.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226361&lang=EN\"},{\"nameDoc\":\"Annex C - Logical framework\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:52.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226359&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (public law body)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:47.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226360&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (private or public law body with legal form)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:25.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226366&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (natural person)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:36.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226365&lang=EN\"},{\"nameDoc\":\"Annex F - PADOR offline registration form\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:51.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226362&lang=EN\"},{\"nameDoc\":\"Annex G - Standard Grant Contract\",\"typeDoc\":\"zip\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:52.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226355&lang=EN\"},{\"nameDoc\":\"Annex J - Information on the tax regime applicable to grant contracts\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:50.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226357&lang=EN\"},{\"nameDoc\":\"Appendix - Derogations international organisation\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:16.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226363&lang=EN\"},{\"nameDoc\":\"Annex H - Declaration of honour on exclusion and selection criteria\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:56.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226364&lang=EN\"},{\"nameDoc\":\"Annex K - Clarifications on financing not linked to costs\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:28.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226354&lang=EN\"},{\"nameDoc\":\"Annex L - Self-evaluation questionnaire on SEA-H\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:40.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226358&lang=EN\"},{\"nameDoc\":\"e-Calls PADOR privacy statement\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-22 16:00:23.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2226356&lang=EN\"}]"
+   ],
+   "esDA_FirstIngestDate": [
+    "2026-10-22T16:01:00.216+0200"
+   ],
+   "programmePeriod": [
+    "2014 - 2020",
+    "2021 - 2027"
+   ],
+   "deadlineDate": [
+    "2026-12-08T11:00:38.000+0000"
+   ],
+   "esDA_IngestDate": [
+    "2026-10-22T16:01:00.216+0200"
+   ],
+   "url": [
+    "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862"
+   ],
+   "es_Combine": [
+    "1"
+   ],
+   "esST_URL": [
+    "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862"
+   ],
+   "esDA_QueueDate": [
+    "2026-10-22T16:01:00.211+0200"
+   ],
+   "programmeDivisionProspect": [
+    "44995760"
+   ],
+   "geographicalZone": [
+    "31085485"
+   ],
+   "startDate": [
+    "2026-10-22T14:00:10.000+0000"
+   ],
+   "status": [
+    "31094502"
+   ]
+  },
+  "enrichedMetadata": {},
+  "children": [],
+  "highlightedFragments": [],
+  "citation": "Estamos Juntos: joining forces for civic engagement\nStrengthening civil society organizations and not-for-profit media to promote civic education and media pluralism in Angola. Available at: https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187862"
+ },
+ {
+  "apiVersion": "2.160",
+  "reference": "187968PROSPECTSEN",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187968PROSPECTSEN",
+  "contentType": "text/plain",
+  "language": "en",
+  "databaseLabel": "SEDIA",
+  "database": "SEDIA",
+  "summary": "Support to the regulation of the financial services",
+  "weight": 3.0,
+  "groupById": "1",
+  "content": "Support to the regulation of the financial services",
+  "accessRestriction": false,
+  "checksum": "78F368590B5347B4AB0F42DE768B45274D97FF0EDBCAE7320F9D5ECCAE6DF289",
+  "metadata": {
+   "updateDate": [
+    "2026-10-28T13:25:38.000+0000"
+   ],
+   "es_SortDate": [
+    "2026-10-28T15:00:15.000+0000"
+   ],
+   "beneficiaryAdministration": [
+    "Capital Market Authority, Central Bank, Insurance Supervision Agency, Ministry of Finance"
+   ],
+   "sortStatus": [
+    "1"
+   ],
+   "contractType": [
+    "42958121"
+   ],
+   "language": [
+    "en"
+   ],
+   "title": [
+    "Support to the regulation of the financial services"
+   ],
+   "type": [
+    "2"
+   ],
+   "esST_checksum": [
+    "78F368590B5347B4AB0F42DE768B45274D97FF0EDBCAE7320F9D5ECCAE6DF289"
+   ],
+   "esST_FileName": [
+    "file.txt"
+   ],
+   "callIdentifier": [
+    "187968"
+   ],
+   "DATASOURCE": [
+    "SEDIA"
+   ],
+   "REFERENCE": [
+    "187968PROSPECTSEN"
+   ],
+   "currency": [
+    "EUR"
+   ],
+   "frameworkProgramme": [
+    "111111"
+   ],
+   "budget": [
+    "1150000"
+   ],
+   "identifier": [
+    "EuropeAid/187968/DD/ACT/ME"
+   ],
+   "caName": [
+    "true"
+   ],
+   "es_ContentType": [
+    "text/plain"
+   ],
+   "geographicalZones": [
+    "20001058"
+   ],
+   "publicationDocuments": [
+    "[{\"nameDoc\":\"Invitation Letter\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-28 16:00:44.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236192&lang=EN\"},{\"nameDoc\":\"Annex C9 Twinning Fiche\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-28 16:00:07.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236191&lang=EN\"},{\"nameDoc\":\"Annex C1 Twinning Fiche\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-28 16:00:47.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236190&lang=EN\"}]"
+   ],
+   "esDA_FirstIngestDate": [
+    "2026-10-28T16:01:00.223+0100"
+   ],
+   "programmePeriod": [
+    "2014 - 2020",
+    "2021 - 2027"
+   ],
+   "deadlineDate": [
+    "2027-01-11T15:00:00.000+0000"
+   ],
+   "esDA_IngestDate": [
+    "2026-10-28T16:01:00.223+0100"
+   ],
+   "url": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187968PROSPECTSEN"
+   ],
+   "es_Combine": [
+    "1"
+   ],
+   "esST_URL": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187968PROSPECTSEN"
+   ],
+   "esDA_QueueDate": [
+    "2026-10-28T16:01:00.216+0100"
+   ],
+   "programmeDivisionProspect": [
+    "42921320"
+   ],
+   "geographicalZone": [
+    "20001058"
+   ],
+   "startDate": [
+    "2026-10-28T15:00:15.000+0000"
+   ],
+   "status": [
+    "31094502"
+   ]
+  },
+  "enrichedMetadata": {},
+  "children": [],
+  "highlightedFragments": [],
+  "citation": "Support to the regulation of the financial services. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187968PROSPECTSEN"
+ },
+ {
+  "apiVersion": "2.160",
+  "reference": "187959PROSPECTSEN",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187959PROSPECTSEN",
+  "contentType": "text/plain",
+  "language": "en",
+  "databaseLabel": "SEDIA",
+  "database": "SEDIA",
+  "summary": "Enhancing the institutional capacity of the Economic Security Bureau of Ukraine in combating currency counterfeiting through the implementation of the International Convention for the Suppression of Counterfeiting Currency, signed in Geneva on 20 April 1929, and EU acquis.",
+  "weight": 3.0,
+  "groupById": "1",
+  "content": "Enhancing the institutional capacity of the Economic Security Bureau of Ukraine in combating currency counterfeiting through the implementation of the International Convention for the Suppression of Counterfeiting Currency, signed in Geneva on 20 April 1929, and EU acquis.",
+  "accessRestriction": false,
+  "checksum": "E5263C94C5DD370B305FDBB992717A0C02CFB682A887DAF27BDA20F4171A4F71",
+  "metadata": {
+   "updateDate": [
+    "2026-11-06T10:24:54.000+0000"
+   ],
+   "es_SortDate": [
+    "2026-11-06T12:30:28.000+0000"
+   ],
+   "beneficiaryAdministration": [
+    "Economic Security Bureau of Ukraine (ESBU) "
+   ],
+   "sortStatus": [
+    "1"
+   ],
+   "contractType": [
+    "42958121"
+   ],
+   "language": [
+    "en"
+   ],
+   "title": [
+    "Enhancing the institutional capacity of the Economic Security Bureau of Ukraine in combating currency counterfeiting through the implementation of the International Convention for the Suppression of Counterfeiting Currency, signed in Geneva on 20 April 1929, and EU acquis."
+   ],
+   "type": [
+    "2"
+   ],
+   "esST_checksum": [
+    "E5263C94C5DD370B305FDBB992717A0C02CFB682A887DAF27BDA20F4171A4F71"
+   ],
+   "esST_FileName": [
+    "file.txt"
+   ],
+   "callIdentifier": [
+    "187959"
+   ],
+   "DATASOURCE": [
+    "SEDIA"
+   ],
+   "REFERENCE": [
+    "187959PROSPECTSEN"
+   ],
+   "currency": [
+    "EUR"
+   ],
+   "frameworkProgramme": [
+    "111111"
+   ],
+   "budget": [
+    "1500000"
+   ],
+   "identifier": [
+    "EuropeAid/187959/DD/ACT/UA"
+   ],
+   "caName": [
+    "true"
+   ],
+   "es_ContentType": [
+    "text/plain"
+   ],
+   "geographicalZones": [
+    "20001031"
+   ],
+   "publicationDocuments": [
+    "[{\"nameDoc\":\"Twinning fiche ESBU_UA 24 UF JH 01 26\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-06 13:30:16.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240205&lang=EN\"},{\"nameDoc\":\"Annex C9_UA 24 UF JH 01 26\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-06 13:30:56.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240206&lang=EN\"},{\"nameDoc\":\"Annex C6_UA 24 UF JH 01 26\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-06 13:30:12.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240207&lang=EN\"},{\"nameDoc\":\"Annex C7_UA 24 UF JH 01 26\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-06 13:30:54.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240208&lang=EN\"}]"
+   ],
+   "esDA_FirstIngestDate": [
+    "2026-11-06T13:31:00.245+0100"
+   ],
+   "programmePeriod": [
+    "2014 - 2020",
+    "2021 - 2027"
+   ],
+   "deadlineDate": [
+    "2027-02-05T15:30:00.000+0000"
+   ],
+   "esDA_IngestDate": [
+    "2026-11-06T13:31:00.245+0100"
+   ],
+   "url": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187959PROSPECTSEN"
+   ],
+   "es_Combine": [
+    "1"
+   ],
+   "esST_URL": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187959PROSPECTSEN"
+   ],
+   "esDA_QueueDate": [
+    "2026-11-06T13:31:00.238+0100"
+   ],
+   "programmeDivisionProspect": [
+    "42921326"
+   ],
+   "geographicalZone": [
+    "20001031"
+   ],
+   "startDate": [
+    "2026-11-06T12:30:28.000+0000"
+   ],
+   "status": [
+    "31094502"
+   ]
+  },
+  "enrichedMetadata": {},
+  "children": [],
+  "highlightedFragments": [],
+  "citation": "Enhancing the institutional capacity of the Economic Security Bureau of Ukraine in combating currency counterfeiting through the implementation of the International Convention for the Suppression of Counterfeiting Currency, signed in Geneva on 20 April 1929, and EU acquis.. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/187959PROSPECTSEN"
+ }
+]

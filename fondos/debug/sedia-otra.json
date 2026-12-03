@@ -1,0 +1,396 @@
+[
+ {
+  "apiVersion": "2.160",
+  "reference": "13882COMPETITIVE_CALLen",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367",
+  "contentType": "text/plain",
+  "language": "en",
+  "databaseLabel": "SEDIA",
+  "database": "SEDIA",
+  "summary": "Enhancing the Cybersecurity Capabilities of the Domestic SME Sector (SSNS-NCC-HU-FSTP-2026)",
+  "weight": 3.0,
+  "groupById": "1",
+  "content": "Enhancing the Cybersecurity Capabilities of the Domestic SME Sector (SSNS-NCC-HU-FSTP-2026)",
+  "accessRestriction": false,
+  "checksum": "4CD0CB7B8DBDC93F0F8F05608D631F33A0AB1C79E4FE52AB6AB76B8180167130",
+  "metadata": {
+   "es_SortDate": [
+    "2026-03-24T00:00:00.000+0000"
+   ],
+   "beneficiaryAdministration": [
+    "<p><strong>HOW TO SUBMIT A GRANT APPLICATION?</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Complete and submit your application using the online application form. Log in at https://www.palyazat.gov.hu via the \"Single sign-on Interface Login\" button to access the e-Government (EPTK) system.</li></ol><p>A user manual illustrating the use of the Unified Institutional System Interface is available at <a href=\"https://help.fair.gov.hu/node/427\" rel=\"noopener noreferrer\" target=\"_blank\">https://help.fair.gov.hu/node/427</a>.</p><p><strong>HOW ARE SUBMITTED GRANT APPLICATIONS EVALUATED? </strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>continuously check the eligibility of applications received in each phase according to the eligibility criteria specified in the call.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>submit eligible applications for content evaluation on an ongoing basis.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>make grant decision in each phase in order of the scores achieved during the evaluation.</li></ol><p>Applicants are advised to monitor announcements and system messages. Notifications about budget monitoring are sent only to businesses that have started completing their grant application.</p><p>Details are included in the call for proposals entitled Enhancing the Cybersecurity Capabilities of the Domestic SME Sector, code SSNS-NCC-HU-FSTP-2026. The call can be downloaded from the official website of <a href=\"https://ncc.gov.hu/hirek/\" rel=\"noopener noreferrer\" target=\"_blank\">NCC-HU</a> and from the website <a href=\"https://www.palyazat.gov.hu/programok/ncc-hu\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.palyazat.gov.hu</a>.</p><p>If you have any questions or comments regarding the call for proposals, please contact the NCC-HU customer service at ncc-ih@nbsz.gov.hu.</p>"
+   ],
+   "sortStatus": [
+    "1"
+   ],
+   "description": [
+    "<p><strong>WHO CAN SUBMIT A GRANT APPLICATION?</strong></p><p>Micro, small and medium-sized enterprises may submit grant applications for the call if they:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>have at least three closed financial years (each supported by financial statements and covering full 365-day period of operation as a pre-company is not included);</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>operate in the sectors listed in Annexes 2 or 3 of the Cybersecurity Act</li></ol><p><strong>WHAT ACTIVITIES ARE ELIGIBLE FOR SUPPORT?</strong></p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Acquisition of new equipment and intangible assets resulting in the enhancement of cyber resilience</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Centralised endpoint protection solutions (traditional antivirus);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Advanced endpoint protection and incident detection solutions (EDR/XDR);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Perimeter protection solutions (firewall, Web Application Firewall, proxy, VPN gateway);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Network traffic monitoring and intrusion detection solutions (WAF, IDS/IPS, NDR);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Solutions against denial-of-service attacks (Anti-DDoS);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Data backup and recovery solutions (backup/restore);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Centralised log collection solutions (log management);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Advanced log analysis solutions;</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Security information and event management solutions (SIEM);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Mobile device management solutions (MDM);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Multi-factor authentication solutions (MFA);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Identity and access a management solutions (IAM);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Data loss prevention solutions (DLP);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Anti-spam and e-mail security solutions;</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Governance, risk and compliance management solutions (GRC);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Encryption and key management solutions;</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Replacement of hardware or software components that are no longer supported by security update (obsolete hardware/software).</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Procurement of Services related to the enhancement of cyber resilience:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Cybersecurity testing and assessment services (vulnerability testing);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Cybersecurity Operations Centre (SOC) services;</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Cybersecurity-related training activities;</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Subscriptions to cybersecurity training platforms;</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Integration of hardware and software tools (system design, implementation, configuration, testing and documentation);</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Cybersecurity-related consulting and professional advisory services.</li></ol><p><strong><u>Details are included in the call for tenders!</u></strong></p>"
+   ],
+   "language": [
+    "en"
+   ],
+   "title": [
+    "Deploying The Network of National Coordination Centres with Member States"
+   ],
+   "type": [
+    "8"
+   ],
+   "esST_checksum": [
+    "4CD0CB7B8DBDC93F0F8F05608D631F33A0AB1C79E4FE52AB6AB76B8180167130"
+   ],
+   "duration": [
+    "WHEN IS THE CALL FOR PROPOSALS AVAILABLE?\nThe call for proposals with the code number SSNS-NCC-HU-FSTP-2026 entitled “Enhancing the Cybersecurity Capabilities of the Domestic SME Sector” was published on 2026.03.24 on the official website of NCC-HU and on the website https://www.palyazat.gov.hu.\n\nWHEN CAN THE GRANT APPLICATION BE SUBMITTED?\nGrant applications may be submitted electronically via the application system between 9:00 (CEST) on 8 April 2026 to 23:59 (CEST) on 28 May 2026"
+   ],
+   "destinationDetails": [
+    "<p><strong>HOW TO SUBMIT A GRANT APPLICATION?</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Complete and submit your application using the online application form. Log in at https://www.palyazat.gov.hu via the \"Single sign-on Interface Login\" button to access the e-Government (EPTK) system.</li></ol><p>A user manual illustrating the use of the Unified Institutional System Interface is available at <a href=\"https://help.fair.gov.hu/node/427\" rel=\"noopener noreferrer\" target=\"_blank\">https://help.fair.gov.hu/node/427</a>.</p><p><strong>HOW ARE SUBMITTED GRANT APPLICATIONS EVALUATED? </strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>continuously check the eligibility of applications received in each phase according to the eligibility criteria specified in the call.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>submit eligible applications for content evaluation on an ongoing basis.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>make grant decision in each phase in order of the scores achieved during the evaluation.</li></ol><p>Applicants are advised to monitor announcements and system messages. Notifications about budget monitoring are sent only to businesses that have started completing their grant application.</p><p>Details are included in the call for proposals entitled Enhancing the Cybersecurity Capabilities of the Domestic SME Sector, code SSNS-NCC-HU-FSTP-2026. The call can be downloaded from the official website of <a href=\"https://ncc.gov.hu/hirek/\" rel=\"noopener noreferrer\" target=\"_blank\">NCC-HU</a> and from the website <a href=\"https://www.palyazat.gov.hu/programok/ncc-hu\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.palyazat.gov.hu</a>.</p><p>If you have any questions or comments regarding the call for proposals, please contact the NCC-HU customer service at ncc-ih@nbsz.gov.hu.</p>"
+   ],
+   "esST_FileName": [
+    "file.txt"
+   ],
+   "ccm2Id": [
+    "46786367"
+   ],
+   "callccm2Id": [
+    "13882"
+   ],
+   "DATASOURCE": [
+    "SEDIA"
+   ],
+   "REFERENCE": [
+    "13882COMPETITIVE_CALLen"
+   ],
+   "projectAcronym": [
+    "NCC-HU"
+   ],
+   "callTitle": [
+    "Enhancing the Cybersecurity Capabilities of the Domestic SME Sector (SSNS-NCC-HU-FSTP-2026)"
+   ],
+   "frameworkProgramme": [
+    "43152860"
+   ],
+   "budget": [
+    "2000000"
+   ],
+   "identifier": [
+    "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION"
+   ],
+   "furtherInformation": [
+    "<p>The purpose of this call for proposals is to enhance the cybersecurity resilience and risk management capabilities of the domestic SME sector, thereby contributing to the objectives of the European Cybersecurity Industrial, Technology and Research Competence Centre (hereinafter: ECCC) as set out in the Digital Europe Cybersecurity 2025-2027 Work Programme.</p><p><strong><u>Under this call for proposals:</u></strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Micro, small and medium-sized enterprises (SMEs) may submit grant applications without territorial restrictions;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Applications must comply with the limitations specified in the call;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Eligible applicants are those operating in the sectors listed in Annexes 2 or 3 of <a href=\"https://njt.hu/jogszabaly/2024-69-00-00\" rel=\"noopener noreferrer\" target=\"_blank\">Act LXIX of 2024 </a>on Cyber Security in Hungary.</li></ol><p><strong><u>Call for proposals</u></strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Managing authority: NCC-HU;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Funding source: Digital Europe Programme and the Hungarian State budget, through NCC-HU call for proposals DIGITAL-ECCC-2024-DEPLOY-NCC-06;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Evaluation procedure: applications will be evaluated in stages with funding decisions taken in order of the scores achieved within each stage.</li></ol><p>Rules and Regulations</p><p>The detailed rules on how the NCC-HU manages and uses the are set out in Government <a href=\"https://njt.hu/jogszabaly/2025-474-20-22\" rel=\"noopener noreferrer\" target=\"_blank\">Decree No. 474/2025. (XII. 30.) </a>on the detailed rules for the activities of the National Coordination Centre (hereinafter: Government Decree). Applicants are hereby informed that the following documents jointly contain all conditions necessary for preparing and submitting a grant application:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>the call for proposals,</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>the Government Decree,</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>the General Terms and Conditions (hereinafter: GTC),</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>the NCC-HU Accounting Guide (hereinafter: Accounting Guide),</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>the grant application form and its annexes.</li></ol><p>The managing authority reserves the right to amend the documents. Any amendments will be published and applicants are requested to regularly monitor the official website of the NCC-HU and on the palyazat.gov.hu for updates.</p><p>The managing authority may set stricter requirements in the call for proposals than those laid down in the general rules of the Accounting Guide. In the event of any discrepancy between the provisions of the call for proposals and the general provisions of the Accounting Guide, the provisions of the call for proposals shall prevail.</p><p>The financing of activities eligible under this call for proposals shall be considered State aid within the meaning of Article 107(1) of the Treaty on the Functioning of the European Union (TFEU).</p><p>Such aid maybe implemented in compliance with EU competition law under the following categories of aid and applicable rules:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>General de minimis aid (EU) Commision Regulation 2023/2832</li></ol>"
+   ],
+   "caName": [
+    "Enhancing the Cybersecurity Capabilities of the Domestic SME Sector (SSNS-NCC-HU-FSTP-2026)"
+   ],
+   "es_ContentType": [
+    "text/plain"
+   ],
+   "esDA_FirstIngestDate": [
+    "2026-05-08T08:59:38.614+0200"
+   ],
+   "programmePeriod": [
+    "2021 - 2027"
+   ],
+   "deadlineDate": [
+    "2026-06-28T22:59:00.000+0000"
+   ],
+   "esDA_IngestDate": [
+    "2026-05-24T20:40:05.708+0200"
+   ],
+   "closingDate": [
+    "2026-05-24T00:00:00Z"
+   ],
+   "url": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367"
+   ],
+   "es_Combine": [
+    "1"
+   ],
+   "esST_URL": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367"
+   ],
+   "esDA_QueueDate": [
+    "2026-05-24T20:40:05.694+0200"
+   ],
+   "projectName": [
+    "National Coordination Centre - Hungary"
+   ],
+   "projectId": [
+    "101194933"
+   ],
+   "startDate": [
+    "2026-03-24T00:00:00.000+0000"
+   ],
+   "deadlineModel": [
+    "single-stage"
+   ],
+   "status": [
+    "31094502"
+   ]
+  },
+  "enrichedMetadata": {},
+  "children": [],
+  "highlightedFragments": [],
+  "citation": "Deploying The Network of National Coordination Centres with Member States. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46786367"
+ },
+ {
+  "apiVersion": "2.160",
+  "reference": "12902COMPETITIVE_CALLen",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062",
+  "contentType": "text/plain",
+  "language": "en",
+  "databaseLabel": "SEDIA",
+  "database": "SEDIA",
+  "summary": "Phortify Internship (Traineeship) Grants - Pilot Call",
+  "weight": 3.0,
+  "groupById": "1",
+  "content": "Phortify Internship (Traineeship) Grants - Pilot Call",
+  "accessRestriction": false,
+  "checksum": "04804463E5264436E5DE23CAE27EC5CF4DD548A7D5529BBD9FAC0B100977D59B",
+  "metadata": {
+   "es_SortDate": [
+    "2026-02-04T00:00:00.000+0000"
+   ],
+   "beneficiaryAdministration": [
+    "<p><strong><u>Phortify Internship (Traineeship) Grants</u></strong></p><p>Under this call, Phortify internships refer to short-term, practice-oriented placements, as foreseen in the Phortify Grant Agreement. They are learning-based activities and do not constitute employment.</p><p>The Phortify Internship Grants support both students enrolled in Phortify Master’s Degree Programmes and students who are not enrolled in a Phortify Master’s programme, provided that the internship is Phortify-labelled, aligned with the objectives of the Phortify project, and carried out in accordance with the Phortify Grant Agreement.</p><p><strong>Participating partners:</strong></p><p><strong>Activer Fiber Systems (AFS):</strong></p><p>- <a href=\"https://www.afs-jena.de/careers/\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.afs-jena.de/</a></p><p><strong>ICFO - The Institute of Photonic Sciences:</strong></p><p>- <a href=\"https://www.icfo.eu/\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.icfo.eu/</a></p><p><strong><em>Eindhoven University of Technology (TU/e):</em></strong></p><p><em>- </em><a href=\"https://www.tue.nl/en/education/graduate-school/master-applied-physics/?utm_source=google&utm_medium=cpc&amp;campaignid=19975994318&amp;adgroupid=144907281061&amp;gad_source=1&amp;gad_campaignid=19975994318&amp;gbraid=0AAAAACzJ235XLtLKXGAxfPNYVWgGCo5hS&amp;gclid=Cj0KCQiA1czLBhDhARIsAIEc7uj60MigBQCj3GnI5duBuU67Ydd6xbC6jXf7R4qujFx0m-ajn0UXwCcaAtHqEALw_wcB\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Applied Physics</a></p><p>- Master of Science in Electrical Engineering:<strong> </strong><a href=\"https://www.tue.nl/en/education/graduate-school/masters-track-semiconductor-devices-and-technology\" rel=\"noopener noreferrer\" target=\"_blank\">track (1) Semicon Devices</a> and <a href=\"https://www.tue.nl/en/education/graduate-school/masters-track-connected-world-technologies\" rel=\"noopener noreferrer\" target=\"_blank\">track (2) Connected World Technologies</a></p><p><strong><em>Warsaw University of Technology (WUT): </em></strong></p><p><em>- </em><a href=\"https://www.students.pw.edu.pl/index.php/Studies-Offer/M.Sc.-offer/Mechatronic-Devices-and-Systems\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Mechatronics</a></p><p>- <a href=\"https://www.students.pw.edu.pl/Studies-Offer/M.Sc.-offer/Photonics\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science In Photonics</a></p><p><strong><em>Friedrich Schiller University (FSU):</em></strong></p><p><em>- </em><a href=\"https://www.asp.uni-jena.de/74/application\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Photonics</a></p><p>- <a href=\"https://www.asp.uni-jena.de/9691/application\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Quantum Science &amp; Technology</a></p><p><br></p><p><strong><u>How to apply for funding</u></strong></p><p>Funding opportunities will be advertised through (1) the EU Funding &amp; Tenders Portal, (2) the official Phortify website (<a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">https://phortify.eu/my-phortify/</a>) and (3) the official Phortify partner websites.</p><p>Applications for Phortify funding must be submitted via the Phortify website. Applicants are required to consult the dedicated <strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">MyPhortify</a> page</strong>, where all funding opportunities available under this pilot call are listed together with <strong>detailed application instructions and links to the relevant local application forms.</strong></p><p><strong><u>Nationality eligibility</u></strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Applicants must be nationals of an EU Member State, an associated country, or a country with which the European Union has an ongoing cooperation agreement under the Digital Europe Programme.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Eligible countries include, inter alia, countries participating in Digital Partnerships, Trade and Technology Councils, digital dialogues, or other forms of ongoing international cooperation with the European Commission in the field of digital technologies.</li></ol><p>The authoritative list of eligible countries will be published as part of this call and may be updated in accordance with European Commission guidance.</p><p><strong><u>Eligibility</u></strong></p><p>Under this call, Phortify Internship Grants may be awarded to students belonging to one of the following categories:</p><p><strong>Category A – Phortify master degree-seeking students</strong></p><p>Students who are enrolled in one of the Phortify Master’s Degree Programmes offered by the consortium universities and who undertake a Phortify-related internship during their period of study.</p><p><strong>Category B – Phortify non-degree seeking students participating in Phortify student activities</strong></p><p>Students who are not enrolled in a Phortify Master’s Degree Programme but who participate in a Phortify-labelled internship, as foreseen under the Phortify Grant Agreement and implemented under the responsibility of a Phortify partner institution.</p><p>In <u>all cases</u>, eligible applicants must be students at the time of the internship, and the internship must:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>be directly related to the thematic areas and objectives of the Phortify project;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>contribute to the academic and professional development of the student;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>be carried out during the student’s period of study;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>be implemented under the responsibility of a Phortify partner institution.</li></ol><p><strong>Applicants must submit the following documentation:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Latest official academic BSc and MSc (if applicable) transcripts</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>A Phortify-specific motivation letter</strong>, describing the applicant’s motivation for applying for Phortify funding and their alignment with the objectives of the Phortify project</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>A curriculum vitae</strong> (CV)</li></ol><p>Applications that fail to meet the minimum eligibility requirements or that do not include the required documentation will be declared ineligible and will not be further evaluated.</p><p><strong><u>Evaluation and selection</u></strong></p><p>The predefined evaluation framework applicable to this call is published on the <a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify website</a> as a dedicated evaluation framework document and applies to all partner institutions.</p><p><strong>1. Purpose and Scope</strong></p><p>This description defines the evaluation framework applied to applications submitted under the Phortify Internship Grants – Pilot Call.</p><p>The framework ensures transparency, equal treatment of applicants, consistency across partner institutions, and alignment with the objectives of the Phortify project, including its Diversity, Equity and Inclusion (DEI) principles.</p><p><strong>2. Evaluation Principles</strong></p><p>The evaluation process is based on the following principles:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Transparency and traceability of decisions</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Equal and fair treatment of all applicants</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Merit-based selection</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Consideration of DEI objectives in line with EU guidance</li></ol><p><strong>3. Evaluation Process Overview</strong></p><p>The evaluation consists of two sequential stages:</p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Eligibility verification (pass/fail)</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Comparative assessment and ranking</li></ol><p><strong>4. &nbsp;Stage 1 – Eligibility Verification</strong></p><p>Applications are checked for compliance with all eligibility requirements defined in the call text. Applicants must submit all required supporting documentation, including academic transcripts, a Phortify-specific motivation letter, and a curriculum vitae (CV).</p><p>Applications that fail to meet the eligibility requirements or that do not include the required documentation are declared ineligible and are not further evaluated.</p><p><strong>5.&nbsp;&nbsp;&nbsp;Stage 2 – Comparative Assessment</strong></p><p>Eligible applications are assessed comparatively using the criteria below. Each criterion is scored independently on a scale from 0 to 5 points.</p><p><strong><u>Evaluation Criteria</u></strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Academic Excellence (0/5):</strong> Academic performance, relevance of previous studies, and preparedness for the proposed internship.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Motivation and Alignment with Phortify Objectives (0/5):</strong> Quality, coherence, and relevance of the motivation letter, including alignment with Phortify’s educational and societal objectives.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Overall Applicant Profile (0/5):</strong> Skills, experience, background, and potential contribution to the Phortify community, as reflected in the CV.</li></ol><p>Maximum total score: 15 points.</p><p><strong><u>Ranking and Allocation of Funding</u></strong></p><p>Funding under this call is awarded following a <strong>rolling call</strong> procedure. Applications may be submitted at any time while the call is open. Applications are <strong>evaluated at regular intervals, typically every 2 to 3 months</strong>, or earlier if the number of submitted applications or budget availability so requires.</p><p>Following each evaluation round, eligible applications are ranked in order of merit, and funding is allocated until the available budget under this call is exhausted. <strong>In cases of oversubscription</strong>, priority is given to higher-ranked applications. Where applications receive identical or comparable evaluation results, tie-break rules promoting underrepresented groups, including women and students from disadvantaged socio-economic backgrounds, will be applied in line with Phortify DEI objectives.</p><p><strong><u>Selection Committees</u></strong></p><p>Applications are evaluated by local selection committees established by the Phortify partner institutions. Committees apply this evaluation framework consistently and impartially. Members must declare any conflicts of interest and ensure appropriate mitigation measures.</p><p><strong><u>Documentation and transparency</u></strong></p><p>Evaluation outcomes and funding decisions are documented by the partner institutions. Awarded grants are communicated to the Phortify Coordinator. Aggregate data will be reported in accordance with the project’s reporting obligations.</p><p><strong><u>Available funding under this call</u></strong></p><p><strong>Type and duration of financial support</strong></p><p>Financial support under this call is provided either as a monthly allowance or as a lump sum, depending on the Phortify partner institution.</p><p>Monthly allowances are paid for the actual duration of the internship, subject to partner-specific conditions. Lump-sum grants are not linked to a fixed duration and are intended to contribute to the overall costs associated with the internship, such as travel, accommodation, and subsistence.</p><p><strong>AFS:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 1.200/month for master students </a></p><p><strong>-</strong> <a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 800/month for bachelor students</a></p><p><strong>ICFO:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 600/month for a maximum duration of 6 months</a></p><p><strong>TU/e:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 2.000 - lump sum not linked to duration</a></p><p><strong>WUT:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 2.000 - lump sum not linked to duration</a></p><p><strong>FSU:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 1.500 - lump sum not linked to duration</a></p><p><br></p><p><strong><em>Financial support may only be used for the activities listed above; no other activities are eligible.</em></strong></p>"
+   ],
+   "sortStatus": [
+    "1"
+   ],
+   "description": [
+    "<p><strong>About Phortify</strong></p><p>Phortify - Photonics Education Network for Next-Gen Innovation and Digital Skills Excellence for Industry and Society - is dedicated to the Enhancement and Harmonisation of Photonics education and training across Europe. Phortify offers a two-year European Master’s in Photonics Engineering, combining advanced coursework, hands-on laboratory training, and cutting-edge digital skills development, structured mobility windows and industry placements. Students who complete the Phortify track receive an official Phortify Certificate in addition to their Master’s degree. Students can enrol in a Phortify-related master programme at any of the 7 participating universities. In addition, Phortify provides stand-alone modules with harmonised standards for quality assurance and certification, offering high flexibility and mobility for both students and industry professionals. Finally, Phortify organises mentoring programmes for women postdocs and early PIs as well as one-day immersive experience events for prospective students, providing a unique opportunity to explore photonics and its applications.</p><p><strong>About the Phortify Funding Framework</strong></p><p>Phortify’s Funding Framework aims to widen participation in photonics by supporting students and staff who are traditionally underrepresented in STEM. This includes women and gender minorities, students from low-income or socio-economically disadvantaged backgrounds, first-generation university students, and learners with disabilities or specific support needs. The programme also encourages participation from regions with limited access to advanced higher education, as well as those belonging to cultural or minority groups that may be underrepresented in higher education. By addressing these dimensions of diversity, Phortify helps ensure a more inclusive and equitable community of future photonics professionals. Participants selected for Phortify funding receive financial support for studies and mobility pathways within the participating master programmes, or for mentoring programmes and STEM experience workshops organised by one of the Phortify partners.</p>"
+   ],
+   "language": [
+    "en"
+   ],
+   "title": [
+    "Specialised Education Programmes in Key Capacity Areas"
+   ],
+   "type": [
+    "8"
+   ],
+   "esST_checksum": [
+    "04804463E5264436E5DE23CAE27EC5CF4DD548A7D5529BBD9FAC0B100977D59B"
+   ],
+   "duration": [],
+   "destinationDetails": [
+    "<p><strong><u>Phortify Internship (Traineeship) Grants</u></strong></p><p>Under this call, Phortify internships refer to short-term, practice-oriented placements, as foreseen in the Phortify Grant Agreement. They are learning-based activities and do not constitute employment.</p><p>The Phortify Internship Grants support both students enrolled in Phortify Master’s Degree Programmes and students who are not enrolled in a Phortify Master’s programme, provided that the internship is Phortify-labelled, aligned with the objectives of the Phortify project, and carried out in accordance with the Phortify Grant Agreement.</p><p><strong>Participating partners:</strong></p><p><strong>Activer Fiber Systems (AFS):</strong></p><p>- <a href=\"https://www.afs-jena.de/careers/\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.afs-jena.de/</a></p><p><strong>ICFO - The Institute of Photonic Sciences:</strong></p><p>- <a href=\"https://www.icfo.eu/\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.icfo.eu/</a></p><p><strong><em>Eindhoven University of Technology (TU/e):</em></strong></p><p><em>- </em><a href=\"https://www.tue.nl/en/education/graduate-school/master-applied-physics/?utm_source=google&utm_medium=cpc&amp;campaignid=19975994318&amp;adgroupid=144907281061&amp;gad_source=1&amp;gad_campaignid=19975994318&amp;gbraid=0AAAAACzJ235XLtLKXGAxfPNYVWgGCo5hS&amp;gclid=Cj0KCQiA1czLBhDhARIsAIEc7uj60MigBQCj3GnI5duBuU67Ydd6xbC6jXf7R4qujFx0m-ajn0UXwCcaAtHqEALw_wcB\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Applied Physics</a></p><p>- Master of Science in Electrical Engineering:<strong> </strong><a href=\"https://www.tue.nl/en/education/graduate-school/masters-track-semiconductor-devices-and-technology\" rel=\"noopener noreferrer\" target=\"_blank\">track (1) Semicon Devices</a> and <a href=\"https://www.tue.nl/en/education/graduate-school/masters-track-connected-world-technologies\" rel=\"noopener noreferrer\" target=\"_blank\">track (2) Connected World Technologies</a></p><p><strong><em>Warsaw University of Technology (WUT): </em></strong></p><p><em>- </em><a href=\"https://www.students.pw.edu.pl/index.php/Studies-Offer/M.Sc.-offer/Mechatronic-Devices-and-Systems\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Mechatronics</a></p><p>- <a href=\"https://www.students.pw.edu.pl/Studies-Offer/M.Sc.-offer/Photonics\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science In Photonics</a></p><p><strong><em>Friedrich Schiller University (FSU):</em></strong></p><p><em>- </em><a href=\"https://www.asp.uni-jena.de/74/application\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Photonics</a></p><p>- <a href=\"https://www.asp.uni-jena.de/9691/application\" rel=\"noopener noreferrer\" target=\"_blank\">Master of Science in Quantum Science &amp; Technology</a></p><p><br></p><p><strong><u>How to apply for funding</u></strong></p><p>Funding opportunities will be advertised through (1) the EU Funding &amp; Tenders Portal, (2) the official Phortify website (<a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">https://phortify.eu/my-phortify/</a>) and (3) the official Phortify partner websites.</p><p>Applications for Phortify funding must be submitted via the Phortify website. Applicants are required to consult the dedicated <strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">MyPhortify</a> page</strong>, where all funding opportunities available under this pilot call are listed together with <strong>detailed application instructions and links to the relevant local application forms.</strong></p><p><strong><u>Nationality eligibility</u></strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Applicants must be nationals of an EU Member State, an associated country, or a country with which the European Union has an ongoing cooperation agreement under the Digital Europe Programme.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Eligible countries include, inter alia, countries participating in Digital Partnerships, Trade and Technology Councils, digital dialogues, or other forms of ongoing international cooperation with the European Commission in the field of digital technologies.</li></ol><p>The authoritative list of eligible countries will be published as part of this call and may be updated in accordance with European Commission guidance.</p><p><strong><u>Eligibility</u></strong></p><p>Under this call, Phortify Internship Grants may be awarded to students belonging to one of the following categories:</p><p><strong>Category A – Phortify master degree-seeking students</strong></p><p>Students who are enrolled in one of the Phortify Master’s Degree Programmes offered by the consortium universities and who undertake a Phortify-related internship during their period of study.</p><p><strong>Category B – Phortify non-degree seeking students participating in Phortify student activities</strong></p><p>Students who are not enrolled in a Phortify Master’s Degree Programme but who participate in a Phortify-labelled internship, as foreseen under the Phortify Grant Agreement and implemented under the responsibility of a Phortify partner institution.</p><p>In <u>all cases</u>, eligible applicants must be students at the time of the internship, and the internship must:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>be directly related to the thematic areas and objectives of the Phortify project;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>contribute to the academic and professional development of the student;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>be carried out during the student’s period of study;</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>be implemented under the responsibility of a Phortify partner institution.</li></ol><p><strong>Applicants must submit the following documentation:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Latest official academic BSc and MSc (if applicable) transcripts</strong></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>A Phortify-specific motivation letter</strong>, describing the applicant’s motivation for applying for Phortify funding and their alignment with the objectives of the Phortify project</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>A curriculum vitae</strong> (CV)</li></ol><p>Applications that fail to meet the minimum eligibility requirements or that do not include the required documentation will be declared ineligible and will not be further evaluated.</p><p><strong><u>Evaluation and selection</u></strong></p><p>The predefined evaluation framework applicable to this call is published on the <a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify website</a> as a dedicated evaluation framework document and applies to all partner institutions.</p><p><strong>1. Purpose and Scope</strong></p><p>This description defines the evaluation framework applied to applications submitted under the Phortify Internship Grants – Pilot Call.</p><p>The framework ensures transparency, equal treatment of applicants, consistency across partner institutions, and alignment with the objectives of the Phortify project, including its Diversity, Equity and Inclusion (DEI) principles.</p><p><strong>2. Evaluation Principles</strong></p><p>The evaluation process is based on the following principles:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Transparency and traceability of decisions</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Equal and fair treatment of all applicants</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Merit-based selection</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Consideration of DEI objectives in line with EU guidance</li></ol><p><strong>3. Evaluation Process Overview</strong></p><p>The evaluation consists of two sequential stages:</p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Eligibility verification (pass/fail)</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Comparative assessment and ranking</li></ol><p><strong>4. &nbsp;Stage 1 – Eligibility Verification</strong></p><p>Applications are checked for compliance with all eligibility requirements defined in the call text. Applicants must submit all required supporting documentation, including academic transcripts, a Phortify-specific motivation letter, and a curriculum vitae (CV).</p><p>Applications that fail to meet the eligibility requirements or that do not include the required documentation are declared ineligible and are not further evaluated.</p><p><strong>5.&nbsp;&nbsp;&nbsp;Stage 2 – Comparative Assessment</strong></p><p>Eligible applications are assessed comparatively using the criteria below. Each criterion is scored independently on a scale from 0 to 5 points.</p><p><strong><u>Evaluation Criteria</u></strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Academic Excellence (0/5):</strong> Academic performance, relevance of previous studies, and preparedness for the proposed internship.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Motivation and Alignment with Phortify Objectives (0/5):</strong> Quality, coherence, and relevance of the motivation letter, including alignment with Phortify’s educational and societal objectives.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Overall Applicant Profile (0/5):</strong> Skills, experience, background, and potential contribution to the Phortify community, as reflected in the CV.</li></ol><p>Maximum total score: 15 points.</p><p><strong><u>Ranking and Allocation of Funding</u></strong></p><p>Funding under this call is awarded following a <strong>rolling call</strong> procedure. Applications may be submitted at any time while the call is open. Applications are <strong>evaluated at regular intervals, typically every 2 to 3 months</strong>, or earlier if the number of submitted applications or budget availability so requires.</p><p>Following each evaluation round, eligible applications are ranked in order of merit, and funding is allocated until the available budget under this call is exhausted. <strong>In cases of oversubscription</strong>, priority is given to higher-ranked applications. Where applications receive identical or comparable evaluation results, tie-break rules promoting underrepresented groups, including women and students from disadvantaged socio-economic backgrounds, will be applied in line with Phortify DEI objectives.</p><p><strong><u>Selection Committees</u></strong></p><p>Applications are evaluated by local selection committees established by the Phortify partner institutions. Committees apply this evaluation framework consistently and impartially. Members must declare any conflicts of interest and ensure appropriate mitigation measures.</p><p><strong><u>Documentation and transparency</u></strong></p><p>Evaluation outcomes and funding decisions are documented by the partner institutions. Awarded grants are communicated to the Phortify Coordinator. Aggregate data will be reported in accordance with the project’s reporting obligations.</p><p><strong><u>Available funding under this call</u></strong></p><p><strong>Type and duration of financial support</strong></p><p>Financial support under this call is provided either as a monthly allowance or as a lump sum, depending on the Phortify partner institution.</p><p>Monthly allowances are paid for the actual duration of the internship, subject to partner-specific conditions. Lump-sum grants are not linked to a fixed duration and are intended to contribute to the overall costs associated with the internship, such as travel, accommodation, and subsistence.</p><p><strong>AFS:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 1.200/month for master students </a></p><p><strong>-</strong> <a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 800/month for bachelor students</a></p><p><strong>ICFO:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 600/month for a maximum duration of 6 months</a></p><p><strong>TU/e:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 2.000 - lump sum not linked to duration</a></p><p><strong>WUT:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 2.000 - lump sum not linked to duration</a></p><p><strong>FSU:</strong></p><p><strong>- </strong><a href=\"https://phortify.eu/my-phortify/\" rel=\"noopener noreferrer\" target=\"_blank\">Phortify Internship Grant of € 1.500 - lump sum not linked to duration</a></p><p><br></p><p><strong><em>Financial support may only be used for the activities listed above; no other activities are eligible.</em></strong></p>"
+   ],
+   "esST_FileName": [
+    "file.txt"
+   ],
+   "ccm2Id": [
+    "46813062"
+   ],
+   "callccm2Id": [
+    "12902"
+   ],
+   "DATASOURCE": [
+    "SEDIA"
+   ],
+   "REFERENCE": [
+    "12902COMPETITIVE_CALLen"
+   ],
+   "projectAcronym": [
+    "PHORTIFY"
+   ],
+   "callTitle": [
+    "Phortify Internship (Traineeship) Grants - Pilot Call"
+   ],
+   "frameworkProgramme": [
+    "43152860"
+   ],
+   "budget": [
+    "91800"
+   ],
+   "identifier": [
+    "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY"
+   ],
+   "furtherInformation": [
+    "<p><strong><u>Disclaimer:</u></strong></p><p>This call (as well as the financial support provided through it) is NOT an EU action. This call is launched solely by Phortify. The financial support to the selected successful applicants will be provided directly by Phortify in its own name and under its own responsibility. Phortify’s responsibility includes the preparation and drafting of this call as well as the selection of successful applicants who will receive the said financial support. The publication of this call in the EU Funding & Tenders Portal is made solely for information purposes with the aim of increasing the visibility of this call to the general public, including to potential applicants (i.e. students). The said publication shall not be construed as direct or indirect approval of the content and conditions of this call by the relevant EU authorities or as any form of waiver from the above-described responsibility of Phortify.</p>"
+   ],
+   "caName": [
+    "Phortify Internship (Traineeship) Grants - Pilot Call"
+   ],
+   "es_ContentType": [
+    "text/plain"
+   ],
+   "esDA_FirstIngestDate": [
+    "2026-02-04T11:21:23.731+0100"
+   ],
+   "programmePeriod": [
+    "2021 - 2027"
+   ],
+   "deadlineDate": [
+    "2027-02-03T23:59:00.000+0000"
+   ],
+   "esDA_IngestDate": [
+    "2026-05-19T14:05:37.968+0200"
+   ],
+   "closingDate": [
+    "2026-05-19T00:00:00Z"
+   ],
+   "url": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062"
+   ],
+   "es_Combine": [
+    "1"
+   ],
+   "esST_URL": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062"
+   ],
+   "esDA_QueueDate": [
+    "2026-05-19T14:05:37.954+0200"
+   ],
+   "projectName": [
+    "PHOtonics education netwoRk for nexT-gen Innovation and  digital skills excellence For industrY and society"
+   ],
+   "projectId": [
+    "101226191"
+   ],
+   "startDate": [
+    "2026-02-04T00:00:00.000+0000"
+   ],
+   "deadlineModel": [
+    "single-stage"
+   ],
+   "status": [
+    "31094502"
+   ]
+  },
+  "enrichedMetadata": {},
+  "children": [],
+  "highlightedFragments": [],
+  "citation": "Specialised Education Programmes in Key Capacity Areas. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46813062"
+ },
+ {
+  "apiVersion": "2.160",
+  "reference": "13328COMPETITIVE_CALLen",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596",
+  "contentType": "text/plain",
+  "language": "en",
+  "databaseLabel": "SEDIA",
+  "database": "SEDIA",
+  "summary": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
+  "weight": 3.0,
+  "groupById": "1",
+  "content": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
+  "accessRestriction": false,
+  "checksum": "ABDE8BED77EAD1067E5B41AA57547333806EF57917ABBE1CC139EB41143F5F2D",
+  "metadata": {
+   "es_SortDate": [
+    "2026-02-18T00:00:00.000+0000"
+   ],
+   "beneficiaryAdministration": [
+    "<p>After viewing the terms and conditions, the FuseNet member institutions must submit their proposal to the FuseNet Executive Office. The submitted proposals will be evaluated by the FuseNet Board of Governors. The awarded institution will be notified via email of the decision.</p>"
+   ],
+   "sortStatus": [
+    "1"
+   ],
+   "description": [
+    "<p>As part of its activities, FuseNet supports the FuseNet member institutions with the organisation of mini-workshops. These are small-scale workshops that aim to connect young talents with experienced researchers. They have the set-up of masterclasses on a dedicated topic, include interaction between experts and students and are organised for either MSc or PhD students. Such events typically last 2–5 days. This call is for mini-workshops that are to be organised before the end of this year.</p>"
+   ],
+   "language": [
+    "en"
+   ],
+   "title": [
+    "Euratom-Adhoc-2021-2027"
+   ],
+   "type": [
+    "8"
+   ],
+   "esST_checksum": [
+    "ABDE8BED77EAD1067E5B41AA57547333806EF57917ABBE1CC139EB41143F5F2D"
+   ],
+   "duration": [
+    "Between 2 and 5 days"
+   ],
+   "destinationDetails": [
+    "<p>After viewing the terms and conditions, the FuseNet member institutions must submit their proposal to the FuseNet Executive Office. The submitted proposals will be evaluated by the FuseNet Board of Governors. The awarded institution will be notified via email of the decision.</p>"
+   ],
+   "esST_FileName": [
+    "file.txt"
+   ],
+   "ccm2Id": [
+    "43549596"
+   ],
+   "callccm2Id": [
+    "13328"
+   ],
+   "DATASOURCE": [
+    "SEDIA"
+   ],
+   "REFERENCE": [
+    "13328COMPETITIVE_CALLen"
+   ],
+   "projectAcronym": [
+    "EUROfusion"
+   ],
+   "callTitle": [
+    "FuseNet Call for the Organisation of Mini-Workshops in Fusion"
+   ],
+   "frameworkProgramme": [
+    "43298916"
+   ],
+   "budget": [
+    "10000"
+   ],
+   "identifier": [
+    "EURATOM-2021-ADHOC-IBA"
+   ],
+   "furtherInformation": [
+    "<p>The terms and conditions of the call are available at the FuseNet website:</p><p><u><a href=\"https://fusenet.eu/education/support/workshops\" rel=\"noopener noreferrer\" target=\"_blank\">https://fusenet.eu/education/support/workshops</a></u></p>"
+   ],
+   "caName": [
+    "FuseNet Call for the Organisation of Mini-Workshops in Fusion"
+   ],
+   "es_ContentType": [
+    "text/plain"
+   ],
+   "esDA_FirstIngestDate": [
+    "2026-02-19T12:59:40.163+0100"
+   ],
+   "programmePeriod": [
+    "2021 - 2027"
+   ],
+   "deadlineDate": [
+    "2026-12-31T23:59:00.000+0000"
+   ],
+   "esDA_IngestDate": [
+    "2026-05-19T14:05:28.745+0200"
+   ],
+   "closingDate": [
+    "2026-05-19T00:00:00Z"
+   ],
+   "url": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596"
+   ],
+   "es_Combine": [
+    "1"
+   ],
+   "esST_URL": [
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596"
+   ],
+   "esDA_QueueDate": [
+    "2026-05-19T14:05:28.728+0200"
+   ],
+   "projectName": [
+    "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium"
+   ],
+   "projectId": [
+    "101052200"
+   ],
+   "startDate": [
+    "2026-02-18T00:00:00.000+0000"
+   ],
+   "deadlineModel": [
+    "single-stage"
+   ],
+   "status": [
+    "31094502"
+   ]
+  },
+  "enrichedMetadata": {},
+  "children": [],
+  "highlightedFragments": [],
+  "citation": "Euratom-Adhoc-2021-2027. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596"
+ }
+]
