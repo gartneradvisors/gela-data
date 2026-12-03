@@ -8,7 +8,7 @@ Call log:
   - navigating to "https://www.minhacienda.gov.co/normativa/proyectos-de-decretos", waiting until "domcontentloaded"
 
 == mincit-dec: https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026
-   43 proyectos en la página, 43 con cierre de comentarios, 1 nuevos
+   43 proyectos en la página, 43 con cierre de comentarios, 0 nuevos
 == mincit-res: https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026
    8 proyectos en la página, 8 con cierre de comentarios, 0 nuevos
 == mincit-cir: https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026
@@ -25,4 +25,4 @@ Call log:
 Call log:
   - navigating to "https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026", waiting until "domcontentloaded"
 
-Listo: 47 proyectos en co.json (4 abiertos)
+Listo: 46 proyectos en co.json (4 abiertos)
