@@ -369,7 +369,7 @@ def ungm(state):
                 cells = row.select('.tableCell')
                 txt = [re.sub(r'\s+', ' ', c.get_text(' ', strip=True)) for c in cells]
                 tnode = row.select_one('.resultTitle') or (cells[1] if len(cells) > 1 else row)
-                title = re.sub(r'\s+Open$', '', tnode.get_text(' ', strip=True))
+                title = re.sub(r'\s+Open(\s+in a new window)?$', '', tnode.get_text(' ', strip=True))
                 dl = row.select_one('.deadline')
                 deadline = dmy_en(dl.get_text(' ', strip=True) if dl else ' '.join(txt))
                 agency = (row.select_one('.resultAgency') or row).get_text(' ', strip=True)[:60]
