@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11435008",
-  "referencia_del_proceso": "ICCU-MC-072-2026",
-  "entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
-  "departamento_entidad": "Distrito Capital de Bogotá",
-  "ciudad_entidad": "Bogotá",
-  "nombre_del_procedimiento": "ICCU-MC-072-2026",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y LEGAL PARA LA TERMINACIÓN DE LA REMODELACIÓN DEL CENTRO DE SALUD DE PANDI, CUNDINAMARCA.",
-  "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "109090910",
-  "fecha_de_recepcion_de": "2026-12-03T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-26T19:10:05.235",
-  "duracion": "6",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288693"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11433325",
-  "referencia_del_proceso": "CMA-005-2026 (Presentación de oferta)",
-  "entidad": "MUNICIPIO DE CERETE",
-  "departamento_entidad": "Córdoba",
-  "ciudad_entidad": "Cereté",
-  "nombre_del_procedimiento": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; FINANCIERA; CONTABLE Y JURIDICA PARA LA CONSTRUCCIÓN DE ESTUFAS ECOEFICIENTES PARA LAS FAMILIAS DE LA ZONA RURAL Y OTRAS MEDIDAS DE MITIGACIÓN AL CAMBIO CLIMÁTIC",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE Y JURIDICA PARA LA CONSTRUCCIÓN DE ESTUFAS ECOEFICIENTES PARA LAS FAMILIAS DE LA ZONA RURAL Y OTRAS MEDIDAS DE MITIGACIÓN AL CAMBIO CLIMÁTICO DEL MUNICIPIO DE CERETÉ, DEPARTAMENTO DE CÓRDOBA",
+  "id_del_proceso": "CO1.REQ.11412402",
+  "referencia_del_proceso": "CMA-009-2026",
+  "entidad": "MUNICIPIO DE AGUSTIN CODAZZI",
+  "departamento_entidad": "Cesar",
+  "ciudad_entidad": "Agustín Codazzi",
+  "nombre_del_procedimiento": "INTERVENTORÍA TECNICA; ADMINISTRATIVA; AMBIENTAL Y FINANCIERA PARA EL FORTALECIMIENTO AGRICOLA MEDIANTE SOLUCIONES DE RIEGO PARA LOS CAMPESINOS DE LAS DIFERENTES VEREDAS DEL MUNICIPIO DE AGUSTIN CODAZ",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TECNICA, ADMINISTRATIVA,\nAMBIENTAL Y FINANCIERA PARA EL FORTALECIMIENTO AGRICOLA MEDIANTE\nSOLUCIONES DE RIEGO PARA LOS CAMPESINOS DE LAS DIFERENTES VEREDAS\nDEL MUNICIPIO DE AGUSTIN CODAZZI - CESAR.",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "53712598",
-  "fecha_de_recepcion_de": "2026-12-03T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-26T14:37:06.612",
-  "duracion": "4",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11286514"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11442414",
-  "referencia_del_proceso": "SMC-MS-1072026",
-  "entidad": "MUNICIPIO DE SOGAMOSO",
-  "departamento_entidad": "Boyacá",
-  "ciudad_entidad": "Sogamoso",
-  "nombre_del_procedimiento": "INTERVENTORIA DEMOLICION COLISEO",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA INTEGRAL PARA LA EJECUCION DE LA OBRA DE LA DEMOLICIÓN DEL ESCENARIO DEPORTIVO COLISEO CUBIERTO ALFONSO PATIÑO ROSELLI COMO MEDIDA DE REDUCCIÓN DEL RIESGO DE COLAPSO EN EL MUNICIPIO DE SOGAMOSO.",
-  "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "77999933",
-  "fecha_de_recepcion_de": "2026-12-03T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-27T17:46:54.319",
+  "precio_base": "67946148",
+  "fecha_de_recepcion_de": "2026-12-04T04:30:00.000",
+  "fecha_de_publicacion_del": "2026-11-23T11:58:39.142",
   "duracion": "2",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295105"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11265914"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11452934",
+  "referencia_del_proceso": "CM-TA-009-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO DE TAME",
+  "departamento_entidad": "Arauca",
+  "ciudad_entidad": "Tame",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL AL PROYECTO DE  MEJORAMIENTO DE VÍAS TERCIARIAS EN EL MUNICIPIO DE TAME; DEPARTAMENTO DE ARAUCA  (Presentación de oferta)",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL AL PROYECTO DE  MEJORAMIENTO DE VÍAS TERCIARIAS EN EL MUNICIPIO DE TAME, DEPARTAMENTO DE ARAUCA",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "96285963",
+  "fecha_de_recepcion_de": "2026-12-04T07:00:00.000",
+  "fecha_de_publicacion_del": "2026-11-30T20:07:55.241",
+  "duracion": "3",
+  "unidad_de_duracion": "Mes(es)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304766"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11416668",
+  "referencia_del_proceso": "CMA-009-2026",
+  "entidad": "CORMACARENA",
+  "departamento_entidad": "Meta",
+  "ciudad_entidad": "Villavicencio",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; LEGAL Y AMBIENTAL AL CONTRATO  CONSTRUCCIÓN DE OBRAS DE MITIGACIÓN Y PROTECCIÓN SOBRE LA MARGEN DERECHA DEL RÍO GUAYURIBA; VEREDA BRISAS DEL GUAYURIB",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL Y AMBIENTAL AL CONTRATO  CONSTRUCCIÓN DE OBRAS DE MITIGACIÓN Y PROTECCIÓN SOBRE LA MARGEN DERECHA DEL RÍO GUAYURIBA, VEREDA BRISAS DEL GUAYURIBA, EN EL MUNICIPIO DE ACACÍAS, META, PARA LA REDUCCIÓN DEL RIESGO DE INUNDACIÓN Y CONTROL DE PROCESOS EROSIVOS",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "62406837",
+  "fecha_de_recepcion_de": "2026-12-04T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-11-23T21:14:39.146",
+  "duracion": "3",
+  "unidad_de_duracion": "Mes(es)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11269829"
   }
  }
 ]
