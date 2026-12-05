@@ -57,6 +57,27 @@ def plain(html, n=None):
     return t[:n] if n else t
 
 
+EMAIL = re.compile(r'[\w.+-]+@[\w-]+(?:\.[\w-]+)+')
+PHONE = re.compile(r'(?<![\w/.-])\+\d[\d ()./-]{7,}\d')
+
+
+def safe(text):
+    """El repo es público: fuera correos y teléfonos de los avisos (siguen en la fuente oficial)."""
+    return PHONE.sub('[ver fuente]', EMAIL.sub('[correo en la fuente]', text))
+
+
+def dump(name, obj, limit):
+    """Muestra cruda para revisar cambios de formato, sin campos de contacto."""
+    def clean(x):
+        if isinstance(x, dict):
+            return {k: clean(v) for k, v in x.items() if not re.search(r'contact|email|phone', k, re.I)}
+        if isinstance(x, list):
+            return [clean(v) for v in x]
+        return x
+    DEBUG.mkdir(exist_ok=True)
+    (DEBUG / name).write_text(safe(json.dumps(clean(obj), ensure_ascii=False, indent=1)[:limit]))
+
+
 def first(v):
     if isinstance(v, list):
         return v[0] if v else None
@@ -174,8 +195,7 @@ def sedia():
             res = j.get('results') or []
             total = j.get('totalResults', total)
             if page == 1:
-                DEBUG.mkdir(exist_ok=True)
-                (DEBUG / f'sedia-{kind}.json').write_text(json.dumps(res[:3], ensure_ascii=False, indent=1)[:60000])
+                dump(f'sedia-{kind}.json', res[:3], 60000)
             for it in res:
                 m = it.get('metadata') or {}
                 ident = first(m.get('identifier')) or first(m.get('reference')) or it.get('reference')
@@ -242,8 +262,7 @@ def ted():
         j = r.json()
         notices = j.get('notices') or []
         if page == 1:
-            DEBUG.mkdir(exist_ok=True)
-            (DEBUG / 'ted.json').write_text(json.dumps(notices[:3], ensure_ascii=False, indent=1)[:40000])
+            dump('ted.json', notices[:3], 40000)
         for n in notices:
             pub = n.get('publication-number')
             if not pub:
@@ -320,7 +339,7 @@ def requirements(text):
         r['remote'] = True
     if re.search(r'presencial|on[- ]site|in[- ]person|duty station|lugar de (trabajo|ejecuci)', low):
         r['onsite'] = True
-    m = re.search(r'(\d{1,3})\s*(meses|months|d[ií]as|days|semanas|weeks)', low)
+    m = re.search(r'(?:duraci[oó]n|duration|per[ií]odo|period|plazo de ejecuci[oó]n)[^.\d]{0,40}?(\d{1,3})\s*(meses|months|d[ií]as|days|semanas|weeks)', low)
     if m:
         r['duration'] = f"{m[1]} {m[2]}"
     m = re.search(r'(nacionalidad \w+|nationals? of [A-Z][a-z]+|ciudadan[oa]s? \w+)', t)
@@ -361,7 +380,7 @@ def ungm(state):
                 raise RuntimeError(f'UNGM {r.status_code}')
             if pg == 0:
                 DEBUG.mkdir(exist_ok=True)
-                (DEBUG / f'ungm-{kind}.html').write_text(r.text[:30000])
+                (DEBUG / f'ungm-{kind}.html').write_text(safe(r.text[:30000]))
             soup = BeautifulSoup(r.text, 'lxml')
             found = 0
             for row in soup.select('.dataRow[data-noticeid]'):
@@ -378,6 +397,9 @@ def ungm(state):
                 found += 1
                 if deadline and deadline < TODAY.isoformat():
                     continue
+                isos = [LATAM_ISO[c.strip()] for c in country.split(',') if c.strip() in LATAM_ISO]
+                if not any(x not in ('DE', 'ES') for x in isos):
+                    continue  # el filtro de país de UNGM no siempre se aplica: solo América Latina
                 text = cache.get(nid)
                 if text is None and kind == 'consultoria' and len([k for k in cache if cache[k]]) < 4000:
                     try:  # el detalle trae la descripción y los requisitos
@@ -417,8 +439,7 @@ def worldbank():
         j = r.json()
         notes = j.get('procnotices') or []
         if os_ == 0:
-            DEBUG.mkdir(exist_ok=True)
-            (DEBUG / 'worldbank.json').write_text(json.dumps(notes[:3], ensure_ascii=False, indent=1)[:30000])
+            dump('worldbank.json', notes[:3], 30000)
         for n in notes:
             ctry = n.get('project_ctry_name') or ''
             iso2 = LATAM_ISO.get(ctry)
@@ -468,8 +489,7 @@ def secop():
     if r.status_code != 200:
         raise RuntimeError(f'SECOP {r.status_code}: {r.text[:200]}')
     data = r.json()
-    DEBUG.mkdir(exist_ok=True)
-    (DEBUG / 'secop.json').write_text(json.dumps(data[:3], ensure_ascii=False, indent=1)[:20000])
+    dump('secop.json', data[:3], 20000)
     rows = []
     for p in data:
         dl = iso(p.get('fecha_de_recepcion_de'))
@@ -480,9 +500,12 @@ def secop():
             val = round(float(p.get('precio_base') or 0))
         except Exception:
             val = 0
+        name = plain(p.get('nombre_del_procedimiento'), 300)
+        if not name or re.fullmatch(r'[A-Z0-9 .\-_/]+', name):
+            name = (desc[:200] + ('…' if len(desc) > 200 else '')) if desc else name  # el nombre suele ser solo el código
         rows.append({
             'id': f'secop:{p.get("id_del_proceso")}', 'src': 'secop', 'kind': 'licitacion' if 'Concurso' in (p.get('modalidad_de_contratacion') or '') else 'consultoria',
-            'who': 'ambos', 'title': plain(p.get('nombre_del_procedimiento') or desc, 300), 'ident': p.get('referencia_del_proceso') or p.get('id_del_proceso'),
+            'who': 'ambos', 'title': name, 'ident': p.get('referencia_del_proceso') or p.get('id_del_proceso'),
             'buyer': plain(p.get('entidad'), 160), 'buyerCountry': 'Colombia', 'countries': ['CO'], 'place': ', '.join(x for x in (p.get('ciudad_entidad'), p.get('departamento_entidad')) if x),
             'programme': f'SECOP II · {p.get("modalidad_de_contratacion")}', 'status': 'abierta', 'opens': iso(p.get('fecha_de_publicacion_del')),
             'deadline': dl, 'deadlines': [dl] if dl else [], 'budget': ({'total': val, 'currency': 'COP'} if val else {}),
@@ -653,8 +676,8 @@ def main():
     calls.sort(key=lambda c: (c.get('deadline') or '9999', c['title']))
     out = {'updated': now(), 'health': health, 'calls': calls, 'watch': watched,
            'note': 'Fuentes públicas: Funding & Tenders Portal de la UE (SEDIA), TED, UNGM (ONU), Banco Mundial, SECOP II (datos.gov.co), ReliefWeb y páginas oficiales vigiladas.'}
-    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
-    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
+    OUT.write_text(safe(json.dumps(out, ensure_ascii=False, separators=(',', ':'))))
+    STATE.write_text(safe(json.dumps(state, ensure_ascii=False, indent=1)))
     log(f'Listo: {len(calls)} convocatorias, {len(watched)} páginas vigiladas')
     if not only and not any(health.get(k, {}).get('ok') for k in ('sedia', 'ted', 'ungm', 'worldbank', 'secop')):
         sys.exit(1)
