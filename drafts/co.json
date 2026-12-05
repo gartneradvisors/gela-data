@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T14:07:50+00:00",
+ "asOf": "2026-12-05T00:04:00+00:00",
  "today": "2026-12-04",
  "sources": [
   {
@@ -24,9 +24,10 @@
    "id": "minhacienda",
    "entity": "MinHacienda",
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-decretos",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.minhacienda.gov.co/normativa/proyectos-de-decretos\nCall log:\n  - navigating to \"https://www.minhacienda.gov.co/normativa/proyectos-de-decretos\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 8,
+   "dated": 7,
+   "error": null
   },
   {
    "id": "mincit-dec",
@@ -68,9 +69,10 @@
    "id": "dian",
    "entity": "DIAN",
    "url": "https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 31,
+   "dated": 31,
+   "error": null
   },
   {
    "id": "dnp",
@@ -87,7 +89,7 @@
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026",
    "ok": false,
    "n": 0,
-   "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026\nCall log:\n  - navigating to \"https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026\", waiting until \"domcontentloaded\"\n"
+   "error": "La página bloqueó la lectura (anti-bots); se reintenta en la próxima corrida"
   }
  ],
  "items": [
@@ -102,6 +104,18 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "5fe8076613c5",
+   "src": "minhacienda",
+   "entity": "MinHacienda",
+   "kind": "decreto",
+   "title": "PD \"Por el cual se modifica el Decreto 2555 de 2010 en lo relacionado con las excepciones a las operaciones computables en el cumplimiento de los límites establecidos en las normas para la identificación y gestión de las grandes exposiciones y concentración de riesgo de los establecimientos de crédito\"",
+   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/excepciones+a+las+operaciones+computables+.jpeg/2ca93622-93d7-13c7-fa5a-73c9929e10f9?t=1796428118487",
+   "published": "2026-12-04",
+   "from": "2026-12-04",
+   "until": "2026-12-19",
+   "firstSeen": "2026-12-04"
+  },
+  {
    "id": "1d317a4c1e1e",
    "src": "mincit-dec",
    "entity": "MinCIT",
@@ -112,6 +126,18 @@
    "from": "2026-12-02",
    "until": "2026-12-16",
    "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "6abcd0e62e1a",
+   "src": "minhacienda",
+   "entity": "MinHacienda",
+   "kind": "decreto",
+   "title": "PD \"Por el cual se modifica los artículos 2.19.1. y 2.19.7 del Decreto 1068 de 2015, Decreto Único Reglamentario del Sector Hacienda y Crédito Público, en lo relacionado con el Fondo Nacional para el Desarrollo de la Infraestructura – FONDES.\"",
+   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD+Decreto+Fondes+con+la+memoria+justificativa.pdf/76f2ba0e-7b9b-3120-79f9-6187cc3e0ad7?t=1796404340576",
+   "published": "2026-12-04",
+   "from": "2026-12-04",
+   "until": "2026-12-14",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "a8f747a76d5f",
