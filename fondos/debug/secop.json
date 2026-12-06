@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11412402",
-  "referencia_del_proceso": "CMA-009-2026",
-  "entidad": "MUNICIPIO DE AGUSTIN CODAZZI",
-  "departamento_entidad": "Cesar",
-  "ciudad_entidad": "Agustín Codazzi",
-  "nombre_del_procedimiento": "INTERVENTORÍA TECNICA; ADMINISTRATIVA; AMBIENTAL Y FINANCIERA PARA EL FORTALECIMIENTO AGRICOLA MEDIANTE SOLUCIONES DE RIEGO PARA LOS CAMPESINOS DE LAS DIFERENTES VEREDAS DEL MUNICIPIO DE AGUSTIN CODAZ",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TECNICA, ADMINISTRATIVA,\nAMBIENTAL Y FINANCIERA PARA EL FORTALECIMIENTO AGRICOLA MEDIANTE\nSOLUCIONES DE RIEGO PARA LOS CAMPESINOS DE LAS DIFERENTES VEREDAS\nDEL MUNICIPIO DE AGUSTIN CODAZZI - CESAR.",
+  "id_del_proceso": "CO1.REQ.11458434",
+  "referencia_del_proceso": "CMA-SVC-004-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO SAN VICENTE DEL CAGUAN",
+  "departamento_entidad": "Caquetá",
+  "ciudad_entidad": "San Vicente Del Caguán",
+  "nombre_del_procedimiento": "CONSULTORÍA PUENTE (Presentación de oferta)",
+  "descripci_n_del_procedimiento": "CONSULTORÍA PARA REALIZAR LOS ESTUDIOS, PRODUCTOS TÉCNICOS Y DISEÑOS CON INGENIERÍA A DETALLE REQUERIDOS PARA LA CONSTRUCCIÓN DE UN PUENTE EN LA QUEBRADA EL PLUMERO, LOCALIZADA EN LA VEREDA GUAMALITO BAJO PLUMERO EN EL MUNICIPIO DE SAN VICENTE DEL CAGUÁN CAQUETÁ",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "67946148",
-  "fecha_de_recepcion_de": "2026-12-04T04:30:00.000",
-  "fecha_de_publicacion_del": "2026-11-23T11:58:39.142",
-  "duracion": "2",
-  "unidad_de_duracion": "Mes(es)",
+  "precio_base": "85000000",
+  "fecha_de_recepcion_de": "2026-12-07T07:30:00.000",
+  "fecha_de_publicacion_del": "2026-12-01T16:14:47.852",
+  "duracion": "40",
+  "unidad_de_duracion": "día(s)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11265914"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310546"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11452934",
-  "referencia_del_proceso": "CM-TA-009-2026 (Presentación de oferta)",
-  "entidad": "MUNICIPIO DE TAME",
-  "departamento_entidad": "Arauca",
-  "ciudad_entidad": "Tame",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL AL PROYECTO DE  MEJORAMIENTO DE VÍAS TERCIARIAS EN EL MUNICIPIO DE TAME; DEPARTAMENTO DE ARAUCA  (Presentación de oferta)",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL AL PROYECTO DE  MEJORAMIENTO DE VÍAS TERCIARIAS EN EL MUNICIPIO DE TAME, DEPARTAMENTO DE ARAUCA",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "96285963",
-  "fecha_de_recepcion_de": "2026-12-04T07:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-30T20:07:55.241",
+  "id_del_proceso": "CO1.REQ.11459330",
+  "referencia_del_proceso": "IPMCIH024-2026",
+  "entidad": "INDERHUILA",
+  "departamento_entidad": "Huila",
+  "ciudad_entidad": "Neiva",
+  "nombre_del_procedimiento": "MINIMA CUANTIA",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, LEGAL Y FINANCIERA AL CONTRATO CUYO OBJETO ES  ADECUACION DE CAMERINOS E ILUMINACION DE LA CANCHA DE FUTBOL DEL MUNICIPIO DE PAICOL, DEPARTAMENTO DEL HUILA",
+  "modalidad_de_contratacion": "Mínima cuantía",
+  "precio_base": "47785016",
+  "fecha_de_recepcion_de": "2026-12-07T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-01T18:32:28.016",
   "duracion": "3",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304766"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312135"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11416668",
-  "referencia_del_proceso": "CMA-009-2026",
-  "entidad": "CORMACARENA",
-  "departamento_entidad": "Meta",
-  "ciudad_entidad": "Villavicencio",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; LEGAL Y AMBIENTAL AL CONTRATO  CONSTRUCCIÓN DE OBRAS DE MITIGACIÓN Y PROTECCIÓN SOBRE LA MARGEN DERECHA DEL RÍO GUAYURIBA; VEREDA BRISAS DEL GUAYURIB",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL Y AMBIENTAL AL CONTRATO  CONSTRUCCIÓN DE OBRAS DE MITIGACIÓN Y PROTECCIÓN SOBRE LA MARGEN DERECHA DEL RÍO GUAYURIBA, VEREDA BRISAS DEL GUAYURIBA, EN EL MUNICIPIO DE ACACÍAS, META, PARA LA REDUCCIÓN DEL RIESGO DE INUNDACIÓN Y CONTROL DE PROCESOS EROSIVOS",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "62406837",
-  "fecha_de_recepcion_de": "2026-12-04T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-23T21:14:39.146",
-  "duracion": "3",
-  "unidad_de_duracion": "Mes(es)",
+  "id_del_proceso": "CO1.REQ.11451061",
+  "referencia_del_proceso": "MC-HIL-028-2026",
+  "entidad": "SENA Regional Huila Grupo de Apoyo Administrativo Mixto",
+  "departamento_entidad": "Huila",
+  "ciudad_entidad": "Neiva",
+  "nombre_del_procedimiento": "SUMINISTRO DE ELEMENTOS PARA LA ATENCIÓN DE EMERGENCIAS; LA RECARGA Y MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EXTINTORES",
+  "descripci_n_del_procedimiento": "41_1010_168 Contratar el suministro de elementos para la atención de emergencias, la recarga y mantenimiento preventivo y correctivo de extintores, el mantenimiento de sistemas de alarma, el suministro e instalación de señalización de seguridad y accesibilidad con enfoque inclusivo, la dotación de botiquines y kits de higiene femenina, así como la ejecución de inspecciones técnicas de seguridad humana y riesgo de incendio, para fortalecer el Sistema de Gestión de Seguridad... Ver Estudio Previo.",
+  "modalidad_de_contratacion": "Mínima cuantía",
+  "precio_base": "30807496",
+  "fecha_de_recepcion_de": "2026-12-07T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-01T11:07:33.728",
+  "duracion": "15",
+  "unidad_de_duracion": "día(s)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11269829"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11307657"
   }
  }
 ]
