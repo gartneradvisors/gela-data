@@ -627,6 +627,58 @@ def now():
     return datetime.now(timezone.utc).isoformat(timespec='seconds')
 
 
+PUBLIC = ROOT / 'public.json'
+FEAT_LAC = re.compile(r'latin america|\bLAC\b|colombia|caribbean|celac|mercosur', re.I)
+FEAT_KW = re.compile(r'impact|evaluation|econom|climate|policy instrument|valoris|commerciali', re.I)
+
+
+def public_summary(calls):
+    """Resumen público para la web (gartneradvisors.de, página de Fondos): solo conteos
+    por grupo y plazo, y 3 convocatorias de muestra. Sin textos completos ni perfiles."""
+    t = TODAY.isoformat()
+    live = [c for c in calls if not c.get('deadline') or c['deadline'] >= t]
+
+    def group(c):
+        if c.get('src') == 'ted':
+            return 'tenders_eu'
+        if c.get('src') in ('secop', 'ungm', 'worldbank', 'reliefweb'):
+            return 'latam_dev'
+        if c.get('kind') == 'subvencion':
+            return 'grants_eu'
+        return 'other_eu'
+
+    def ring(c):
+        d = c.get('deadline')
+        if not d:
+            return 2
+        n = (date.fromisoformat(d[:10]) - TODAY).days
+        return 0 if n <= 30 else 1 if n <= 90 else 2
+
+    counts = {}
+    for c in live:
+        k = (group(c), ring(c))
+        counts[k] = counts.get(k, 0) + 1
+    cells = [{'g': g, 'r': r, 'n': n} for (g, r), n in sorted(counts.items())]
+    min_d = (TODAY + timedelta(days=21)).isoformat()
+    pool = [c for c in live if c.get('kind') == 'subvencion' and c.get('deadline') and c['deadline'] >= min_d and c.get('url')]
+    def tier(c):
+        head = f"{c.get('title', '')} {' '.join(c.get('keywords') or [])}"
+        if FEAT_LAC.search(f"{head} {(c.get('text') or '')[:600]}"):
+            return 0
+        return 1 if FEAT_KW.search(head) else 2
+    pool.sort(key=lambda c: (tier(c), c['deadline']))
+    feat, progs = [], set()
+    for c in pool:
+        pg = (c.get('programme') or '').split(':')[0]
+        if pg in progs:
+            continue
+        progs.add(pg)
+        feat.append({'t': c['title'][:160], 'p': pg, 'd': c['deadline'][:10], 'u': c['url']})
+        if len(feat) == 3:
+            break
+    return {'updated': now(), 'total': len(live), 'cells': cells, 'featured': feat}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--only', default='')
@@ -678,6 +730,7 @@ def main():
            'note': 'Fuentes públicas: Funding & Tenders Portal de la UE (SEDIA), TED, UNGM (ONU), Banco Mundial, SECOP II (datos.gov.co), ReliefWeb y páginas oficiales vigiladas.'}
     OUT.write_text(safe(json.dumps(out, ensure_ascii=False, separators=(',', ':'))))
     STATE.write_text(safe(json.dumps(state, ensure_ascii=False, indent=1)))
+    PUBLIC.write_text(safe(json.dumps(public_summary(calls), ensure_ascii=False, separators=(',', ':'))))
     log(f'Listo: {len(calls)} convocatorias, {len(watched)} páginas vigiladas')
     if not only and not any(health.get(k, {}).get('ok') for k in ('sedia', 'ted', 'ungm', 'worldbank', 'secop')):
         sys.exit(1)
