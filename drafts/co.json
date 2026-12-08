@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-07T17:28:55+00:00",
- "today": "2026-12-07",
+ "asOf": "2026-12-08T05:49:00+00:00",
+ "today": "2026-12-08",
  "sources": [
   {
    "id": "minambiente",
@@ -114,6 +114,18 @@
    "from": "2026-12-04",
    "until": "2026-12-19",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "80d9d3805bed",
+   "src": "minhacienda",
+   "entity": "MinHacienda",
+   "kind": "decreto",
+   "title": "PD \"Por el cual se modifica el Decreto 2555 de 2010 en lo relacionado con las excepciones a las operaciones computables en el cumplimiento de los límites establecidos en las normas para la identificación y gestión de las grandes exposiciones y concentración de riesgo de los establecimientos de crédito\"",
+   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD+y+anexos.pdf/e3f14f3e-7359-5632-3462-cc9c8f70d390?t=1796666226135",
+   "published": "2026-12-04",
+   "from": "2026-12-04",
+   "until": "2026-12-19",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "ece4001000b8",
