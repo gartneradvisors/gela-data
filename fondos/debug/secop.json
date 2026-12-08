@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11458434",
-  "referencia_del_proceso": "CMA-SVC-004-2026 (Presentación de oferta)",
-  "entidad": "MUNICIPIO SAN VICENTE DEL CAGUAN",
-  "departamento_entidad": "Caquetá",
-  "ciudad_entidad": "San Vicente Del Caguán",
-  "nombre_del_procedimiento": "CONSULTORÍA PUENTE (Presentación de oferta)",
-  "descripci_n_del_procedimiento": "CONSULTORÍA PARA REALIZAR LOS ESTUDIOS, PRODUCTOS TÉCNICOS Y DISEÑOS CON INGENIERÍA A DETALLE REQUERIDOS PARA LA CONSTRUCCIÓN DE UN PUENTE EN LA QUEBRADA EL PLUMERO, LOCALIZADA EN LA VEREDA GUAMALITO BAJO PLUMERO EN EL MUNICIPIO DE SAN VICENTE DEL CAGUÁN CAQUETÁ",
+  "id_del_proceso": "CO1.REQ.11401280",
+  "referencia_del_proceso": "CM-003-CAM-2026",
+  "entidad": "CORPORACION AUTONOMA REGIONAL DEL ALTO MAGDALENA",
+  "departamento_entidad": "Huila",
+  "ciudad_entidad": "Neiva",
+  "nombre_del_procedimiento": "ESTUDIOS DETALLADOS DE AMENAZA; VULNERABILIDAD Y RIESGO POR AVENIDAS TORRENCIALES SOBRE CAUCES A PARTIR DE LA COTA 900 MSNMS DE LA CORRIENTE HÍDRICA RIO FRIO AGUAS ARRIBA DE ESTE LÍMITE; INCLUYENDO L",
+  "descripci_n_del_procedimiento": "ESTUDIOS DETALLADOS DE AMENAZA, VULNERABILIDAD Y RIESGO POR AVENIDAS TORRENCIALES SOBRE CAUCES A PARTIR DE LA COTA 900 MSNMS DE LA CORRIENTE HÍDRICA RIO FRIO AGUAS ARRIBA DE ESTE LÍMITE, INCLUYENDO LOS CAUCES DE RIO BLANCO Y RIO NEGRO DEL MUNICIPIO DE RIVERA (HUILA) Y EL ESTUDIO DE ACOTAMIENTO DE LA RONDA HÍDRICA DE UN TRAMO DE LA QUEBRADA EL SALADO (SECTOR ALEDAÑO A LA CARRERA 41 CON CALLE 21 SUR, COSTADO ORIENTAL AGUAS ABAJO DEL RÍO, BARRIO EL LIMONAR DEL MUNICIPIO DE NEIVA), PERTENECIENTE A",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "85000000",
-  "fecha_de_recepcion_de": "2026-12-07T07:30:00.000",
-  "fecha_de_publicacion_del": "2026-12-01T16:14:47.852",
-  "duracion": "40",
-  "unidad_de_duracion": "día(s)",
+  "precio_base": "786579052",
+  "fecha_de_recepcion_de": "2026-12-09T07:00:00.000",
+  "fecha_de_publicacion_del": "2026-11-20T14:53:58.063",
+  "duracion": "4",
+  "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310546"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11257519"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11459330",
-  "referencia_del_proceso": "IPMCIH024-2026",
-  "entidad": "INDERHUILA",
-  "departamento_entidad": "Huila",
-  "ciudad_entidad": "Neiva",
-  "nombre_del_procedimiento": "MINIMA CUANTIA",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, LEGAL Y FINANCIERA AL CONTRATO CUYO OBJETO ES  ADECUACION DE CAMERINOS E ILUMINACION DE LA CANCHA DE FUTBOL DEL MUNICIPIO DE PAICOL, DEPARTAMENTO DEL HUILA",
-  "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "47785016",
-  "fecha_de_recepcion_de": "2026-12-07T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-01T18:32:28.016",
+  "id_del_proceso": "CO1.REQ.11430222",
+  "referencia_del_proceso": "FDLSC CMA 002 2026",
+  "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+  "departamento_entidad": "Distrito Capital de Bogotá",
+  "ciudad_entidad": "Bogotá",
+  "nombre_del_procedimiento": "CONTRATAR LA ELABORACIÓN DE LOS ESTUDIOS Y DISEÑOS ALCALDÍA LOCAL DE SAN CRISTÓBAL",
+  "descripci_n_del_procedimiento": "CONTRATAR LA ELABORACIÓN DE LOS ESTUDIOS Y DISEÑOS PARA LA ADECUACIÓN INTEGRAL DE LA CANCHA DE BALONCESTO DE LA ALCALDÍA LOCAL DE SAN CRISTÓBAL, INCLUYENDO EL COMPONENTE DE GENERACIÓN FOTOVOLTAICA PARA LA SEDE ADMINISTRATIVA, EL MEJORAMIENTO DE LA RECEPCIÓN INSTITUCIONAL, EL DISEÑO DE UNA BATERÍA DE BAÑOS EN EL ÁREA DE CASA CIUDADANA Y LA IMPLEMENTACIÓN DE SISTEMAS DE PROTECCIÓN CONTRA CAÍDAS EN LAS SEDES E INSTALACIONES ADMINISTRADAS POR EL FONDO DE DESARROLLO LOCAL DE SAN CRISTÓBAL",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "160816301",
+  "fecha_de_recepcion_de": "2026-12-09T07:15:00.000",
+  "fecha_de_publicacion_del": "2026-11-25T19:14:58.471",
   "duracion": "3",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312135"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11282296"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11451061",
-  "referencia_del_proceso": "MC-HIL-028-2026",
-  "entidad": "SENA Regional Huila Grupo de Apoyo Administrativo Mixto",
-  "departamento_entidad": "Huila",
-  "ciudad_entidad": "Neiva",
-  "nombre_del_procedimiento": "SUMINISTRO DE ELEMENTOS PARA LA ATENCIÓN DE EMERGENCIAS; LA RECARGA Y MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EXTINTORES",
-  "descripci_n_del_procedimiento": "41_1010_168 Contratar el suministro de elementos para la atención de emergencias, la recarga y mantenimiento preventivo y correctivo de extintores, el mantenimiento de sistemas de alarma, el suministro e instalación de señalización de seguridad y accesibilidad con enfoque inclusivo, la dotación de botiquines y kits de higiene femenina, así como la ejecución de inspecciones técnicas de seguridad humana y riesgo de incendio, para fortalecer el Sistema de Gestión de Seguridad... Ver Estudio Previo.",
-  "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "30807496",
-  "fecha_de_recepcion_de": "2026-12-07T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-01T11:07:33.728",
-  "duracion": "15",
-  "unidad_de_duracion": "día(s)",
+  "id_del_proceso": "CO1.REQ.11387081",
+  "referencia_del_proceso": "FDLUSMECMA-010-2026",
+  "entidad": "ALCALDIA LOCAL DE USME",
+  "departamento_entidad": "Distrito Capital de Bogotá",
+  "ciudad_entidad": "Bogotá",
+  "nombre_del_procedimiento": "INTERVENTORIA VIVIENDA RURAL",
+  "descripci_n_del_procedimiento": "REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA, SOCIAL, AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) del contrato cuyo objeto es:  CONTRATAR A MONTO AGOTABLE LA EJECUCIÓN DE LAS ACTIVIDADES DE PRIORIZACIÓN, EL DIAGNÓSTICO Y LAS OBRAS DE MEJORAMIENTO INTEGRAL DE VIVIENDA RURAL DISPERSA Y/O CONCENTRADA EN LA LOCALIDAD DE USME, BOGOTÁ, DC",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "189949900",
+  "fecha_de_recepcion_de": "2026-12-09T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-11-19T21:53:05.687",
+  "duracion": "8",
+  "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11307657"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11253973"
   }
  }
 ]
