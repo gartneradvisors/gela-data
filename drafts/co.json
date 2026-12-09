@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-09T02:55:08+00:00",
- "today": "2026-12-08",
+ "asOf": "2026-12-09T19:19:44+00:00",
+ "today": "2026-12-09",
  "sources": [
   {
    "id": "minambiente",
@@ -688,29 +688,6 @@
    "until": "2026-10-14",
    "firstSeen": "2026-10-10",
    "summary": "Proyecto de Decreto Transparencia > Proyectos Normativos > Proyecto Decreto Cierra el 14 de octubre de 2026 De conformidad con lo dispuesto en el inciso 2 del numeral 1 del artículo 2.1.2.5.1.4 del Decreto 1081 de 2015, sustituido por el Decreto 385 de 2026, en armonía con el numeral 8 del artículo 8 de la Ley 1437 de 2011, se pone en conocimiento de la ciudadanía y de los grupos de interés el presente proyecto de decreto, acompañado de su memoria justificativa, el cual permanecerá publicado durante cinco (5) días calendario, en atención a la proximidad del inicio del calendario electoral, pre"
-  },
-  {
-   "id": "d8bdcfac77da",
-   "src": "mincit-cir",
-   "entity": "MinCIT",
-   "kind": "circular",
-   "title": "Proyecto de Circular para \"modificación a la Circular 006 de 2026: distribución y administración del contingente de exportación de azúcar sin refinar y panela de la Organización Mundial de Comercio (OMC) a Estados Unidos 2026-2027\". Se publica para recibir comentarios de la ciudadanía y de los grupo",
-   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026/07-10-2026-pc-modificacion-circular-omc-2026-2027.aspx",
-   "published": "2026-10-07",
-   "from": "2026-10-08",
-   "until": "2026-10-09",
-   "firstSeen": "2026-10-10"
-  },
-  {
-   "id": "f4eda0a79da9",
-   "src": "minenergia",
-   "entity": "MinEnergía",
-   "kind": "otro",
-   "title": "Establecer los lineamientos para la aplicación de la medida excepcional de abastecimiento de combustibles líquidos con destino a las plantas térmicas",
-   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/establecer-los-lineamientos-para-la-aplicacion-de-la-medida-excepcional-de-abastecimiento-de-combustibles-liquidos-con-destino-a-las-plantas-termicas/",
-   "from": "2026-10-09",
-   "until": "2026-10-09",
-   "firstSeen": "2026-10-10"
   }
  ]
 }
