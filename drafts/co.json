@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-09T19:19:44+00:00",
- "today": "2026-12-09",
+ "asOf": "2026-12-10T21:15:31+00:00",
+ "today": "2026-12-10",
  "sources": [
   {
    "id": "minambiente",
@@ -69,10 +69,9 @@
    "id": "dian",
    "entity": "DIAN",
    "url": "https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx",
-   "ok": true,
-   "n": 31,
-   "dated": 31,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "dnp",
