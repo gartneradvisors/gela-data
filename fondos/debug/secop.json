@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11401280",
-  "referencia_del_proceso": "CM-003-CAM-2026",
-  "entidad": "CORPORACION AUTONOMA REGIONAL DEL ALTO MAGDALENA",
-  "departamento_entidad": "Huila",
-  "ciudad_entidad": "Neiva",
-  "nombre_del_procedimiento": "ESTUDIOS DETALLADOS DE AMENAZA; VULNERABILIDAD Y RIESGO POR AVENIDAS TORRENCIALES SOBRE CAUCES A PARTIR DE LA COTA 900 MSNMS DE LA CORRIENTE HÍDRICA RIO FRIO AGUAS ARRIBA DE ESTE LÍMITE; INCLUYENDO L",
-  "descripci_n_del_procedimiento": "ESTUDIOS DETALLADOS DE AMENAZA, VULNERABILIDAD Y RIESGO POR AVENIDAS TORRENCIALES SOBRE CAUCES A PARTIR DE LA COTA 900 MSNMS DE LA CORRIENTE HÍDRICA RIO FRIO AGUAS ARRIBA DE ESTE LÍMITE, INCLUYENDO LOS CAUCES DE RIO BLANCO Y RIO NEGRO DEL MUNICIPIO DE RIVERA (HUILA) Y EL ESTUDIO DE ACOTAMIENTO DE LA RONDA HÍDRICA DE UN TRAMO DE LA QUEBRADA EL SALADO (SECTOR ALEDAÑO A LA CARRERA 41 CON CALLE 21 SUR, COSTADO ORIENTAL AGUAS ABAJO DEL RÍO, BARRIO EL LIMONAR DEL MUNICIPIO DE NEIVA), PERTENECIENTE A",
+  "id_del_proceso": "CO1.REQ.11477586",
+  "referencia_del_proceso": "CM-SP-009-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO DE PUERTO GAITAN",
+  "departamento_entidad": "Meta",
+  "ciudad_entidad": "Puerto Gaitán",
+  "nombre_del_procedimiento": "CONSULTARIA PARA LA REALIZACIÓN DE LEVANTAMIENTOS TOPOGRÁFICOS (Presentación de oferta)",
+  "descripci_n_del_procedimiento": "CONSULTORÍA PARA LA REALIZACIÓN DE LEVANTAMIENTOS TOPOGRÁFICOS Y LA ELABORACIÓN DE AVALÚOS COMERCIALES DE PREDIOS URBANOS Y RURALES, COMO INSUMO TÉCNICO PARA LOS PROCESOS DE ADQUISICIÓN, LEGALIZACIÓN,  FORMALIZACIÓN Y/O GESTIÓN PREDIAL REQUERIDOS PARA EL DESARROLLO DE PROYECTOS DE INVERSIÓN DEL MUNICIPIO DE\nPUERTO GAITÁN, META",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "786579052",
-  "fecha_de_recepcion_de": "2026-12-09T07:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-20T14:53:58.063",
+  "precio_base": "466958350",
+  "fecha_de_recepcion_de": "2026-12-10T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-04T10:55:03.241",
+  "duracion": "0",
+  "unidad_de_duracion": "día(s)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11473339",
+  "referencia_del_proceso": "CMMT-SI-017-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO DE TAURAMENA",
+  "departamento_entidad": "Casanare",
+  "ciudad_entidad": "Tauramena",
+  "nombre_del_procedimiento": "REALIZAR LA INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; CONTABLE; JURÍDICA Y AMBIENTAL PARA EL MEJORAMIENTO DE LA INFRAESTRUCTURA FISICA DEL POLIDEPORTIVOS; CANCHA ALTERNA E ILUMINACION DEL INS",
+  "descripci_n_del_procedimiento": "REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA Y AMBIENTAL PARA EL MEJORAMIENTO DE LA INFRAESTRUCTURA FISICA DEL POLIDEPORTIVOS, CANCHA ALTERNA E ILUMINACION DEL INSTITUTO PARA EL DEPORTE Y LA RECREACIÓN DE TAURAMENA",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "79594559",
+  "fecha_de_recepcion_de": "2026-12-10T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-03T18:21:38.143",
+  "duracion": "7",
+  "unidad_de_duracion": "Mes(es)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11449741",
+  "referencia_del_proceso": "FDLBAUN-CMA-004-2026 (165451) (Presentación de oferta)",
+  "entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+  "departamento_entidad": "Distrito Capital de Bogotá",
+  "ciudad_entidad": "Bogotá",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; CONTABLE; LEGAL; AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO; AL CONTRATO DE OBRA RESULTANTE DEL PROCESO LICITATORIO QUE TIENE POR OBJETO:  REALIZ",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, LEGAL, AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO, AL CONTRATO DE OBRA RESULTANTE DEL PROCESO LICITATORIO QUE TIENE POR OBJETO:  REALIZAR A MONTO AGOTABLE POR EL SISTEMA DE PRECIOS UNITARIOS CON FORMULA DE REAJUSTE POR CAMBIO DE VIGENCIA, LAS OBRAS Y ACTIVIDADES DE MANTENIMIENTO, MEJORAMIENTO Y/O DOTACIÓN DE LA INFRAESTRUCTURA FÍSICA EN LOS PARQUES DE LA RED DE PROXIMIDAD, PRIORIZADOS EN LA LOCALIDAD DE BARRIOS UNIDOS DE LA CIUDAD",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "255728543",
+  "fecha_de_recepcion_de": "2026-12-10T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-11-30T15:48:07.815",
   "duracion": "4",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11257519"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11430222",
-  "referencia_del_proceso": "FDLSC CMA 002 2026",
-  "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
-  "departamento_entidad": "Distrito Capital de Bogotá",
-  "ciudad_entidad": "Bogotá",
-  "nombre_del_procedimiento": "CONTRATAR LA ELABORACIÓN DE LOS ESTUDIOS Y DISEÑOS ALCALDÍA LOCAL DE SAN CRISTÓBAL",
-  "descripci_n_del_procedimiento": "CONTRATAR LA ELABORACIÓN DE LOS ESTUDIOS Y DISEÑOS PARA LA ADECUACIÓN INTEGRAL DE LA CANCHA DE BALONCESTO DE LA ALCALDÍA LOCAL DE SAN CRISTÓBAL, INCLUYENDO EL COMPONENTE DE GENERACIÓN FOTOVOLTAICA PARA LA SEDE ADMINISTRATIVA, EL MEJORAMIENTO DE LA RECEPCIÓN INSTITUCIONAL, EL DISEÑO DE UNA BATERÍA DE BAÑOS EN EL ÁREA DE CASA CIUDADANA Y LA IMPLEMENTACIÓN DE SISTEMAS DE PROTECCIÓN CONTRA CAÍDAS EN LAS SEDES E INSTALACIONES ADMINISTRADAS POR EL FONDO DE DESARROLLO LOCAL DE SAN CRISTÓBAL",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "160816301",
-  "fecha_de_recepcion_de": "2026-12-09T07:15:00.000",
-  "fecha_de_publicacion_del": "2026-11-25T19:14:58.471",
-  "duracion": "3",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11282296"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11387081",
-  "referencia_del_proceso": "FDLUSMECMA-010-2026",
-  "entidad": "ALCALDIA LOCAL DE USME",
-  "departamento_entidad": "Distrito Capital de Bogotá",
-  "ciudad_entidad": "Bogotá",
-  "nombre_del_procedimiento": "INTERVENTORIA VIVIENDA RURAL",
-  "descripci_n_del_procedimiento": "REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA, SOCIAL, AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) del contrato cuyo objeto es:  CONTRATAR A MONTO AGOTABLE LA EJECUCIÓN DE LAS ACTIVIDADES DE PRIORIZACIÓN, EL DIAGNÓSTICO Y LAS OBRAS DE MEJORAMIENTO INTEGRAL DE VIVIENDA RURAL DISPERSA Y/O CONCENTRADA EN LA LOCALIDAD DE USME, BOGOTÁ, DC",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "189949900",
-  "fecha_de_recepcion_de": "2026-12-09T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-19T21:53:05.687",
-  "duracion": "8",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11253973"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11302662"
   }
  }
 ]

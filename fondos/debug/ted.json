@@ -133,6 +133,140 @@
   ]
  },
  {
+  "deadline-receipt-tender-date-lot": [
+   "2026-11-20+01:00"
+  ],
+  "notice-type": "cn-social",
+  "publication-number": "737181-2026",
+  "classification-cpv": [
+   "79100000",
+   "79100000"
+  ],
+  "buyer-name": {
+   "nld": [
+    "Stichting Tijdelijk Noodfonds Energie"
+   ]
+  },
+  "publication-date": "2026-10-26+01:00",
+  "estimated-value-proc": "2000000.0",
+  "estimated-value-cur-proc": "EUR",
+  "links": {
+   "xml": {
+    "MUL": "https://ted.europa.eu/en/notice/737181-2026/xml"
+   },
+   "pdf": {
+    "BUL": "https://ted.europa.eu/bg/notice/737181-2026/pdf",
+    "SPA": "https://ted.europa.eu/es/notice/737181-2026/pdf",
+    "CES": "https://ted.europa.eu/cs/notice/737181-2026/pdf",
+    "DAN": "https://ted.europa.eu/da/notice/737181-2026/pdf",
+    "DEU": "https://ted.europa.eu/de/notice/737181-2026/pdf",
+    "EST": "https://ted.europa.eu/et/notice/737181-2026/pdf",
+    "ELL": "https://ted.europa.eu/el/notice/737181-2026/pdf",
+    "ENG": "https://ted.europa.eu/en/notice/737181-2026/pdf",
+    "FRA": "https://ted.europa.eu/fr/notice/737181-2026/pdf",
+    "GLE": "https://ted.europa.eu/ga/notice/737181-2026/pdf",
+    "HRV": "https://ted.europa.eu/hr/notice/737181-2026/pdf",
+    "ITA": "https://ted.europa.eu/it/notice/737181-2026/pdf",
+    "LAV": "https://ted.europa.eu/lv/notice/737181-2026/pdf",
+    "LIT": "https://ted.europa.eu/lt/notice/737181-2026/pdf",
+    "HUN": "https://ted.europa.eu/hu/notice/737181-2026/pdf",
+    "MLT": "https://ted.europa.eu/mt/notice/737181-2026/pdf",
+    "NLD": "https://ted.europa.eu/nl/notice/737181-2026/pdf",
+    "POL": "https://ted.europa.eu/pl/notice/737181-2026/pdf",
+    "POR": "https://ted.europa.eu/pt/notice/737181-2026/pdf",
+    "RON": "https://ted.europa.eu/ro/notice/737181-2026/pdf",
+    "SLK": "https://ted.europa.eu/sk/notice/737181-2026/pdf",
+    "SLV": "https://ted.europa.eu/sl/notice/737181-2026/pdf",
+    "FIN": "https://ted.europa.eu/fi/notice/737181-2026/pdf",
+    "SWE": "https://ted.europa.eu/sv/notice/737181-2026/pdf"
+   },
+   "pdfs": {
+    "NLD": "https://ted.europa.eu/nl/notice/737181-2026/pdfs"
+   },
+   "html": {
+    "BUL": "https://ted.europa.eu/bg/notice/-/detail/737181-2026",
+    "SPA": "https://ted.europa.eu/es/notice/-/detail/737181-2026",
+    "CES": "https://ted.europa.eu/cs/notice/-/detail/737181-2026",
+    "DAN": "https://ted.europa.eu/da/notice/-/detail/737181-2026",
+    "DEU": "https://ted.europa.eu/de/notice/-/detail/737181-2026",
+    "EST": "https://ted.europa.eu/et/notice/-/detail/737181-2026",
+    "ELL": "https://ted.europa.eu/el/notice/-/detail/737181-2026",
+    "ENG": "https://ted.europa.eu/en/notice/-/detail/737181-2026",
+    "FRA": "https://ted.europa.eu/fr/notice/-/detail/737181-2026",
+    "GLE": "https://ted.europa.eu/ga/notice/-/detail/737181-2026",
+    "HRV": "https://ted.europa.eu/hr/notice/-/detail/737181-2026",
+    "ITA": "https://ted.europa.eu/it/notice/-/detail/737181-2026",
+    "LAV": "https://ted.europa.eu/lv/notice/-/detail/737181-2026",
+    "LIT": "https://ted.europa.eu/lt/notice/-/detail/737181-2026",
+    "HUN": "https://ted.europa.eu/hu/notice/-/detail/737181-2026",
+    "MLT": "https://ted.europa.eu/mt/notice/-/detail/737181-2026",
+    "NLD": "https://ted.europa.eu/nl/notice/-/detail/737181-2026",
+    "POL": "https://ted.europa.eu/pl/notice/-/detail/737181-2026",
+    "POR": "https://ted.europa.eu/pt/notice/-/detail/737181-2026",
+    "RON": "https://ted.europa.eu/ro/notice/-/detail/737181-2026",
+    "SLK": "https://ted.europa.eu/sk/notice/-/detail/737181-2026",
+    "SLV": "https://ted.europa.eu/sl/notice/-/detail/737181-2026",
+    "FIN": "https://ted.europa.eu/fi/notice/-/detail/737181-2026",
+    "SWE": "https://ted.europa.eu/sv/notice/-/detail/737181-2026"
+   },
+   "htmlDirect": {
+    "BUL": "https://ted.europa.eu/bg/notice/737181-2026/html",
+    "SPA": "https://ted.europa.eu/es/notice/737181-2026/html",
+    "CES": "https://ted.europa.eu/cs/notice/737181-2026/html",
+    "DAN": "https://ted.europa.eu/da/notice/737181-2026/html",
+    "DEU": "https://ted.europa.eu/de/notice/737181-2026/html",
+    "EST": "https://ted.europa.eu/et/notice/737181-2026/html",
+    "ELL": "https://ted.europa.eu/el/notice/737181-2026/html",
+    "ENG": "https://ted.europa.eu/en/notice/737181-2026/html",
+    "FRA": "https://ted.europa.eu/fr/notice/737181-2026/html",
+    "GLE": "https://ted.europa.eu/ga/notice/737181-2026/html",
+    "HRV": "https://ted.europa.eu/hr/notice/737181-2026/html",
+    "ITA": "https://ted.europa.eu/it/notice/737181-2026/html",
+    "LAV": "https://ted.europa.eu/lv/notice/737181-2026/html",
+    "LIT": "https://ted.europa.eu/lt/notice/737181-2026/html",
+    "HUN": "https://ted.europa.eu/hu/notice/737181-2026/html",
+    "MLT": "https://ted.europa.eu/mt/notice/737181-2026/html",
+    "NLD": "https://ted.europa.eu/nl/notice/737181-2026/html",
+    "POL": "https://ted.europa.eu/pl/notice/737181-2026/html",
+    "POR": "https://ted.europa.eu/pt/notice/737181-2026/html",
+    "RON": "https://ted.europa.eu/ro/notice/737181-2026/html",
+    "SLK": "https://ted.europa.eu/sk/notice/737181-2026/html",
+    "SLV": "https://ted.europa.eu/sl/notice/737181-2026/html",
+    "FIN": "https://ted.europa.eu/fi/notice/737181-2026/html",
+    "SWE": "https://ted.europa.eu/sv/notice/737181-2026/html"
+   }
+  },
+  "notice-title": {
+   "hun": "Hollandia – Jogi szolgáltatások – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "lav": "Nīderlande – Juridiskie pakalpojumi – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "swe": "Nederländerna – Juridiska tjänster – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "gle": "An Ísiltír – Legal services – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "ell": "Κάτω Χώρες – Νομικές υπηρεσίες – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "spa": "Países Bajos – Servicios jurídicos – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "est": "Madalmaad – Õigusteenused – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "nld": "Nederland – Juridische dienstverlening – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "fin": "Alankomaat – Oikeudelliset palvelut – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "pol": "Niderlandy – Usługi prawnicze – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "hrv": "Nizozemska – Pravne usluge – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "ces": "Nizozemsko – Právní služby – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "dan": "Nederlandene – Juridisk virksomhed – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "ron": "Ţările de Jos – Servicii juridice – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "por": "Países Baixos – Serviços jurídicos – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "slk": "Holandsko – Právne služby – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "fra": "Pays-Bas – Services juridiques – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "mlt": "In-Netherlands – Servizzi legali – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "deu": "Niederlande – Dienstleistungen im juristischen Bereich – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "lit": "Nyderlandai – Teisinės paslaugos – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "ita": "Paesi Bassi – Servizi giuridici – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "bul": "Нидерландия – Юридически услуги – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "slv": "Nizozemska – Pravne storitve – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027",
+   "eng": "Netherlands – Legal services – Complexe juridisch-inhoudelijke bezwaarafhandeling Noodfonds Energie 2027"
+  },
+  "buyer-country": [
+   "NLD"
+  ]
+ },
+ {
   "notice-type": "pin-only",
   "publication-number": "737186-2026",
   "classification-cpv": [
@@ -259,143 +393,6 @@
   },
   "buyer-country": [
    "AUT"
-  ]
- },
- {
-  "notice-type": "can-modif",
-  "publication-number": "737252-2026",
-  "classification-cpv": [
-   "71322000",
-   "71311230",
-   "71317210",
-   "71248000",
-   "71313400",
-   "71322000",
-   "71317210",
-   "71311230",
-   "71248000",
-   "71313400"
-  ],
-  "buyer-name": {
-   "ces": [
-    "Správa železnic, státní organizace"
-   ]
-  },
-  "publication-date": "2026-10-26+01:00",
-  "links": {
-   "xml": {
-    "MUL": "https://ted.europa.eu/en/notice/737252-2026/xml"
-   },
-   "pdf": {
-    "BUL": "https://ted.europa.eu/bg/notice/737252-2026/pdf",
-    "SPA": "https://ted.europa.eu/es/notice/737252-2026/pdf",
-    "CES": "https://ted.europa.eu/cs/notice/737252-2026/pdf",
-    "DAN": "https://ted.europa.eu/da/notice/737252-2026/pdf",
-    "DEU": "https://ted.europa.eu/de/notice/737252-2026/pdf",
-    "EST": "https://ted.europa.eu/et/notice/737252-2026/pdf",
-    "ELL": "https://ted.europa.eu/el/notice/737252-2026/pdf",
-    "ENG": "https://ted.europa.eu/en/notice/737252-2026/pdf",
-    "FRA": "https://ted.europa.eu/fr/notice/737252-2026/pdf",
-    "GLE": "https://ted.europa.eu/ga/notice/737252-2026/pdf",
-    "HRV": "https://ted.europa.eu/hr/notice/737252-2026/pdf",
-    "ITA": "https://ted.europa.eu/it/notice/737252-2026/pdf",
-    "LAV": "https://ted.europa.eu/lv/notice/737252-2026/pdf",
-    "LIT": "https://ted.europa.eu/lt/notice/737252-2026/pdf",
-    "HUN": "https://ted.europa.eu/hu/notice/737252-2026/pdf",
-    "MLT": "https://ted.europa.eu/mt/notice/737252-2026/pdf",
-    "NLD": "https://ted.europa.eu/nl/notice/737252-2026/pdf",
-    "POL": "https://ted.europa.eu/pl/notice/737252-2026/pdf",
-    "POR": "https://ted.europa.eu/pt/notice/737252-2026/pdf",
-    "RON": "https://ted.europa.eu/ro/notice/737252-2026/pdf",
-    "SLK": "https://ted.europa.eu/sk/notice/737252-2026/pdf",
-    "SLV": "https://ted.europa.eu/sl/notice/737252-2026/pdf",
-    "FIN": "https://ted.europa.eu/fi/notice/737252-2026/pdf",
-    "SWE": "https://ted.europa.eu/sv/notice/737252-2026/pdf"
-   },
-   "pdfs": {
-    "CES": "https://ted.europa.eu/cs/notice/737252-2026/pdfs"
-   },
-   "html": {
-    "BUL": "https://ted.europa.eu/bg/notice/-/detail/737252-2026",
-    "SPA": "https://ted.europa.eu/es/notice/-/detail/737252-2026",
-    "CES": "https://ted.europa.eu/cs/notice/-/detail/737252-2026",
-    "DAN": "https://ted.europa.eu/da/notice/-/detail/737252-2026",
-    "DEU": "https://ted.europa.eu/de/notice/-/detail/737252-2026",
-    "EST": "https://ted.europa.eu/et/notice/-/detail/737252-2026",
-    "ELL": "https://ted.europa.eu/el/notice/-/detail/737252-2026",
-    "ENG": "https://ted.europa.eu/en/notice/-/detail/737252-2026",
-    "FRA": "https://ted.europa.eu/fr/notice/-/detail/737252-2026",
-    "GLE": "https://ted.europa.eu/ga/notice/-/detail/737252-2026",
-    "HRV": "https://ted.europa.eu/hr/notice/-/detail/737252-2026",
-    "ITA": "https://ted.europa.eu/it/notice/-/detail/737252-2026",
-    "LAV": "https://ted.europa.eu/lv/notice/-/detail/737252-2026",
-    "LIT": "https://ted.europa.eu/lt/notice/-/detail/737252-2026",
-    "HUN": "https://ted.europa.eu/hu/notice/-/detail/737252-2026",
-    "MLT": "https://ted.europa.eu/mt/notice/-/detail/737252-2026",
-    "NLD": "https://ted.europa.eu/nl/notice/-/detail/737252-2026",
-    "POL": "https://ted.europa.eu/pl/notice/-/detail/737252-2026",
-    "POR": "https://ted.europa.eu/pt/notice/-/detail/737252-2026",
-    "RON": "https://ted.europa.eu/ro/notice/-/detail/737252-2026",
-    "SLK": "https://ted.europa.eu/sk/notice/-/detail/737252-2026",
-    "SLV": "https://ted.europa.eu/sl/notice/-/detail/737252-2026",
-    "FIN": "https://ted.europa.eu/fi/notice/-/detail/737252-2026",
-    "SWE": "https://ted.europa.eu/sv/notice/-/detail/737252-2026"
-   },
-   "htmlDirect": {
-    "BUL": "https://ted.europa.eu/bg/notice/737252-2026/html",
-    "SPA": "https://ted.europa.eu/es/notice/737252-2026/html",
-    "CES": "https://ted.europa.eu/cs/notice/737252-2026/html",
-    "DAN": "https://ted.europa.eu/da/notice/737252-2026/html",
-    "DEU": "https://ted.europa.eu/de/notice/737252-2026/html",
-    "EST": "https://ted.europa.eu/et/notice/737252-2026/html",
-    "ELL": "https://ted.europa.eu/el/notice/737252-2026/html",
-    "ENG": "https://ted.europa.eu/en/notice/737252-2026/html",
-    "FRA": "https://ted.europa.eu/fr/notice/737252-2026/html",
-    "GLE": "https://ted.europa.eu/ga/notice/737252-2026/html",
-    "HRV": "https://ted.europa.eu/hr/notice/737252-2026/html",
-    "ITA": "https://ted.europa.eu/it/notice/737252-2026/html",
-    "LAV": "https://ted.europa.eu/lv/notice/737252-2026/html",
-    "LIT": "https://ted.europa.eu/lt/notice/737252-2026/html",
-    "HUN": "https://ted.europa.eu/hu/notice/737252-2026/html",
-    "MLT": "https://ted.europa.eu/mt/notice/737252-2026/html",
-    "NLD": "https://ted.europa.eu/nl/notice/737252-2026/html",
-    "POL": "https://ted.europa.eu/pl/notice/737252-2026/html",
-    "POR": "https://ted.europa.eu/pt/notice/737252-2026/html",
-    "RON": "https://ted.europa.eu/ro/notice/737252-2026/html",
-    "SLK": "https://ted.europa.eu/sk/notice/737252-2026/html",
-    "SLV": "https://ted.europa.eu/sl/notice/737252-2026/html",
-    "FIN": "https://ted.europa.eu/fi/notice/737252-2026/html",
-    "SWE": "https://ted.europa.eu/sv/notice/737252-2026/html"
-   }
-  },
-  "notice-title": {
-   "hun": "Csehország – Mély- és magasépítési kivitelezéssel kapcsolatos mérnöki tervezési szolgáltatások – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "lav": "Čehija – Inženiertehniskās projektēšanas pakalpojumi inženiertehniskajām būvēm – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "swe": "Tjeckien – Ingenjörstjänster avseende väg- och vattenbyggnation – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "gle": "An tSeicia – Engineering design services for the construction of civil engineering works – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "ell": "Τσεχία – Υπηρεσίες εκπόνησης τεχνικών μελετών για την κατασκευή έργων πολιτικού μηχανικού – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "spa": "Chequia – Servicios de diseño técnico para la construcción de obras de ingeniería civil – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "est": "Tšehhi – Tsiviilehitustööde tehnilise projekteerimise teenused – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "nld": "Tsjechië – Technische ontwerpen voor constructie van civieltechnische werken – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "fin": "Tšekki – Maa-, tie- ja vesirakennustöiden tekninen suunnittelu – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "pol": "Czechy – Usługi inżynierii projektowej w zakresie inżynierii lądowej i wodnej – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "hrv": "Češka – Usluge tehničkog projektiranja u građevinarstvu za objekte niskogradnje – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "ces": "Česko – Technické projekty pro provádění stavebně inženýrských prací – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "dan": "Tjekkiet – Fagmæssig projektering af ingeniørarbejder – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "ron": "Cehia – Servicii de proiectare tehnică pentru construcţia de lucrări publice – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "por": "Chéquia – Serviços de concepção técnica para a construção de obras de engenharia civil – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "slk": "Česko – Inžinierske projektovanie pre práce v civilnom stavebnom inžinierstve – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "fra": "Tchéquie – Services de conception technique pour la construction d'ouvrages de génie civil – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "mlt": "Iċ-Ċekja – Servizzi ta' l-inġinerija tad-disinn tax-xogħlijiet ta' kostruzzjoni u l-inġinerija ċivili – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "deu": "Tschechien – Technische Planungsleistungen im Tief- und Hochbau – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "lit": "Čekija – Civilinės inžinerijos statinių statybos inžinerinio projektavimo paslaugos – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "ita": "Cechia – Servizi di progettazione tecnica per la costruzione di opere di ingegneria civile – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "bul": "Чехия – Инженерни услуги по проектиране и конструиране на строителни съоръжения – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "slv": "Češka – Storitve gradbenega projektiranja za objekte nizke gradnje – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9",
-   "eng": "Czechia – Engineering design services for the construction of civil engineering works – Novostavba ŽST Praha-Letiště Václava Havla (v režimu BIM) - D9"
-  },
-  "buyer-country": [
-   "CZE"
   ]
  }
 ]

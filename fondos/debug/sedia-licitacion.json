@@ -243,24 +243,24 @@
  },
  {
   "apiVersion": "2.161",
-  "reference": "187607PROSPECTSEN",
-  "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187607",
+  "reference": "187639PROSPECTSEN",
+  "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187639",
   "contentType": "text/plain",
   "language": "en",
   "databaseLabel": "SEDIA",
   "database": "SEDIA",
-  "summary": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027",
+  "summary": "Transatlantic Perspectives: Strengthening the Partnership with Think Tanks in the US",
   "weight": 3.0,
   "groupById": "1",
-  "content": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027",
+  "content": "Transatlantic Perspectives: Strengthening the Partnership with Think Tanks in the US",
   "accessRestriction": false,
-  "checksum": "808FBB5DFAF431F0145C025C5A2FBC87CBC4748C632DAB2C4F046E41D6C8EF39",
+  "checksum": "91DD7C56279FF2CC9521536A9264CF7C73726BC163C645B9AB84F6084B1000D4",
   "metadata": {
    "updateDate": [
-    "2026-11-09T02:42:06.000+0000"
+    "2026-11-20T16:36:26.000+0000"
    ],
    "es_SortDate": [
-    "2026-11-09T13:00:15.000+0000"
+    "2026-09-11T17:30:00.000+0000"
    ],
    "beneficiaryAdministration": [],
    "sortStatus": [
@@ -273,25 +273,25 @@
     "en"
    ],
    "title": [
-    "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027"
+    "Transatlantic Perspectives: Strengthening the Partnership with Think Tanks in the US"
    ],
    "type": [
     "2"
    ],
    "esST_checksum": [
-    "808FBB5DFAF431F0145C025C5A2FBC87CBC4748C632DAB2C4F046E41D6C8EF39"
+    "91DD7C56279FF2CC9521536A9264CF7C73726BC163C645B9AB84F6084B1000D4"
    ],
    "esST_FileName": [
     "file.txt"
    ],
    "callIdentifier": [
-    "187607"
+    "187639"
    ],
    "DATASOURCE": [
     "SEDIA"
    ],
    "REFERENCE": [
-    "187607PROSPECTSEN"
+    "187639PROSPECTSEN"
    ],
    "currency": [
     "EUR"
@@ -300,53 +300,53 @@
     "111111"
    ],
    "budget": [
-    "2123000"
+    "3000000"
    ],
    "identifier": [
-    "EuropeAid/187607/DD/ACT/UZ"
+    "EuropeAid/187639/DD/ACT/US"
    ],
    "es_ContentType": [
     "text/plain"
    ],
    "geographicalZones": [
-    "20001036"
+    "20001034"
    ],
    "publicationDocuments": [
-    "[{\"nameDoc\":\"Guidelines for Applicants\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:52.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2240255&lang=EN\"},{\"nameDoc\":\"Annex A.1 Concept note\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:36.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236249&lang=EN\"},{\"nameDoc\":\"Annex A.2 Full application form\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:58.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2236250&lang=EN\"},{\"nameDoc\":\"Annex B - Budget\",\"typeDoc\":\"xlsx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:29.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209717&lang=EN\"},{\"nameDoc\":\"Annex C - Logical framework\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:27.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209720&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (public law bodies)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:18.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209724&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (private or public with legal form)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:20.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209721&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (natural person)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:33.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209719&lang=EN\"},{\"nameDoc\":\"Annex F - PADOR offline registration form\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:42.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209718&lang=EN\"},{\"nameDoc\":\"Annex G - Standard grant contract\",\"typeDoc\":\"zip\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:48.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209722&lang=EN\"},{\"nameDoc\":\"Annex H - Declaration of honour on exclusion and selection criteria\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:35.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209715&lang=EN\"},{\"nameDoc\":\"Annex K - Clarifications on financing not linked to costs\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:11.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209714&lang=EN\"},{\"nameDoc\":\"Annex J - Information on the tax regime applicable to grant contracts\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:23.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209723&lang=EN\"},{\"nameDoc\":\"Appendix - Derogations international organisations\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:32.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209716&lang=EN\"},{\"nameDoc\":\"Annex L - Self-evaluation questionnaire on SEA-H\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:08.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209713&lang=EN\"},{\"nameDoc\":\"e-Calls PADOR privacy statement\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-09 14:00:28.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2209725&lang=EN\"}]"
+    "[{\"nameDoc\":\"Clarifications - Batch 4\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-20 18:00:54.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241680&lang=EN\"},{\"nameDoc\":\"Clarifications - Batch 3\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-11-06 23:55:19.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241549&lang=EN\"},{\"nameDoc\":\"Clarifications - Batch 2\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-21 23:30:30.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241553&lang=EN\"},{\"nameDoc\":\"Clarifications - Batch 1\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-02 23:58:20.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241551&lang=EN\"},{\"nameDoc\":\"Information Session Presentaton\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-10-02 23:58:50.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241563&lang=EN\"},{\"nameDoc\":\"Guidelines for grant applicant open updated with Corrigendum No 1\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-23 19:00:52.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241547&lang=EN\"},{\"nameDoc\":\"Corrigendum No 1\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-23 19:00:43.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241544&lang=EN\"},{\"nameDoc\":\"Guidelines for grant application open updated\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-22 23:00:01.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241554&lang=EN\"},{\"nameDoc\":\"Guidelines for grant applicant open\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:54.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241546&lang=EN\"},{\"nameDoc\":\"Annex A2. Grant application form-Full application\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:10.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241558&lang=EN\"},{\"nameDoc\":\"Annex A1. Grant application form-Concept note\",\"typeDoc\":\"rtf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:14.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241543&lang=EN\"},{\"nameDoc\":\"Annex B - Budget\",\"typeDoc\":\"xlsx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:58.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241557&lang=EN\"},{\"nameDoc\":\"Annex C - Logical framework\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:18.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241555&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (public law body)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:40.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241556&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (private or public law body with legal form)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:31.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241564&lang=EN\"},{\"nameDoc\":\"Annex D - Identification Form (natural person)\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:35.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241562&lang=EN\"},{\"nameDoc\":\"Annex F - PADOR offline registration form\",\"typeDoc\":\"pdf\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:17.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241559&lang=EN\"},{\"nameDoc\":\"Annex G - Standard Grant Contract\",\"typeDoc\":\"zip\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:58.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241545&lang=EN\"},{\"nameDoc\":\"Annex J - Information on the tax regime applicable to grant contracts\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:15.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241552&lang=EN\"},{\"nameDoc\":\"Appendix - Derogations international organisation\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:42.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241560&lang=EN\"},{\"nameDoc\":\"Annex H - Declaration of honour on exclusion and selection criteria\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:19.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241561&lang=EN\"},{\"nameDoc\":\"Annex K - Clarifications on financing not linked to costs\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:43.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241542&lang=EN\"},{\"nameDoc\":\"Annex L - Self-evaluation questionnaire on SEA-H\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:32.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241550&lang=EN\"},{\"nameDoc\":\"e-Calls PADOR privacy statement\",\"typeDoc\":\"docx\",\"languageDoc\":\"EN\",\"finalPublicDocDate\":\"2026-09-11 19:30:05.0\",\"docUrl\":\"https://webgate.ec.europa.eu/prospect/internal/noauth/externalDocumentDownload.htm?id=2241548&lang=EN\"}]"
    ],
    "esDA_FirstIngestDate": [
-    "2026-11-09T14:01:00.542+0100"
+    "2026-09-11T19:31:00.242+0200"
    ],
    "programmePeriod": [
     "2014 - 2020",
     "2021 - 2027"
    ],
    "deadlineDate": [
-    "2027-01-29T13:00:53.000+0000"
+    "2026-12-02T22:59:31.000+0000"
    ],
    "esDA_IngestDate": [
-    "2026-11-09T14:01:00.542+0100"
+    "2026-11-20T18:01:05.516+0100"
    ],
    "url": [
-    "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187607"
+    "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187639"
    ],
    "es_Combine": [
     "1"
    ],
    "esST_URL": [
-    "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187607"
+    "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187639"
    ],
    "esDA_QueueDate": [
-    "2026-11-09T14:01:00.536+0100"
+    "2026-11-20T18:01:05.509+0100"
    ],
    "programmeDivisionProspect": [
     "43072409"
    ],
    "geographicalZone": [
-    "20001036"
+    "20001034"
    ],
    "startDate": [
-    "2026-11-09T13:00:15.000+0000"
+    "2026-09-11T17:30:00.000+0000"
    ],
    "status": [
     "31094502"
@@ -355,6 +355,6 @@
   "enrichedMetadata": {},
   "children": [],
   "highlightedFragments": [],
-  "citation": "Support to Civil Society, Human Rights and Democracy in Uzbekistan 2026-2027. Available at: https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187607"
+  "citation": "Transatlantic Perspectives: Strengthening the Partnership with Think Tanks in the US. Available at: https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=187639"
  }
 ]
