@@ -233,7 +233,10 @@ def sedia():
 # ------------------------------------------------------------------ TED
 TED = 'https://api.ted.europa.eu/v3/notices/search'
 # Servicios de consultoría, estudios, I+D y medio ambiente (CPV)
-CPV = ['79400000', '79411000', '79419000', '73000000', '73200000', '90700000', '90711000', '71313000', '79311000', '66171000', '72221000']
+# + servicios jurídicos (2026-12-10): 79100000 servicios jurídicos, 79110000 asesoría y
+#   representación jurídica, 79111000 asesoría jurídica, 79140000 asesoría e información jurídica
+CPV = ['79400000', '79411000', '79419000', '73000000', '73200000', '90700000', '90711000', '71313000', '79311000', '66171000', '72221000',
+       '79100000', '79110000', '79111000', '79140000']
 TED_FIELDS = ['publication-number', 'notice-title', 'buyer-name', 'buyer-country', 'deadline-receipt-tender-date-lot', 'publication-date',
               'classification-cpv', 'notice-type', 'estimated-value-proc', 'estimated-value-cur-proc']
 
