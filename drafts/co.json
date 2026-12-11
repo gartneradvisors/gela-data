@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-10T21:15:31+00:00",
- "today": "2026-12-10",
+ "asOf": "2026-12-11T22:18:35+00:00",
+ "today": "2026-12-11",
  "sources": [
   {
    "id": "minambiente",
@@ -69,9 +69,10 @@
    "id": "dian",
    "entity": "DIAN",
    "url": "https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 31,
+   "dated": 31,
+   "error": null
   },
   {
    "id": "dnp",
@@ -103,6 +104,17 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "114df0f28f19",
+   "src": "minenergia",
+   "entity": "MinEnergía",
+   "kind": "decreto",
+   "title": "proyecto de decreto \"Por medio del cual se crea la Comisión de Desarrollo Minero – CODEMI y se dictan otras disposiciones",
+   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/crear-la-comision-de-desarrollo-minero-codemi/",
+   "from": "2026-12-11",
+   "until": "2026-12-26",
+   "firstSeen": "2026-12-11"
+  },
+  {
    "id": "5fe8076613c5",
    "src": "minhacienda",
    "entity": "MinHacienda",
@@ -125,6 +137,17 @@
    "from": "2026-12-04",
    "until": "2026-12-19",
    "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "4a1d46b569c5",
+   "src": "dian",
+   "entity": "DIAN",
+   "kind": "resolución",
+   "title": "Por medio de la cual se califican algunos contribuyentes, responsables y/o agentes de retención como grandes contribuyentes",
+   "url": "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto Resolución 000000 de 10-12-2026.pdf",
+   "from": "2026-12-10",
+   "until": "2026-12-19",
+   "firstSeen": "2026-12-11"
   },
   {
    "id": "ece4001000b8",
@@ -181,6 +204,18 @@
    "from": "2026-12-02",
    "until": "2026-12-16",
    "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "7fed423397bd",
+   "src": "minhacienda",
+   "entity": "MinHacienda",
+   "kind": "decreto",
+   "title": "PD. Emisión TES Clase B Transferencia Temporal de Valores 2027",
+   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/13.+Proyecto+Decreto+-+Formato+Memoria+Justificativa.pdf/1b447bc4-cdd1-04c6-28c7-d31aab5dc2cf?t=1796943143662",
+   "published": "2026-12-10",
+   "from": "2026-12-10",
+   "until": "2026-12-15",
+   "firstSeen": "2026-12-11"
   },
   {
    "id": "6abcd0e62e1a",
