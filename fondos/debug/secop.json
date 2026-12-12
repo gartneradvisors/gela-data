@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11473342",
-  "referencia_del_proceso": "CM-0005-2026 (Presentación de oferta)",
-  "entidad": "MUNICIPIO DE FUNZA - ALCALDÍA DE FUNZA",
-  "departamento_entidad": "Cundinamarca",
-  "ciudad_entidad": "Funza",
-  "nombre_del_procedimiento": "CONSULTORÍA PARA EL DESARROLLO DE ACTIVIDADES ESPECÍFICAS REQUERIDAS  PARA LA FORMULACIÓN DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS (PGIRS)  DEL MUNICIPIO DE FUNZA; DE CONFORMIDAD CON LA METOD",
-  "descripci_n_del_procedimiento": "CONSULTORÍA PARA EL DESARROLLO DE ACTIVIDADES ESPECÍFICAS REQUERIDAS PARA LA FORMULACIÓN DEL PLAN DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS (PGIRS) DEL MUNICIPIO DE FUNZA, DE CONFORMIDAD CON LA METODOLOGÍA Y NORMATIVA VIGENTE.",
+  "id_del_proceso": "CO1.REQ.11453669",
+  "referencia_del_proceso": "CMMT-SDS-003-2026",
+  "entidad": "MUNICIPIO DE TAURAMENA",
+  "departamento_entidad": "Casanare",
+  "ciudad_entidad": "Tauramena",
+  "nombre_del_procedimiento": "CMMT-SDS-003-2026",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, \nFINANCIERA, CONTABLE Y JURIDICA AL CONTRATO DE SERVICIO DE TRANSPORTE ESCOLAR PARA LOS ESTUDIANTES DEL AREA RURAL DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE TAURAMENA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "434719950",
-  "fecha_de_recepcion_de": "2026-12-11T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-03T22:13:48.120",
-  "duracion": "8",
+  "precio_base": "211085241",
+  "fecha_de_recepcion_de": "2026-12-12T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-01T07:14:43.684",
+  "duracion": "5",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11306329"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11428553",
-  "referencia_del_proceso": "2000.46.03.008-2026",
-  "entidad": "VALLECAUCANA DE AGUAS S.A. E.S.P",
-  "departamento_entidad": "Valle del Cauca",
-  "ciudad_entidad": "Cali",
-  "nombre_del_procedimiento": "PSMV",
-  "descripci_n_del_procedimiento": "CONTRATAR LA CONSULTORÍA PARA LA FORMULACIÓN DE SIETE (7) PLANES DE SANEAMIENTO Y MANEJO DE VERTIMIENTOS (PSMV) EN EL DEPARTAMENTO DEL VALLE DEL CAUCA",
+  "id_del_proceso": "CO1.REQ.11462531",
+  "referencia_del_proceso": "DC-GO-CMA-011-2026",
+  "entidad": "GOBERNACION DEL CAQUETA**",
+  "departamento_entidad": "Caquetá",
+  "ciudad_entidad": "No Definido",
+  "nombre_del_procedimiento": "REALIZAR LA INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIETAL AL CONTRATO DE OBRA QUE TIENE POR OBJETO: CONSTRUCCIÓN Y DOTACIÓN DEL CENTRO VIDA DEL MUNICIPIO DE BELÉN DE LOS ANDAQUÍES - DEP",
+  "descripci_n_del_procedimiento": "REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIETAL AL CONTRATO DE OBRA QUE TIENE POR OBJETO: CONSTRUCCIÓN Y DOTACIÓN DEL CENTRO VIDA DEL MUNICIPIO DE BELÉN DE LOS ANDAQUÍES - DEPARTAMENTO DEL CAQUETÁ",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "687655780",
-  "fecha_de_recepcion_de": "2026-12-11T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-30T07:38:39.591",
-  "duracion": "7",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11299949"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11430017",
-  "referencia_del_proceso": "CM-0007-2026",
-  "entidad": "MUNICIPIO DE FUNZA - ALCALDÍA DE FUNZA",
-  "departamento_entidad": "Cundinamarca",
-  "ciudad_entidad": "Funza",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; LEGAL; AMBIENTAL; SOCIAL Y SST PARA LA CONSTRUCCIÓN DE LAS OBRAS COMPLEMENTARIAS DEL NUEVO COLISEO CUBIERTO EN EL MUNICIPIO DE FUNZA; CUNDINAMARCA",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, LEGAL, AMBIENTAL, SOCIAL Y SST PARA LA CONSTRUCCIÓN DE LAS OBRAS COMPLEMENTARIAS DEL NUEVO COLISEO CUBIERTO EN EL MUNICIPIO DE FUNZA, CUNDINAMARCA",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "1211877337",
-  "fecha_de_recepcion_de": "2026-12-11T09:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-26T08:05:55.472",
+  "precio_base": "251612705",
+  "fecha_de_recepcion_de": "2026-12-14T07:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-02T15:53:15.800",
   "duracion": "0",
+  "unidad_de_duracion": "día(s)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11317040"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11445023",
+  "referencia_del_proceso": "FDLSC CMA 003 2026",
+  "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+  "departamento_entidad": "Distrito Capital de Bogotá",
+  "ciudad_entidad": "Bogotá",
+  "nombre_del_procedimiento": "INTERVENTORÍA OBRAS DE CONTENCIÓN",
+  "descripci_n_del_procedimiento": "REALIZAR LA INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA, AMBIENTAL, SOCIAL Y SST, DEL CONTRATO DE OBRA PÚBLICA CUYO OBJETO ES CONTRATAR POR MEDIO DE LA MODALIDAD DE, PRECIOS UNITARIOS Y A MONTO AGOTABLE, LA CONSTRUCCION DE OBRAS DE CONTENCION PARA EL PARQUE DE PROXIMIDAD BUENOS AIRES CON CÓDIGO IDRD 04-166, EN LA LOCALIDAD DE SAN CRISTÓBAL, BOGOTÁ - DISTRITO CAPITAL",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "982060818",
+  "fecha_de_recepcion_de": "2026-12-14T07:15:00.000",
+  "fecha_de_publicacion_del": "2026-11-28T16:13:55.560",
+  "duracion": "9",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11283555"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11297403"
   }
  }
 ]
