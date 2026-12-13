@@ -1,23 +1,5 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11453669",
-  "referencia_del_proceso": "CMMT-SDS-003-2026",
-  "entidad": "MUNICIPIO DE TAURAMENA",
-  "departamento_entidad": "Casanare",
-  "ciudad_entidad": "Tauramena",
-  "nombre_del_procedimiento": "CMMT-SDS-003-2026",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, \nFINANCIERA, CONTABLE Y JURIDICA AL CONTRATO DE SERVICIO DE TRANSPORTE ESCOLAR PARA LOS ESTUDIANTES DEL AREA RURAL DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE TAURAMENA",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "211085241",
-  "fecha_de_recepcion_de": "2026-12-12T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-01T07:14:43.684",
-  "duracion": "5",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11306329"
-  }
- },
- {
   "id_del_proceso": "CO1.REQ.11462531",
   "referencia_del_proceso": "DC-GO-CMA-011-2026",
   "entidad": "GOBERNACION DEL CAQUETA**",
@@ -51,6 +33,24 @@
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11297403"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11429705",
+  "referencia_del_proceso": "CM-MP-008-2026",
+  "entidad": "MUNICIPIO DE PLATO",
+  "departamento_entidad": "Magdalena",
+  "ciudad_entidad": "Plato",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL; PARA EL PROYECTO: CONSTRUCCIÓN DEL SISTEMA DE ALUMBRADO PÚBLICO DE CORREDOR LUMINOSO VIAL TRONCAL DE LOS CONTENEDORES DE PLATO A ZAMBRANO",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL, PARA EL PROYECTO: CONSTRUCCIÓN DEL SISTEMA DE ALUMBRADO PÚBLICO DE CORREDOR LUMINOSO VIAL TRONCAL DE LOS CONTENEDORES DE PLATO A ZAMBRANO TRAMO 1, DESDE LA VÍA 14 CON CARRERA 8 ESQUINA HASTA EL BATALLÓN LOS CACTUS, EN PLATO, MAGDALENA",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "151242296",
+  "fecha_de_recepcion_de": "2026-12-14T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-11-25T18:17:16.189",
+  "duracion": "6",
+  "unidad_de_duracion": "Mes(es)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11282057"
   }
  }
 ]
