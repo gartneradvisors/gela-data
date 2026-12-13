@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-12T21:00:49+00:00",
- "today": "2026-12-12",
+ "asOf": "2026-12-13T20:15:42+00:00",
+ "today": "2026-12-13",
  "sources": [
   {
    "id": "minambiente",
@@ -15,10 +15,9 @@
    "id": "mininterior",
    "entity": "MinInterior",
    "url": "https://www.mininterior.gov.co/proyectos-de-decreto/",
-   "ok": true,
-   "n": 47,
-   "dated": 13,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: net::ERR_SOCKET_NOT_CONNECTED at https://www.mininterior.gov.co/proyectos-de-decreto/\nCall log:\n  - navigating to \"https://www.mininterior.gov.co/proyectos-de-decreto/\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "minhacienda",
@@ -78,9 +77,10 @@
    "id": "dnp",
    "entity": "DNP",
    "url": "https://www.dnp.gov.co/normativa/proyectos-de-normatividad",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.dnp.gov.co/normativa/proyectos-de-normatividad\nCall log:\n  - navigating to \"https://www.dnp.gov.co/normativa/proyectos-de-normatividad\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 5,
+   "dated": 5,
+   "error": null
   },
   {
    "id": "minhacienda-res",
