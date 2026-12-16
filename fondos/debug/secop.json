@@ -36,21 +36,21 @@
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11460909",
-  "referencia_del_proceso": "CM-SI-011-2026",
-  "entidad": "MUNICIPIO DE PUERTO GAITAN",
-  "departamento_entidad": "Meta",
-  "ciudad_entidad": "Puerto Gaitán",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; AMBIENTA; FINANCIERA",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, AMBIENTAL, FINANCIERA, CONTABLE Y JURÍDICA PARA LA  AMPLIACIÓN DE LA ESTACIÓN DEL CUERPO DE BOMBEROS VOLUNTARIOS DEL MUNICIPIO DE PUERTO GAITÁN - META",
+  "id_del_proceso": "CO1.REQ.11439072",
+  "referencia_del_proceso": "CM - SVNA - SPIM - 317 - 2026",
+  "entidad": "MUNICIPIO DE SARAVENA",
+  "departamento_entidad": "Arauca",
+  "ciudad_entidad": "Saravena",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL PARA EL PROYECTO: CONSTRUCCIÓN Y/O OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO Y ALCANTARILLADO SANITARIO EN EL BARRIO LIBERTADORES DEL MUNICIPI",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA EL PROYECTO: CONSTRUCCIÓN Y/O OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO Y ALCANTARILLADO SANITARIO EN EL BARRIO LIBERTADORES DEL MUNICIPIO DE SARAVENA, DEPARTAMENTO DE ARAUCA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "797861179",
+  "precio_base": "109094837",
   "fecha_de_recepcion_de": "2026-12-16T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-01T22:21:38.405",
-  "duracion": "0",
-  "unidad_de_duracion": "día(s)",
+  "fecha_de_publicacion_del": "2026-11-27T17:30:18.496",
+  "duracion": "3",
+  "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11313503"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294382"
   }
  }
 ]
