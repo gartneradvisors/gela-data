@@ -3206,6 +3206,34 @@
 "from": "2026-12-15",
 "until": "2026-12-29",
 "kind": "decreto"
+},
+"b43957939989": {
+"id": "b43957939989",
+"src": "minenergia",
+"entity": "MinEnergía",
+"url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/adicionar-los-articulos-43-y-44-de-la-resolucion-40537-de-2024-en-relacion-con-los-lineamientos-y-medidas-para-promover-proyectos-de-recobro-mejorado-en-actividades-de-exploracion-y-produccion-de-hidrocarburos/",
+"firstSeen": "2026-12-16",
+"baseline": false,
+"title": "proyecto de resolución \"Por la cual se adicionan los artículos 43 y 44 de la Resolución 40537 de 2024, en relación con los lineamientos y medidas para promover proyectos de recobro mejorado en actividades de exploración y producción de hidrocarburos, y se dictan otras disposiciones",
+"lastSeen": "2026-12-16",
+"from": "2026-12-16",
+"until": "2026-12-31",
+"kind": "resolución",
+"summary": "",
+"checked": "2026-12-16"
+},
+"23f0e9d441aa": {
+"id": "23f0e9d441aa",
+"src": "dian",
+"entity": "DIAN",
+"url": "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto-Resolucion-000000-de-16-12-2026.pdf",
+"firstSeen": "2026-12-16",
+"baseline": false,
+"title": "Por la cual se establece el procedimiento para la inscripción en los registros públicos de las liquidaciones oficiales de revisión o de aforo y resoluciones sancionatorias de que trata el artículo 719-1 del Estatuto Tributario",
+"lastSeen": "2026-12-16",
+"kind": "resolución",
+"from": "2026-12-16",
+"until": "2026-12-26"
 }
 },
 "baseline": {
