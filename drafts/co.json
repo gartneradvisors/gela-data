@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-16T01:33:09+00:00",
- "today": "2026-12-15",
+ "asOf": "2026-12-16T16:17:23+00:00",
+ "today": "2026-12-16",
  "sources": [
   {
    "id": "minambiente",
@@ -33,33 +33,37 @@
    "id": "mincit-dec",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 46,
+   "dated": 46,
+   "error": null
   },
   {
    "id": "mincit-res",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 8,
+   "dated": 8,
+   "error": null
   },
   {
    "id": "mincit-cir",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 12,
+   "dated": 12,
+   "error": null
   },
   {
    "id": "minenergia",
    "entity": "MinEnergía",
    "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://minenergia.gov.co/es/servicio-al-ciudadano/foros/\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 9,
+   "dated": 9,
+   "error": null
   },
   {
    "id": "dian",
@@ -98,6 +102,42 @@
    "url": "https://www.minhacienda.gov.co/documents/20119/2873514/20261126_PD_MJ_DT_Actualizacion_Prudencial_FE.pdf/92d0391d-8f1c-ae8f-ed2c-1e192d2723bf?t=1795755554653",
    "published": "2026-11-26",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "c0910d3579ff",
+   "src": "mincit-dec",
+   "entity": "MinCIT",
+   "kind": "decreto",
+   "title": "Proyecto de Decreto, \"por el cual se modifica parcialmente el Decreto 1881 de 2021 mediante el desdoblamiento de las subpartidas arancelarias 7217.10.00.00, 7217.20.00.00 y 7229.90.00.00",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/14-12-2026-pd-desdoblamiento-subpartidas-7217-10-0.aspx",
+   "published": "2026-12-14",
+   "from": "2026-12-15",
+   "until": "2026-12-29",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "c3f797357e5d",
+   "src": "mincit-dec",
+   "entity": "MinCIT",
+   "kind": "decreto",
+   "title": "Proyecto de Decreto, \"por el cual se modifica parcialmente el Decreto 1881 de 2021 mediante el desdoblamiento de la subpartida arancelaria 8703.21.00.90",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/14-12-2026-pd-desdoblamiento-subpartida-arance-1.aspx",
+   "published": "2026-12-14",
+   "from": "2026-12-15",
+   "until": "2026-12-29",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "44d9dc13ec95",
+   "src": "mincit-dec",
+   "entity": "MinCIT",
+   "kind": "decreto",
+   "title": "Proyecto de Decreto, \"por el cual se modifica parcialmente el Decreto 1881 de 2021 mediante el desdoblamiento de la subpartida arancelaria 7210.49.00.00",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/14-12-2026-pd-desdoblamiento-subpartida-arancelari.aspx",
+   "published": "2026-12-14",
+   "from": "2026-12-15",
+   "until": "2026-12-29",
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "114df0f28f19",
