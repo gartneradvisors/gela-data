@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-14T23:11:26+00:00",
- "today": "2026-12-14",
+ "asOf": "2026-12-16T01:33:09+00:00",
+ "today": "2026-12-15",
  "sources": [
   {
    "id": "minambiente",
@@ -33,37 +33,33 @@
    "id": "mincit-dec",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026",
-   "ok": true,
-   "n": 43,
-   "dated": 43,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "mincit-res",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026",
-   "ok": true,
-   "n": 8,
-   "dated": 8,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "mincit-cir",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026",
-   "ok": true,
-   "n": 12,
-   "dated": 12,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "minenergia",
    "entity": "MinEnergía",
    "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/",
-   "ok": true,
-   "n": 9,
-   "dated": 9,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://minenergia.gov.co/es/servicio-al-ciudadano/foros/\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "dian",
@@ -78,9 +74,10 @@
    "id": "dnp",
    "entity": "DNP",
    "url": "https://www.dnp.gov.co/normativa/proyectos-de-normatividad",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.dnp.gov.co/normativa/proyectos-de-normatividad\nCall log:\n  - navigating to \"https://www.dnp.gov.co/normativa/proyectos-de-normatividad\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 5,
+   "dated": 5,
+   "error": null
   },
   {
    "id": "minhacienda-res",
