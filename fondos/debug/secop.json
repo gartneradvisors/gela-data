@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11443312",
-  "referencia_del_proceso": "CMA-MHC-003-2026",
-  "entidad": "ALCALDIA MUNICIPIO HATO COROZAL",
-  "departamento_entidad": "Casanare",
-  "ciudad_entidad": "Hato Corozal",
-  "nombre_del_procedimiento": "FORMULACIÓN DEL PLAN DE SANEAMIENTO Y MANEJO DE VERTIMIENTOS (PSMV) DEL CASCO URBANO DEL MUNICIPIO DE HATO COROZAL; DEPARTAMENTO DE CASANARE",
-  "descripci_n_del_procedimiento": "FORMULACIÓN DEL PLAN DE SANEAMIENTO Y MANEJO DE VERTIMIENTOS (PSMV) DEL CASCO URBANO DEL MUNICIPIO DE HATO COROZAL, DEPARTAMENTO DE CASANARE",
+  "id_del_proceso": "CO1.REQ.11452917",
+  "referencia_del_proceso": "CM-SI-003-2026",
+  "entidad": "MUNICIPIO DE MARIQUTA",
+  "departamento_entidad": "Tolima",
+  "ciudad_entidad": "Mariquita",
+  "nombre_del_procedimiento": "INTERVENTORÍA ADMINISTRATIVA;  TÉCNICA;  FINANCIERA  Y  AMBIENTAL  AL CONTRATO  DE  OBRA;  QUE  TIENE  COMO  OBJETO CONSTRUCCIÓN  EN  PAVIMENTO  RÍGIDO E INTERVENCIÓN DE  ANDENES  EN  LA  CALLE  4",
+  "descripci_n_del_procedimiento": "CONTRATO DE INTERVENTORIA ADMINISTRATIVA, TECNICA, FINANCIERA Y AMBIENTAL AL\nCONTRATO DE OBRA, QUE TIENE COMO OBJETO CONSTRUCCIÓN EN PAVIMENTO RIGIDO E\nINTERVENCION DE ANDENES EN LA CALLE 4 ENTRE CARRERA 3 Y 2 Y PAVIMENTACION EN\nCONCRETO RIGIDO DE LA CALLE 9 ENTRE CARRERA 4 Y 3 EN LA ZONA URBANA DEL\nMUNICIPIO DE SAN SEBASTIAN DE MARIQUITA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "119823996",
-  "fecha_de_recepcion_de": "2026-12-16T07:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-30T17:15:31.235",
-  "duracion": "5",
+  "precio_base": "80134139",
+  "fecha_de_recepcion_de": "2026-12-17T07:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-01T16:52:29.634",
+  "duracion": "90",
   "unidad_de_duracion": "día(s)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11303177"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311113"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11452397",
-  "referencia_del_proceso": "CM-TA-010-2026",
-  "entidad": "MUNICIPIO DE TAME",
+  "id_del_proceso": "CO1.REQ.11463320",
+  "referencia_del_proceso": "CM-12-IN-001-2026",
+  "entidad": "DEPARTAMENTO DEL ARAUCA",
   "departamento_entidad": "Arauca",
-  "ciudad_entidad": "Tame",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN DE UN ESCENARIO DEPORTIVO PERTENECIENTE A LA INSTITUCIÓN EDUCATIVA ERNESTO RINCON DUCON; UBICADA EN EL CENTRO POBLADO EL",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN DE UN ESCENARIO DEPORTIVO PERTENECIENTE A LA INSTITUCIÓN EDUCATIVA ERNESTO RINCON DUCON, UBICADA EN EL CENTRO POBLADO EL BOTALÓN DEL MUNICIPIO DE TAME, DEPARTAMENTO DE ARAUCA",
+  "ciudad_entidad": "Arauca",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN Y ADECUACIÓN DE LA INFRAESTRUCTURA DEL CENTRO DE BIENESTAR DEL ADULTO MAYOR HOGAR VIDA; ÁREA URBANA DEL MUNICIPIO DE ARA",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN Y ADECUACIÓN DE LA INFRAESTRUCTURA DEL CENTRO DE BIENESTAR DEL ADULTO MAYOR HOGAR VIDA, ÁREA URBANA DEL MUNICIPIO DE ARAUQUITA, DEPARTAMENTO DE ARAUCA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "191520630",
-  "fecha_de_recepcion_de": "2026-12-16T07:30:00.000",
-  "fecha_de_publicacion_del": "2026-12-01T18:49:55.262",
+  "precio_base": "166979748",
+  "fecha_de_recepcion_de": "2026-12-17T07:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-03T20:03:11.576",
   "duracion": "6",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312180"
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11439072",
-  "referencia_del_proceso": "CM - SVNA - SPIM - 317 - 2026",
-  "entidad": "MUNICIPIO DE SARAVENA",
-  "departamento_entidad": "Arauca",
-  "ciudad_entidad": "Saravena",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL PARA EL PROYECTO: CONSTRUCCIÓN Y/O OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO Y ALCANTARILLADO SANITARIO EN EL BARRIO LIBERTADORES DEL MUNICIPI",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA EL PROYECTO: CONSTRUCCIÓN Y/O OPTIMIZACIÓN DEL SISTEMA DE ACUEDUCTO Y ALCANTARILLADO SANITARIO EN EL BARRIO LIBERTADORES DEL MUNICIPIO DE SARAVENA, DEPARTAMENTO DE ARAUCA",
+  "id_del_proceso": "CO1.REQ.11460868",
+  "referencia_del_proceso": "CM-002-2026",
+  "entidad": "CORPORACIÓN AUTÓNOMA REGIONAL PARA LA DEFENSA DE LA MESETA DE BUCARAMANGA",
+  "departamento_entidad": "Santander",
+  "ciudad_entidad": "No Definido",
+  "nombre_del_procedimiento": "INTERVENTORIA TECNICA; ADMINISTRATIVA Y FINANCIERA PARA EL CONTRATO DE OBRA CUYO OBJETO ES  CONSTRUCCIÓN DE OBRAS DE MITIGACIÓN DEL RIESGO PARA EL CONTROL DE LA EROSIÓN EN ZONAS PRIORIZADAS",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA Y FINANCIERA PARA EL CONTRATO DE OBRA CUYO OBJETO ES  CONSTRUCCIÓN DE OBRAS DE MITIGACIÓN DEL RIESGO PARA EL CONTROL DE LA EROSIÓN EN ZONAS PRIORIZADAS DEL MUNICIPIO DE BUCARAMANGA, DEFINIDAS POR LA CDMB, COMO APOYO AL CUMPLIMIENTO DE ÓRDENES, ACCIONES JUDICIALES Y ACTUACIONES PREVENTIVAS DE LOS ÓRGANOS DE CONTROL RELACIONADAS CON LA GESTIÓN DEL RIESGO. RA- INTERVENTORIA-01-26-02 .",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "109094837",
-  "fecha_de_recepcion_de": "2026-12-16T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-11-27T17:30:18.496",
-  "duracion": "3",
+  "precio_base": "1635496016",
+  "fecha_de_recepcion_de": "2026-12-17T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-02T06:54:27.559",
+  "duracion": "10",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11294382"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11314016"
   }
  }
 ]
