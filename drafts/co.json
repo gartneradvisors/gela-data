@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T11:54:42+00:00",
+ "asOf": "2026-12-17T21:28:54+00:00",
  "today": "2026-12-17",
  "sources": [
   {
@@ -34,8 +34,8 @@
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026",
    "ok": true,
-   "n": 46,
-   "dated": 46,
+   "n": 47,
+   "dated": 47,
    "error": null
   },
   {
@@ -43,8 +43,8 @@
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026",
    "ok": true,
-   "n": 8,
-   "dated": 8,
+   "n": 9,
+   "dated": 9,
    "error": null
   },
   {
@@ -102,6 +102,18 @@
    "url": "https://www.minhacienda.gov.co/documents/20119/2873514/20261126_PD_MJ_DT_Actualizacion_Prudencial_FE.pdf/92d0391d-8f1c-ae8f-ed2c-1e192d2723bf?t=1795755554653",
    "published": "2026-11-26",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "1546da7de5e2",
+   "src": "mincit-dec",
+   "entity": "MinCIT",
+   "kind": "decreto",
+   "title": "Proyecto de Decreto, \"por el cual se deroga el Decreto 1131 de 2026 y se establecen otras disposiciones",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/17-12-2026-pd-deroga-decreto-1131-de-2026-motos.aspx",
+   "published": "2026-12-17",
+   "from": "2026-12-18",
+   "until": "2027-01-01",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "b43957939989",
@@ -193,6 +205,18 @@
    "from": "2026-12-14",
    "until": "2026-12-24",
    "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "2c9d80ae2ee6",
+   "src": "mincit-res",
+   "entity": "MinCIT",
+   "kind": "decreto",
+   "title": "Proyecto de Resolución, \"por el cual se adiciona la Resolución 0326 del 2 de marzo de 2022 y se establece un mecanismo transitorio para garantizar el ejercicio de la función de instrucción disciplinaria en el Ministerio de Comercio, Industria y Turismo",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026/17-12-2026-pr-funcion-de-instruccion-disciplinaria.aspx",
+   "published": "2026-12-17",
+   "from": "2026-12-18",
+   "until": "2026-12-20",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "5fe8076613c5",

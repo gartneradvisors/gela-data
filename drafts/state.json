@@ -3234,6 +3234,34 @@
 "kind": "resolución",
 "from": "2026-12-16",
 "until": "2026-12-26"
+},
+"1546da7de5e2": {
+"id": "1546da7de5e2",
+"src": "mincit-dec",
+"entity": "MinCIT",
+"url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/17-12-2026-pd-deroga-decreto-1131-de-2026-motos.aspx",
+"firstSeen": "2026-12-17",
+"baseline": false,
+"title": "Proyecto de Decreto, \"por el cual se deroga el Decreto 1131 de 2026 y se establecen otras disposiciones",
+"lastSeen": "2026-12-17",
+"published": "2026-12-17",
+"from": "2026-12-18",
+"until": "2027-01-01",
+"kind": "decreto"
+},
+"2c9d80ae2ee6": {
+"id": "2c9d80ae2ee6",
+"src": "mincit-res",
+"entity": "MinCIT",
+"url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026/17-12-2026-pr-funcion-de-instruccion-disciplinaria.aspx",
+"firstSeen": "2026-12-17",
+"baseline": false,
+"title": "Proyecto de Resolución, \"por el cual se adiciona la Resolución 0326 del 2 de marzo de 2022 y se establece un mecanismo transitorio para garantizar el ejercicio de la función de instrucción disciplinaria en el Ministerio de Comercio, Industria y Turismo",
+"lastSeen": "2026-12-17",
+"published": "2026-12-17",
+"from": "2026-12-18",
+"until": "2026-12-20",
+"kind": "decreto"
 }
 },
 "baseline": {
