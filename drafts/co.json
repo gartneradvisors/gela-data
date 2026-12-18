@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-17T21:28:54+00:00",
- "today": "2026-12-17",
+ "asOf": "2026-12-18T11:34:41+00:00",
+ "today": "2026-12-18",
  "sources": [
   {
    "id": "minambiente",
@@ -52,8 +52,8 @@
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026",
    "ok": true,
-   "n": 12,
-   "dated": 12,
+   "n": 14,
+   "dated": 14,
    "error": null
   },
   {
@@ -205,6 +205,30 @@
    "from": "2026-12-14",
    "until": "2026-12-24",
    "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "826cc1770847",
+   "src": "mincit-cir",
+   "entity": "MinCIT",
+   "kind": "circular",
+   "title": "Proyecto de Circular para \"administración y distribución del contingente arancelario para la importación de autopartes y motopartes mediante el Instrumento Arancelario para el Mejoramiento Autopartista y Motopartista (IAMA), para el año 2027\". Se publica para recibir comentarios de la ciudadanía y d",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026/17-12-2026-pc-iama-2027.aspx",
+   "published": "2026-12-17",
+   "from": "2026-12-18",
+   "until": "2026-12-22",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "2068a4f12198",
+   "src": "mincit-cir",
+   "entity": "MinCIT",
+   "kind": "circular",
+   "title": "Proyecto de Circular para \"distribución y administración del contingente de exportación de azúcar, panela y productos con contenido de azúcar dentro del acuerdo para la promoción comercial Colombia - Estados Unidos 2027\". Se publica para recibir comentarios de la ciudadanía y de los grupos de valor,",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026/17-12-2026-pc-exportacion-azucar-acuerdo-comercial.aspx",
+   "published": "2026-12-17",
+   "from": "2026-12-18",
+   "until": "2026-12-22",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "2c9d80ae2ee6",
@@ -784,30 +808,6 @@
    "from": "2026-10-19",
    "until": "2026-10-23",
    "firstSeen": "2026-10-19"
-  },
-  {
-   "id": "1e4dab23010f",
-   "src": "minhacienda",
-   "entity": "MinHacienda",
-   "kind": "decreto",
-   "title": "Proyecto de Decreto “Por el cual se adiciona el parágrafo 2 al artículo 437 y se modifica el inciso segundo del artículo 479 del Decreto 1165 de 2019",
-   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD%2BMJ_Transitos_aduaneros.pdf/a7ea8274-5f3a-807e-341e-7a27ad8430f3?t=1791498271979",
-   "published": "2026-10-08",
-   "from": "2026-10-08",
-   "until": "2026-10-18",
-   "firstSeen": "2026-10-10"
-  },
-  {
-   "id": "f6ca26be804b",
-   "src": "minhacienda",
-   "entity": "MinHacienda",
-   "kind": "decreto",
-   "title": "Proyecto de Decreto “Por el cual se adiciona el parágrafo 2 al artículo 437 y se modifica el inciso segundo del artículo 479 del Decreto 1165 de 2019",
-   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD%2BMJ_Transitos_aduaneros.pdf/a7ea8274-5f3a-807e-341e-7a27ad8430f3?t=1791480271979",
-   "published": "2026-10-08",
-   "from": "2026-10-08",
-   "until": "2026-10-18",
-   "firstSeen": "2026-11-03"
   }
  ]
 }
