@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11473238",
-  "referencia_del_proceso": "CAS-OAJ-CMA-0010-2026",
-  "entidad": "GOBERNACION DEL CASANARE",
-  "departamento_entidad": "Casanare",
-  "ciudad_entidad": "Yopal",
-  "nombre_del_procedimiento": "REALIZAR INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; JURÍDICA; FINANCIERA; CONTABLE Y AMBIENTAL A LA PRESTACIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR DE ACUERDO A LOS LINEAMIENTOS TÉCNICOS ESTABLECIDOS EN L",
-  "descripci_n_del_procedimiento": "REALIZAR INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, JURÍDICA, FINANCIERA, CONTABLE Y AMBIENTAL A LA PRESTACIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR DE ACUERDO A LOS LINEAMIENTOS TÉCNICOS ESTABLECIDOS EN LA RESOLUCIÓN 0003 DE 2026, PARA LOS ESTUDIANTES FOCALIZADOS DE LAS INSTITUCIONES ESTUDIANTES EDUCATIVAS OFICIALES  PRIORIZADAS POR EL DEPARTAMENTO DE CASANARE",
+  "id_del_proceso": "CO1.REQ.11470237",
+  "referencia_del_proceso": "ICCU - CM - 086 - 2026",
+  "entidad": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+  "departamento_entidad": "Distrito Capital de Bogotá",
+  "ciudad_entidad": "Bogotá",
+  "nombre_del_procedimiento": "Interventoria",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y LEGAL PARA LA CONSTRUCCIÓN DEL MULTICAMPUS UNIVERSITARIO DEL MUNICIPIO DE LA MESA, DEPARTAMENTO DE CUNDINAMARCA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "3158978479",
-  "fecha_de_recepcion_de": "2026-12-18T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-03T18:49:24.886",
-  "duracion": "8",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11471764",
-  "referencia_del_proceso": "CMA-004-2026",
-  "entidad": "ALCALDIA MUNICIPAL DE CHIA",
-  "departamento_entidad": "Cundinamarca",
-  "ciudad_entidad": "Chía",
-  "nombre_del_procedimiento": "INTERVENTORÍA INTEGRAL PARA LOS ESTUDIOS Y DISEÑOS TÉCNICOS A NIVEL DE DETALLE Y LICENCIAMIENTO Y CONSTRUCCIÓN DE SALONES COMUNALES Y ÁREAS DEPORTIVAS; CONFORME LOS PROYECTOS DETERMINADOS PARA PRESUPU",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA INTEGRAL PARA LOS ESTUDIOS Y DISEÑOS TÉCNICOS A NIVEL DE DETALLE Y LICENCIAMIENTO Y CONSTRUCCIÓN DE SALONES COMUNALES Y ÁREAS DEPORTIVAS, CONFORME LOS PROYECTOS DETERMINADOS PARA PRESUPUESTOS PARTICIPATIVOS DEL MUNICIPIO DE CHÍA",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "362245251",
-  "fecha_de_recepcion_de": "2026-12-18T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-03T17:51:41.794",
+  "precio_base": "1129341014",
+  "fecha_de_recepcion_de": "2026-12-21T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-03T15:21:32.899",
   "duracion": "10",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11324037"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11466965",
-  "referencia_del_proceso": "CAS-OAJ-CMA-0009-2026",
-  "entidad": "GOBERNACION DEL CASANARE",
-  "departamento_entidad": "Casanare",
-  "ciudad_entidad": "Yopal",
-  "nombre_del_procedimiento": "ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN DE LAS REDES DE GAS NATURAL DOMICILIARIO PARA LAS VEREDAS BANQUETAS Y COLMENA ZONA RURAL DEL MUNICIPIO DE VILLANUEVA; DEPARTAMENTO DE CASANARE.",
-  "descripci_n_del_procedimiento": "ESTUDIOS Y DISEÑOS PARA LA CONSTRUCCIÓN DE LAS REDES DE GAS NATURAL DOMICILIARIO PARA LAS VEREDAS BANQUETAS Y COLMENA ZONA RURAL DEL MUNICIPIO DE VILLANUEVA, DEPARTAMENTO DE CASANARE.",
+  "id_del_proceso": "CO1.REQ.11489202",
+  "referencia_del_proceso": "CMA-SVCH-SPI-577-2026",
+  "entidad": "MUNICIPIO DE SAN VICENTE DE CHUCURI",
+  "departamento_entidad": "Santander",
+  "ciudad_entidad": "San Vicente De Chucurí",
+  "nombre_del_procedimiento": "INTERVENTORIA AL  CONTRATO DE OBRA PUBLICA PARA LA CONSTRUCCION DEL PUENTE PEATONAL",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL AL CONTRATO CUYO OBJETO ES: CONTRATO DE OBRA PUBLICA PARA LA CONSTRUCCION DEL PUENTE PEATONAL DE ACCESO AL PARQUE MIRAFLORES, EN EL AREA URBANA DEL MUNICIPIO DE SAN VICENTE DE CHUCURI, SANTANDER",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "479518509",
-  "fecha_de_recepcion_de": "2026-12-18T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-02T21:55:39.456",
-  "duracion": "3",
+  "precio_base": "124949202",
+  "fecha_de_recepcion_de": "2026-12-21T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-07T17:04:58.707",
+  "duracion": "5",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11319852"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11341519"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11524941",
+  "referencia_del_proceso": "CM-001-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO DE MARQUETALIA",
+  "departamento_entidad": "Caldas",
+  "ciudad_entidad": "Marquetalia",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; JURÍDICA DE OBRAS DE MEJORAMIENTO; OPTIMIZACIÓN Y AMPLIACIÓN DE REDES DE ACUEDUCTO Y ALCANTARILLADO EN LA CALLE 4 ENTRE CARRERAS 2 Y 5 PARQUE A LA ALDEA DEL MUNI",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, JURÍDICA DE OBRAS DE MEJORAMIENTO, OPTIMIZACIÓN Y AMPLIACIÓN DE REDES DE ACUEDUCTO Y ALCANTARILLADO EN LA CALLE 4 ENTRE CARRERAS 2 Y 5 PARQUE A LA ALDEA DEL MUNICIPIO DE MARQUETALIA, CALDAS",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "205520413",
+  "fecha_de_recepcion_de": "2026-12-21T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-16T15:45:31.838",
+  "duracion": "135",
+  "unidad_de_duracion": "día(s)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11377348"
   }
  }
 ]
