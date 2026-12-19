@@ -1,0 +1,55 @@
+name: XM mercado eléctrico (Colombia)
+
+on:
+  schedule:
+    # Cada día a las 12:20 UTC (07:20 en Colombia): XM ya publicó el día anterior.
+    - cron: '20 12 * * *'
+  workflow_dispatch:
+    inputs:
+      start:
+        description: 'Hasta dónde llega el histórico (AAAA-MM-DD)'
+        type: string
+        default: '2018-01-01'
+      only:
+        description: 'Solo estas métricas (MetricId separados por coma; vacío = todas)'
+        type: string
+        default: ''
+      budget:
+        description: 'Minutos de histórico en esta corrida'
+        type: string
+        default: '35'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gela-data-push
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Dependencias
+        run: pip install requests
+      - name: Bajar XM
+        run: >
+          python xm/update.py
+          --start "${{ inputs.start || '2018-01-01' }}"
+          --budget "${{ inputs.budget || '35' }}"
+          ${{ inputs.only && format('--only {0}', inputs.only) || '' }}
+      - name: Guardar si cambió
+        if: always()
+        run: |
+          git config user.name "gela-data bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add xm
+          python3 tools/guard.py --staged
+          git diff --cached --quiet && exit 0
+          git commit -m "XM mercado eléctrico ($(date -u +%F' '%H:%M))"
+          git pull --rebase origin main && git push
