@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-19T20:29:27+00:00",
- "today": "2026-12-19",
+ "asOf": "2026-12-20T11:03:31+00:00",
+ "today": "2026-12-20",
  "sources": [
   {
    "id": "minambiente",
@@ -15,10 +15,9 @@
    "id": "mininterior",
    "entity": "MinInterior",
    "url": "https://www.mininterior.gov.co/proyectos-de-decreto/",
-   "ok": true,
-   "n": 47,
-   "dated": 13,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: net::ERR_SOCKET_NOT_CONNECTED at https://www.mininterior.gov.co/proyectos-de-decreto/\nCall log:\n  - navigating to \"https://www.mininterior.gov.co/proyectos-de-decreto/\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "minhacienda",
@@ -69,10 +68,10 @@
    "id": "dian",
    "entity": "DIAN",
    "url": "https://www.dian.gov.co/normatividad/Paginas/ProyectosNormas.aspx",
-   "ok": true,
-   "n": 31,
-   "dated": 31,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "dated": 0,
+   "error": "La página no trajo proyectos (¿cambió el formato?)"
   },
   {
    "id": "dnp",
