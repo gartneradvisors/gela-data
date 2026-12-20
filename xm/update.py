@@ -150,6 +150,35 @@ def windows(start, end, days):
         a = b + timedelta(days=1)
 
 
+CODE_KEYS = ('code', 'Code', 'codigo', 'Codigo', 'Name', 'name', 'Nombre', 'nombre')
+
+
+def xm_code(v, entity):
+    """Código de la fila: XM lo llama distinto según la entidad (code, Name...). Si no hay ninguno
+    conocido, el primer texto que no sea número. Antes caía en el nombre de la entidad y los ríos,
+    embalses y áreas quedaban todos bajo un solo código (corregido 2026-12-20)."""
+    for k in CODE_KEYS:
+        if v.get(k) not in (None, ''):
+            return str(v[k])
+    for k, x in v.items():
+        if isinstance(x, str) and x.strip() and num(x) is None and not k.lower().startswith('hour'):
+            return x.strip()
+    return entity
+
+
+def save_debug(m, js, key):
+    """Una muestra cruda por granularidad y entidad (xm/debug/) para revisar el formato de XM."""
+    p = ROOT / 'debug' / f"{m['Type']}__{slug(m['Entity'])}.json"
+    if p.exists():
+        return
+    try:
+        it = (js.get('Items') or [])[0]
+        sample = {'metric': m['MetricId'], 'date': it.get('Date'), 'rows': (it.get(key) or [])[:3]}
+        write(p, sample)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def pull(m, a, b):
     """Una ventana de una serie -> {fecha: {código: valores}}."""
     ep, _, key = PERIODS[m['Type']]
@@ -157,9 +186,10 @@ def pull(m, a, b):
                    'StartDate': a.isoformat(), 'EndDate': b.isoformat(), 'Filter': []})
     if js is None:
         return None
+    save_debug(m, js, key)
     out = defaultdict(dict)
     for d, v in items(js, key):
-        code = str(v.get('code') or v.get('Code') or v.get('Id') or m['Entity'])
+        code = xm_code(v, m['Entity'])
         if m['Type'] == 'HourlyEntities':
             hs = [num(v.get(h)) for h in HOURS]
             hs = [x for x in hs if x is not None]

@@ -1,26 +1,6 @@
 {
  "series": {
-  "AporCaudal|Rio": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "AporCaudalMediHist|Rio": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "AporEner|Rio": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
   "AporEner|Sistema": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "AporEnerMediHist|Rio": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
    "fails": 0
@@ -45,17 +25,7 @@
    "back": "2026-01-01",
    "fails": 0
   },
-  "CapaUtilDiarEner|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
   "CapaUtilDiarEner|Sistema": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "CapaUtilDiarMasa|Embalse": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
    "fails": 0
@@ -135,17 +105,7 @@
    "back": "2026-01-01",
    "fails": 0
   },
-  "CompBolsaTIEEner|Agente": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
   "CompBolsaTIEEner|Sistema": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "CompBolsaTIEMoneda|Agente": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
    "fails": 0
@@ -305,26 +265,6 @@
    "back": "2026-01-01",
    "fails": 0
   },
-  "DemaNoAtenNoProg|Area": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "DemaNoAtenNoProg|Subarea": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "DemaNoAtenProg|Area": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "DemaNoAtenProg|Subarea": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
   "DemaOR|Agente": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
@@ -365,17 +305,7 @@
    "back": "2026-01-01",
    "fails": 0
   },
-  "DescMasa|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
   "DesvEner|Recurso": {
-   "recent": "2026-12-20",
-   "back": "2026-01-01",
-   "fails": 0
-  },
-  "DesvGenVariableDesp|Recurso": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
    "fails": 0
@@ -465,19 +395,9 @@
    "back": "2026-11-05",
    "fails": 0
   },
-  "ExpoEner|Enlace": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
-   "fails": 0
-  },
   "ExpoEner|Sistema": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
-   "fails": 0
-  },
-  "ExpoMoneda|Enlace": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
    "fails": 0
   },
   "ExpoMoneda|Sistema": {
@@ -540,19 +460,9 @@
    "back": "2026-11-05",
    "fails": 0
   },
-  "ImpoEner|Enlace": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
-   "fails": 0
-  },
   "ImpoEner|Sistema": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
-   "fails": 0
-  },
-  "ImpoMoneda|Enlace": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
    "fails": 0
   },
   "ImportMonedaCOP|Sistema": {
@@ -635,19 +545,9 @@
    "back": "2026-01-01",
    "fails": 0
   },
-  "PorcApor|Rio": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
-   "fails": 0
-  },
   "PorcApor|Sistema": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
-   "fails": 0
-  },
-  "PorcVoluUtilDiar|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
    "fails": 0
   },
   "PorcVoluUtilDiar|Sistema": {
@@ -885,24 +785,9 @@
    "back": "2026-01-01",
    "fails": 0
   },
-  "VertEner|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
-   "fails": 0
-  },
   "VertEner|Sistema": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
-   "fails": 0
-  },
-  "VertMasa|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
-   "fails": 0
-  },
-  "VolTurbMasa|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
    "fails": 0
   },
   "VolTurbMasa|Sistema": {
@@ -910,19 +795,9 @@
    "back": "2026-01-01",
    "fails": 0
   },
-  "VoluUtilDiarEner|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
-   "fails": 0
-  },
   "VoluUtilDiarEner|Sistema": {
    "recent": "2026-12-20",
    "back": "2026-01-01",
-   "fails": 0
-  },
-  "VoluUtilDiarMasa|Embalse": {
-   "recent": "2026-12-20",
-   "back": "2026-11-05",
    "fails": 0
   },
   "factorEmisionCO2e|Sistema": {
