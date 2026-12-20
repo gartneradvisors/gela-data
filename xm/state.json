@@ -2,127 +2,127 @@
  "series": {
   "AporEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "AporEnerMediHist|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CEE|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "CERE|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "CapEfecNeta|Recurso": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CapaUtilDiarEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CapaUtilDiarMasa|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CargMaxTPrima|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "CargMedTPrima|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "CargMinTPrima|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "CargoUsoSTN|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "CargoUsoSTR|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "ComContRespEner|Recurso": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "ComContRespEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsNaciEner|Agente": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsNaciEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsaIntEner|Agente": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsaIntEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsaIntMoneda|Agente": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsaIntMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsaNacMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsaTIEEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompBolsaTIEMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompContEner|Agente": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompContEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompContEnerNoReg|Agente": {
@@ -132,7 +132,7 @@
   },
   "CompContEnerNoReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompContEnerReg|Agente": {
@@ -142,7 +142,7 @@
   },
   "CompContEnerReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompContEnerSICEP|Agente": {
@@ -152,17 +152,17 @@
   },
   "CompContEnerSICEP|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompContMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CompNetArranPara|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "ConsCombAprox|RecursoComb": {
@@ -182,7 +182,7 @@
   },
   "CostMargDesp|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "CostRecNeg|Area": {
@@ -212,12 +212,12 @@
   },
   "DeltaInt|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DeltaNal|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaCome|Agente": {
@@ -232,7 +232,7 @@
   },
   "DemaCome|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaComeNoReg|Agente": {
@@ -247,7 +247,7 @@
   },
   "DemaComeNoReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaComeReg|Agente": {
@@ -257,12 +257,12 @@
   },
   "DemaComeReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaMaxPot|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaOR|Agente": {
@@ -277,7 +277,7 @@
   },
   "DemaReal|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaRealNoReg|Agente": {
@@ -287,7 +287,7 @@
   },
   "DemaRealNoReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaRealReg|Agente": {
@@ -297,12 +297,12 @@
   },
   "DemaRealReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DemaSIN|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DesvEner|Recurso": {
@@ -322,7 +322,7 @@
   },
   "DesvMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "DispoCome|Recurso": {
@@ -347,12 +347,12 @@
   },
   "ENFICC|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "EjecGarantRestr|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "EmisionesCH4|RecursoComb": {
@@ -377,17 +377,17 @@
   },
   "EscDemUPMEAlto|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "EscDemUPMEBajo|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "EscDemUPMEMedio|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "ExcedenteAGPE|Agente": {
@@ -397,27 +397,27 @@
   },
   "ExpoEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "ExpoMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "ExportMonedaUSD|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "FAER|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "FAZNI|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "Gene|Recurso": {
@@ -427,7 +427,7 @@
   },
   "Gene|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "GeneFueraMerito|Recurso": {
@@ -442,7 +442,7 @@
   },
   "GeneIdea|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "GeneProgDesp|Recurso": {
@@ -462,17 +462,17 @@
   },
   "ImpoEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "ImportMonedaCOP|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "ImportMonedaUSD|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "IndRecMargina|Recurso": {
@@ -492,12 +492,12 @@
   },
   "MC|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "MaxPrecOferNal|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "ObligEnerFirme|Recurso": {
@@ -507,12 +507,12 @@
   },
   "PPPrecBolsNaci|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PRONE|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "PerdidasEner|Agente": {
@@ -522,7 +522,7 @@
   },
   "PerdidasEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PerdidasEnerNoReg|Agente": {
@@ -532,7 +532,7 @@
   },
   "PerdidasEnerNoReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PerdidasEnerReg|Agente": {
@@ -542,27 +542,27 @@
   },
   "PerdidasEnerReg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PorcApor|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PorcVoluUtilDiar|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecBolsNaci|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecBolsNaciTX1|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecCargConf|Recurso": {
@@ -572,37 +572,37 @@
   },
   "PrecEsca|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecEscaAct|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecEscaInf|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecEscaMarg|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecEscaPon|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecEscaSup|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecFAZNI|Sistema": {
    "recent": "2026-12-20",
-   "back": "2024-01-01",
+   "back": "2023-01-01",
    "fails": 0
   },
   "PrecOferDesp|Recurso": {
@@ -617,22 +617,22 @@
   },
   "PrecPromCont|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecPromContNoRegu|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecPromContRegu|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "PrecTransBolsa|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "RecoNegEner|Recurso": {
@@ -657,37 +657,37 @@
   },
   "RemuRealIndiv|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "RentasCongestRestr|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "RespComerAGC|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "RestAliv|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "RestSinAliv|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "SnTIEFueraMerito|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "SnTIEMerito|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "TempAmbSolar|Recurso": {
@@ -707,7 +707,7 @@
   },
   "VentBolsNaciEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentBolsaIntEner|Agente": {
@@ -717,7 +717,7 @@
   },
   "VentBolsaIntEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentBolsaIntMoneda|Agente": {
@@ -727,7 +727,7 @@
   },
   "VentBolsaIntMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentBolsaTIEEner|Agente": {
@@ -737,7 +737,7 @@
   },
   "VentBolsaTIEEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentBolsaTIEMoneda|Agente": {
@@ -747,7 +747,7 @@
   },
   "VentBolsaTIEMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentContEner|Agente": {
@@ -757,7 +757,7 @@
   },
   "VentContEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentContEnerSICEP|Agente": {
@@ -767,7 +767,7 @@
   },
   "VentContEnerSICEP|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentContRespEner|Recurso": {
@@ -777,32 +777,157 @@
   },
   "VentContRespEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VentaBolsNaciMoneda|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VertEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VolTurbMasa|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "VoluUtilDiarEner|Sistema": {
    "recent": "2026-12-20",
-   "back": "2026-01-01",
+   "back": "2025-01-01",
    "fails": 0
   },
   "factorEmisionCO2e|Sistema": {
    "recent": "2026-12-20",
+   "back": "2025-01-01",
+   "fails": 0
+  },
+  "AporCaudal|Rio": {
+   "recent": "2026-12-20",
    "back": "2026-01-01",
+   "fails": 0
+  },
+  "AporCaudalMediHist|Rio": {
+   "recent": "2026-12-20",
+   "back": "2026-01-01",
+   "fails": 0
+  },
+  "AporEner|Rio": {
+   "recent": "2026-12-20",
+   "back": "2026-01-01",
+   "fails": 0
+  },
+  "AporEnerMediHist|Rio": {
+   "recent": "2026-12-20",
+   "back": "2026-01-01",
+   "fails": 0
+  },
+  "CapaUtilDiarEner|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-01-01",
+   "fails": 0
+  },
+  "CapaUtilDiarMasa|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-01-01",
+   "fails": 0
+  },
+  "CompBolsaTIEEner|Agente": {
+   "recent": "2026-12-20",
+   "back": "2026-01-01",
+   "fails": 0
+  },
+  "CompBolsaTIEMoneda|Agente": {
+   "recent": "2026-12-20",
+   "back": "2026-01-01",
+   "fails": 0
+  },
+  "DemaNoAtenNoProg|Area": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "DemaNoAtenNoProg|Subarea": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "DemaNoAtenProg|Area": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "DemaNoAtenProg|Subarea": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "DescMasa|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "DesvGenVariableDesp|Recurso": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "ExpoEner|Enlace": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "ExpoMoneda|Enlace": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "ImpoEner|Enlace": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "ImpoMoneda|Enlace": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "PorcApor|Rio": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "PorcVoluUtilDiar|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "VertEner|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "VertMasa|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "VolTurbMasa|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "VoluUtilDiarEner|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
+   "fails": 0
+  },
+  "VoluUtilDiarMasa|Embalse": {
+   "recent": "2026-12-20",
+   "back": "2026-11-05",
    "fails": 0
   }
  }
