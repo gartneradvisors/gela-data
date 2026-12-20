@@ -302,6 +302,25 @@ def build_sistema(metrics):
     return len(cols), len(dates)
 
 
+def build_names():
+    """Código -> nombre desde los listados (recursos, agentes, embalses, ríos...), para los desplegables."""
+    names = {}
+    for p in sorted((ROOT / 'lists').glob('*.json')):
+        try:
+            rows = json.loads(p.read_text()).get('rows') or []
+        except Exception:  # noqa: BLE001
+            continue
+        for r in rows:
+            if not isinstance(r, dict):
+                continue
+            ck = next((k for k in r if k.lower() in ('code', 'codigo', 'código') or k.lower().endswith('code')), None)
+            nk = next((k for k in r if 'name' in k.lower() or 'nombre' in k.lower()), None)
+            if ck and nk and r.get(ck) and r.get(nk):
+                names.setdefault(str(r[ck]), str(r[nk]).strip())
+    write(ROOT / 'names.json', names)
+    return len(names)
+
+
 def write(p, obj):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(obj, ensure_ascii=False, separators=(',', ':')))
@@ -390,6 +409,7 @@ def main():
     # 4) Resúmenes para la app
     idx = build_index(metrics, state)
     ncols, ndates = build_sistema(metrics)
+    log(f'names.json: {build_names()} códigos con nombre')
     write(ROOT / 'index.json', {
         'updated': datetime.now(timezone.utc).isoformat(timespec='minutes'),
         'source': 'XM S.A. E.S.P., API pública servapibi.xm.com.co',
