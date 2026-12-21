@@ -150,6 +150,7 @@ def windows(start, end, days):
         a = b + timedelta(days=1)
 
 
+CODE_NAMES = {}   # nombres que XM manda dentro de la propia serie (p. ej. la actividad CIIU)
 CODE_KEYS = ('code', 'Code', 'codigo', 'Codigo', 'Name', 'name', 'Nombre', 'nombre')
 
 
@@ -190,6 +191,8 @@ def pull(m, a, b):
     out = defaultdict(dict)
     for d, v in items(js, key):
         code = xm_code(v, m['Entity'])
+        if v.get('Subactivity') and code not in CODE_NAMES:
+            CODE_NAMES[code] = str(v['Subactivity']).strip()
         if m['Type'] == 'HourlyEntities':
             hs = [num(v.get(h)) for h in HOURS]
             hs = [x for x in hs if x is not None]
@@ -414,6 +417,15 @@ def build_names():
             nk = next((k for k in r if 'name' in k.lower() or 'nombre' in k.lower()), None)
             if ck and nk and r.get(ck) and r.get(nk):
                 names.setdefault(str(r[ck]), str(r[nk]).strip())
+    old = ROOT / 'names.json'
+    if old.exists():   # los nombres de series (CIIU) solo llegan cuando se baja esa ventana: no se pierden
+        try:
+            for k, v in json.loads(old.read_text()).items():
+                names.setdefault(k, v)
+        except Exception:  # noqa: BLE001
+            pass
+    for k, v in CODE_NAMES.items():
+        names.setdefault(k, v)
     write(ROOT / 'names.json', names)
     return len(names)
 
