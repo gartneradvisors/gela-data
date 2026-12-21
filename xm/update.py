@@ -300,7 +300,7 @@ def is_energy(m):
     return '/' not in u and u.endswith('wh')
 
 
-def build_sistema(metrics):
+def build_sistema(metrics, by_src=()):
     """Todas las métricas a nivel Sistema, una columna por métrica, una fila por fecha."""
     cols, data = [], defaultdict(dict)
     for m in metrics:
@@ -324,12 +324,79 @@ def build_sistema(metrics):
                     any_val = True
         if any_val:
             cols.append(meta)
+    # Participación de cada fuente en la generación del día (%), para el Explorer y Whispers
+    for fm in by_src:
+        if fm['MetricId'] != 'Gene':
+            continue
+        d = series_dir(fm)
+        groups = set()
+        for p in sorted(d.glob('*.json')) if d.exists() else []:
+            js = json.loads(p.read_text())
+            for dt, row in zip(js['dates'], js['rows']):
+                tot = sum(v for v in row if isinstance(v, (int, float)))
+                if tot <= 0:
+                    continue
+                for g, v in zip(js['codes'], row):
+                    if isinstance(v, (int, float)):
+                        data[dt][f'GenePct_{g}'] = round(100 * v / tot, 2)
+                        groups.add(g)
+        for g in sorted(groups):
+            cols.append({'id': f'GenePct_{g}', 'name': f'Participación {g} en la generación (%)', 'unit': '%',
+                         'granularity': 'DailyEntities', 'derived': 'Gene por Recurso x EnerSource (GELA)'})
     dates = sorted(data)
     write(ROOT / 'sistema.json', {
         'updated': TODAY.isoformat(), 'whispers_since': WHISPERS_SINCE,
         'columns': cols, 'dates': dates,
         'rows': [[data[d].get(c['id']) for c in cols] for d in dates]})
     return len(cols), len(dates)
+
+
+# Fuente de cada planta (EnerSource de ListadoRecursos) -> grupo. Agrupación de GELA, no de XM.
+SOURCE_GROUP = {'AGUA': 'Hídrica', 'RAD SOLAR': 'Solar', 'VIENTO': 'Eólica', 'GAS': 'Gas', 'CARBON': 'Carbón',
+                'ACPM': 'Líquidos', 'COMBUSTOLEO': 'Líquidos', 'JET-A1': 'Líquidos', 'GLP': 'Líquidos',
+                'BAGAZO': 'Biomasa', 'BIOGAS': 'Biomasa', 'BIOMASA': 'Biomasa'}
+BY_SOURCE = ('Gene', 'GeneIdea', 'GeneProgDesp')
+
+
+def source_map():
+    p = ROOT / 'lists' / 'ListadoRecursos__Sistema.json'
+    if not p.exists():
+        return {}
+    out = {}
+    for r in json.loads(p.read_text()).get('rows') or []:
+        if isinstance(r, dict) and r.get('Code'):
+            src = str(r.get('EnerSource') or '').strip().upper()
+            out[str(r['Code'])] = SOURCE_GROUP.get(src, src.title() or 'Sin clasificar')
+    return out
+
+
+def build_by_source(metrics):
+    """Generación por fuente: suma diaria de cada planta (entidad Recurso) según su fuente de energía.
+    Deja xm/series/<Métrica>/Fuente/<año>.json (kWh por día) y la entrada en el catálogo."""
+    smap = source_map()
+    if not smap:
+        return []
+    extra = []
+    for mid in BY_SOURCE:
+        m = next((x for x in metrics if x.get('MetricId') == mid and x.get('Entity') == 'Recurso'), None)
+        d = series_dir(m) if m else None
+        if not d or not d.exists():
+            continue
+        fm = {'MetricId': mid, 'MetricName': f"{m.get('MetricName', mid).replace(' por Recurso', '')} por Fuente (suma de plantas, GELA)",
+              'Entity': 'Fuente', 'Type': 'DailyEntities', 'MetricUnits': m.get('MetricUnits'),
+              'MetricDescription': 'Suma diaria de la generación de cada planta según su fuente en ListadoRecursos de XM '
+                                   '(AGUA=Hídrica, RAD SOLAR=Solar, VIENTO=Eólica, GAS, CARBON, líquidos, biomasa).'}
+        for p in sorted(d.glob('*.json')):
+            js = json.loads(p.read_text())
+            agg = defaultdict(lambda: defaultdict(float))
+            for dt, row in zip(js['dates'], js['rows']):
+                for code, x in zip(js['codes'], row):
+                    v = x[0] if isinstance(x, list) else x
+                    if isinstance(v, (int, float)):
+                        agg[dt][smap.get(code, 'Sin clasificar')] += v
+            save_year(fm, int(p.stem), {dt: {k: round(v, 3) for k, v in g.items()} for dt, g in agg.items()})
+        extra.append(fm)
+    return extra
 
 
 def build_names():
@@ -437,8 +504,10 @@ def main():
     log(f'Histórico: {rounds} vuelta(s); quedan {len(pending)} series por completar hasta {start}')
 
     # 4) Resúmenes para la app
-    idx = build_index(metrics, state)
-    ncols, ndates = build_sistema(metrics)
+    by_src = build_by_source(metrics)
+    log(f'Generación por fuente: {len(by_src)} métricas')
+    idx = build_index(metrics + by_src, state)
+    ncols, ndates = build_sistema(metrics, by_src)
     log(f'names.json: {build_names()} códigos con nombre')
     write(ROOT / 'index.json', {
         'updated': datetime.now(timezone.utc).isoformat(timespec='minutes'),
