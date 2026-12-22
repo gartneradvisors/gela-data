@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T12:57:54+00:00",
+ "asOf": "2026-12-22T22:20:10+00:00",
  "today": "2026-12-22",
  "sources": [
   {
@@ -24,10 +24,10 @@
    "id": "minhacienda",
    "entity": "MinHacienda",
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-decretos",
-   "ok": false,
-   "n": 0,
-   "dated": 0,
-   "error": "La página no trajo proyectos (¿cambió el formato?)"
+   "ok": true,
+   "n": 8,
+   "dated": 7,
+   "error": null
   },
   {
    "id": "mincit-dec",
@@ -87,10 +87,9 @@
    "id": "minhacienda-res",
    "entity": "MinHacienda",
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "dated": 0,
-   "error": null
+   "error": "La página bloqueó la lectura (anti-bots); se reintenta en la próxima corrida"
   }
  ],
  "items": [
@@ -103,6 +102,17 @@
    "url": "https://www.minhacienda.gov.co/documents/20119/2873514/20261126_PD_MJ_DT_Actualizacion_Prudencial_FE.pdf/92d0391d-8f1c-ae8f-ed2c-1e192d2723bf?t=1795755554653",
    "published": "2026-11-26",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "3bd8a19650b6",
+   "src": "dian",
+   "entity": "DIAN",
+   "kind": "resolución",
+   "title": "Por la cual se establecen los lineamientos para el uso de los recursos y servicios tecnológicos de la Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN) y se deroga la Resolución 484 del 24 de enero de 2013",
+   "url": "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto-Resolucion-000000-de-23-12-2026.pdf",
+   "from": "2026-12-23",
+   "until": "2027-01-02",
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "1546da7de5e2",
