@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-21T23:49:52+00:00",
- "today": "2026-12-21",
+ "asOf": "2026-12-22T12:57:54+00:00",
+ "today": "2026-12-22",
  "sources": [
   {
    "id": "minambiente",
@@ -24,42 +24,46 @@
    "id": "minhacienda",
    "entity": "MinHacienda",
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-decretos",
-   "ok": true,
-   "n": 8,
-   "dated": 7,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "dated": 0,
+   "error": "La página no trajo proyectos (¿cambió el formato?)"
   },
   {
    "id": "mincit-dec",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 47,
+   "dated": 47,
+   "error": null
   },
   {
    "id": "mincit-res",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 9,
+   "dated": 9,
+   "error": null
   },
   {
    "id": "mincit-cir",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 14,
+   "dated": 14,
+   "error": null
   },
   {
    "id": "minenergia",
    "entity": "MinEnergía",
    "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://minenergia.gov.co/es/servicio-al-ciudadano/foros/\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 9,
+   "dated": 9,
+   "error": null
   },
   {
    "id": "dian",
@@ -83,9 +87,10 @@
    "id": "minhacienda-res",
    "entity": "MinHacienda",
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026",
-   "ok": false,
+   "ok": true,
    "n": 0,
-   "error": "La página bloqueó la lectura (anti-bots); se reintenta en la próxima corrida"
+   "dated": 0,
+   "error": null
   }
  ],
  "items": [
