@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-22T22:20:10+00:00",
- "today": "2026-12-22",
+ "asOf": "2026-12-23T12:38:50+00:00",
+ "today": "2026-12-23",
  "sources": [
   {
    "id": "minambiente",
@@ -808,17 +808,6 @@
    "until": "2026-10-24",
    "firstSeen": "2026-10-10",
    "summary": "Proyecto de Decreto Transparencia > Proyectos Normativos > Proyecto Decreto Cierra el 24 de octubre de 2026 De conformidad con lo establecido en el numeral 1 del artículo 2.1.2.5.1.4 del Decreto 1081 de 2015, Único Reglamentario del Sector Presidencia de la República, sustituido por el Decreto 385 de 2026, en armonía con el numeral 8 del artículo 8 de la Ley 1437 de 2011, que ordena publicar los proyectos de regulación elaborados para la firma del Presidente de la República, con el objeto de recibir opiniones, sugerencias o propuestas alternativas de la ciudadanía o grupos de interés, atentame"
-  },
-  {
-   "id": "b0a6bd71334b",
-   "src": "dian",
-   "entity": "DIAN",
-   "kind": "resolución",
-   "title": "Por la cual se modifica el título 3 de la Resolución 000227 del 23 de septiembre 2025, Única en Materia Tributaria, Aduanera y Cambiaria y se adicionan secciones y artículos al mencionado título",
-   "url": "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto Resolución 000000 de 19-10-2026.pdf",
-   "from": "2026-10-19",
-   "until": "2026-10-23",
-   "firstSeen": "2026-10-19"
   }
  ]
 }
