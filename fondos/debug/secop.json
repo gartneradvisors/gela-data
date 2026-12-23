@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11494244",
-  "referencia_del_proceso": "CMA-002-2026",
-  "entidad": "ALCALDIA MUNICIPIO DE ZIPAQUIRA",
-  "departamento_entidad": "Cundinamarca",
-  "ciudad_entidad": "Zipaquirá",
-  "nombre_del_procedimiento": "Actualizacion Gestion Riesgo",
-  "descripci_n_del_procedimiento": "CONSULTORIA PARA LA ACTUALIZACIÓN DE DOCUMENTOS DE GESTIÓN DEL RIESGO DEL MUNICIPIO DE ZIPAQUIRÁ",
+  "id_del_proceso": "CO1.REQ.11533479",
+  "referencia_del_proceso": "CM-06-RE-003-2026 (Presentación de oferta)",
+  "entidad": "DEPARTAMENTO DEL ARAUCA",
+  "departamento_entidad": "Arauca",
+  "ciudad_entidad": "Arauca",
+  "nombre_del_procedimiento": "INTERVENTORIA TECNICA; ADMINISTRATIVA; FINANCIERA Y JURIDICA DEL PROYECTO: PRESTACION DEL SERVICIO DE TRANSPORTE ESCOLAR PARA GARANTIZAR EL ACCESO Y PERMANENCIA DE LOS ESTUDIANTES EN LOS ESTABLECIMIEN",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA Y JURIDICA DEL PROYECTO: PRESTACION DEL SERVICIO DE TRANSPORTE ESCOLAR PARA GARANTIZAR EL ACCESO Y PERMANENCIA DE LOS ESTUDIANTES EN LOS ESTABLECIMIENTOS EDUCATIVOS OFICIALES DEL DEPARTAMENTO DE ARAUCA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "200000000",
-  "fecha_de_recepcion_de": "2026-12-22T07:30:00.000",
-  "fecha_de_publicacion_del": "2026-12-09T21:01:18.834",
-  "duracion": "6",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11348348"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11513362",
-  "referencia_del_proceso": "SVCMIN0010-26 (Presentación de oferta)",
-  "entidad": "GOBERNACION DEL HUILA*",
-  "departamento_entidad": "Huila",
-  "ciudad_entidad": "No Definido",
-  "nombre_del_procedimiento": "INTERVENTORIA TECNICA; ADMINISTRATIVA; FINANCIERA LEGAL Y AMBIENTAL AL PROYECTO DE MEJORAMIENTO DE VIA TERCIARIA MEDIANTE LA CONSTRUCCION DE PLACA HUELLA EN LA VIA CRUCE RUTA 45 CRUCE  (Presentación d",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA LEGAL Y AMBIENTAL AL PROYECTO DE MEJORAMIENTO DE VIA TERCIARIA MEDIANTE LA CONSTRUCCION DE PLACA HUELLA EN LA VIA CRUCE RUTA 45 CRUCE VIA ALTO PIRAVANTE, DEL MUNICIPIO DE CAMPOALEGRE DEPARTAMENTO DEL HUILA.",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "283754769",
-  "fecha_de_recepcion_de": "2026-12-22T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-14T16:16:32.324",
-  "duracion": "7",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11511656",
-  "referencia_del_proceso": "CMOAJC 006-2026 (Presentación de oferta)",
-  "entidad": "MUNICIPIO DE FLORENCIA",
-  "departamento_entidad": "Caquetá",
-  "ciudad_entidad": "Florencia",
-  "nombre_del_procedimiento": "ESTUDIOS Y DISEÑOS PARA PROYECTOS DE INFRAESTRUCTURA VIAL Y SOCIAL EN EL MUNICIPIO DE FLORENCIA; DEPARTAMENTO DEL CAQUETÁ (Presentación de oferta)",
-  "descripci_n_del_procedimiento": "ESTUDIOS Y DISEÑOS PARA PROYECTOS DE INFRAESTRUCTURA VIAL Y SOCIAL EN EL MUNICIPIO DE FLORENCIA, DEPARTAMENTO DEL CAQUETÁ",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "250000000",
-  "fecha_de_recepcion_de": "2026-12-22T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-14T15:29:28.643",
+  "precio_base": "594022100",
+  "fecha_de_recepcion_de": "2026-12-23T07:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-18T12:03:56.441",
   "duracion": "5",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385553"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11528891",
+  "referencia_del_proceso": "CMA-004-2026 (Presentación de oferta)",
+  "entidad": "ALCALDIA DE AGUACHICA",
+  "departamento_entidad": "Cesar",
+  "ciudad_entidad": "Aguachica",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; AMBIENTAL Y SOCIAL AL PROYECTO DE RESTAURACIÓN ECOLÓGICA PARTICIPATIVA EN ÁREAS ESTRATÉGICAS DEL MUNICIPIO DE AGUACHICA; DEPARTAMENTO DEL CESAR (Pres",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, AMBIENTAL Y SOCIAL AL PROYECTO DE RESTAURACIÓN ECOLÓGICA PARTICIPATIVA EN ÁREAS ESTRATÉGICAS DEL MUNICIPIO DE AGUACHICA, DEPARTAMENTO DEL CESAR",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "125738720",
+  "fecha_de_recepcion_de": "2026-12-23T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-17T12:12:55.442",
+  "duracion": "4",
+  "unidad_de_duracion": "Mes(es)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381446"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11488836",
+  "referencia_del_proceso": "AMJI CMA 005 DE 2026",
+  "entidad": "ALCALDIA MUNICIPAL DE LA JAGUA DE IBIRICO",
+  "departamento_entidad": "Cesar",
+  "ciudad_entidad": "La Jagua De Ibirico",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA y FINANCIERA A LA IMPLEMENTACIÓN DE UN SISTEMA DE ENERGÍA SOLAR FOTOVOLTAICA PARA LA MODERNIZACIÓN ENERGÉTICA DEL CENTRO ADMINISTRATIVO MUNICIPAL DE LA JAGUA DE I",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA y FINANCIERA A LA IMPLEMENTACIÓN DE UN SISTEMA DE ENERGÍA SOLAR FOTOVOLTAICA PARA LA MODERNIZACIÓN ENERGÉTICA DEL CENTRO ADMINISTRATIVO MUNICIPAL DE LA JAGUA DE IBIRICO, CESAR.",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "216703562",
+  "fecha_de_recepcion_de": "2026-12-23T08:30:00.000",
+  "fecha_de_publicacion_del": "2026-12-07T16:21:41.908",
+  "duracion": "0",
+  "unidad_de_duracion": "día(s)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11341090"
   }
  }
 ]
