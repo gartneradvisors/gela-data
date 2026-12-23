@@ -3303,6 +3303,20 @@
 "kind": "resolución",
 "from": "2026-12-23",
 "until": "2027-01-02"
+},
+"97b48fb42cdc": {
+"id": "97b48fb42cdc",
+"src": "minhacienda",
+"entity": "MinHacienda",
+"url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD%2BMJ_231226.pdf/b6dc70d4-1ad3-8337-1ce5-c7e027776d33?t=1798033760560",
+"firstSeen": "2026-12-23",
+"baseline": false,
+"title": "Proyecto de Decreto “ Por el cual se ordena la emisión de “ Títulos de Tesorería (TES) Clase B",
+"lastSeen": "2026-12-23",
+"published": "2026-12-23",
+"from": "2026-12-23",
+"until": "2026-12-27",
+"kind": "decreto"
 }
 },
 "baseline": {
