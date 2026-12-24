@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T12:47:31+00:00",
+ "asOf": "2026-12-24T22:13:20+00:00",
  "today": "2026-12-24",
  "sources": [
   {
@@ -8,7 +8,7 @@
    "url": "https://www.minambiente.gov.co/consulta/feed/",
    "ok": true,
    "n": 11,
-   "dated": 6,
+   "dated": 7,
    "error": null
   },
   {
@@ -78,9 +78,10 @@
    "id": "dnp",
    "entity": "DNP",
    "url": "https://www.dnp.gov.co/normativa/proyectos-de-normatividad",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.dnp.gov.co/normativa/proyectos-de-normatividad\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 5,
+   "dated": 5,
+   "error": null
   },
   {
    "id": "minhacienda-res",
@@ -101,6 +102,22 @@
    "url": "https://www.minhacienda.gov.co/documents/20119/2873514/20261126_PD_MJ_DT_Actualizacion_Prudencial_FE.pdf/92d0391d-8f1c-ae8f-ed2c-1e192d2723bf?t=1795755554653",
    "published": "2026-11-26",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "9903057772eb",
+   "src": "minambiente",
+   "entity": "MinAmbiente",
+   "kind": "otro",
+   "title": "Componente Programático del Programa de Transparencia y Ética Pública (PTEP) – Vigencia 2027",
+   "url": "https://www.minambiente.gov.co/consulta/componente-programatico-del-programa-de-transparencia-y-etica-publica-ptep-vigencia-2027/",
+   "docs": [
+    "https://www.minambiente.gov.co/wp-content/uploads/2026/12/PROGRAMA-DE-TRANSPARENCIA-Y-ETICA-PUBLICA.zip"
+   ],
+   "published": "2026-12-23",
+   "from": "2026-12-23",
+   "until": "2027-01-07",
+   "firstSeen": "2026-12-24",
+   "summary": "Saltar al contenido clave Nombre del proyecto: Componente Programático del Programa de Transparencia y Ética Pública (PTEP) – Vigencia 2027 Desde: 23-12-2026 Hasta: 07-01-2027 Contacto: dperalta@minambiente.gov.co; cacentenor@minambiente.gov.co Realice sus aportes Respuestas a comentarios Descargar Dependencia: Despacho Viceministro (a) de Políticas y Normalización Ambiental Contraste Reducir letra Aumentar letra Centro de relevo Ministerio de Ambiente y Desarrollo Sostenible Dirección ventanilla única de radicación: Calle 37 Nº 8-40, Bogotá DC Horario de atención: Lunes a Viernes de 8:00 am a"
   },
   {
    "id": "3bd8a19650b6",

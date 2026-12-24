@@ -2008,7 +2008,7 @@
 "firstSeen": "2026-10-10",
 "baseline": false,
 "title": "proyecto de Decreto “Por el cual se adiciona el Capítulo 4, al título 11, de la parte 2, del Libro 2, del Decreto Único Reglamentario del sector Administrativo de Planeación Nacional 1082 de 2015 en lo relacionado con la Comisión Intersectorial para la Cooperación y Asistencia Técnica Territorial",
-"lastSeen": "2026-12-23",
+"lastSeen": "2026-12-24",
 "from": "2026-05-20",
 "until": "2026-05-26",
 "kind": "decreto"
@@ -2021,7 +2021,7 @@
 "firstSeen": "2026-10-10",
 "baseline": false,
 "title": "proyecto de Decreto “Por el cual se modifican los artículos 2, 3, 4, 5, 6 y se adiciona un artículo 7 al Decreto 2972 de 2010 por el cual se crea la Comisión Técnica Nacional Intersectorial para la Salud Ambiental (CONASA)",
-"lastSeen": "2026-12-23",
+"lastSeen": "2026-12-24",
 "from": "2026-05-08",
 "until": "2026-05-22",
 "kind": "decreto"
@@ -2034,7 +2034,7 @@
 "firstSeen": "2026-10-10",
 "baseline": false,
 "title": "​El Departamento Nacional de Planeación, en cumplimiento de lo establecido en el numeral 8 del artículo 8 de la Ley 1437 de 20111, la Resolución interna No. 1022 del 2017 y el inciso 2 del articulo 10 del Acuerdo 01 de 20202 de la Comisión Rectora del SGR, publica el proyecto de Acuerdo “Por el cual",
-"lastSeen": "2026-12-23",
+"lastSeen": "2026-12-24",
 "from": "2026-04-02",
 "until": "2026-04-09",
 "kind": "decreto"
@@ -2047,7 +2047,7 @@
 "firstSeen": "2026-10-10",
 "baseline": false,
 "title": "proyecto de Decreto “Por el cual se modifican los Títulos 12 y 13 transitorios de la Parte 2 del Libro 1 del Decreto 1821 de 2020 Decreto Único Reglamentario del Sistema General de Regalías",
-"lastSeen": "2026-12-23",
+"lastSeen": "2026-12-24",
 "from": "2026-02-23",
 "until": "2026-02-27",
 "kind": "decreto"
@@ -2060,7 +2060,7 @@
 "firstSeen": "2026-10-10",
 "baseline": false,
 "title": "proyecto de Decreto “Por el cual se adiciona el Título 17 de la Parte 2 del Libro 2 del Decreto 1082 de 2015, Decreto Único Reglamentario del sector Administrativo de Planeación Nacional, con el fin de reglamentar el artículo 101 de la Ley 2294 de 2023, sobre las Asociaciones de Iniciativa Público Popular",
-"lastSeen": "2026-12-23",
+"lastSeen": "2026-12-24",
 "from": "2026-01-20",
 "until": "2026-01-24",
 "kind": "decreto"
@@ -3317,6 +3317,25 @@
 "from": "2026-12-23",
 "until": "2026-12-27",
 "kind": "decreto"
+},
+"9903057772eb": {
+"id": "9903057772eb",
+"src": "minambiente",
+"entity": "MinAmbiente",
+"url": "https://www.minambiente.gov.co/consulta/componente-programatico-del-programa-de-transparencia-y-etica-publica-ptep-vigencia-2027/",
+"firstSeen": "2026-12-24",
+"baseline": false,
+"title": "Componente Programático del Programa de Transparencia y Ética Pública (PTEP) – Vigencia 2027",
+"lastSeen": "2026-12-24",
+"published": "2026-12-23",
+"kind": "otro",
+"from": "2026-12-23",
+"until": "2027-01-07",
+"docs": [
+"https://www.minambiente.gov.co/wp-content/uploads/2026/12/PROGRAMA-DE-TRANSPARENCIA-Y-ETICA-PUBLICA.zip"
+],
+"summary": "Saltar al contenido clave Nombre del proyecto: Componente Programático del Programa de Transparencia y Ética Pública (PTEP) – Vigencia 2027 Desde: 23-12-2026 Hasta: 07-01-2027 Contacto: dperalta@minambiente.gov.co; cacentenor@minambiente.gov.co Realice sus aportes Respuestas a comentarios Descargar Dependencia: Despacho Viceministro (a) de Políticas y Normalización Ambiental Contraste Reducir letra Aumentar letra Centro de relevo Ministerio de Ambiente y Desarrollo Sostenible Dirección ventanilla única de radicación: Calle 37 Nº 8-40, Bogotá DC Horario de atención: Lunes a Viernes de 8:00 am a",
+"checked": "2026-12-24"
 }
 },
 "baseline": {
