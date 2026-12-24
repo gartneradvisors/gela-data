@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11533479",
-  "referencia_del_proceso": "CM-06-RE-003-2026 (Presentación de oferta)",
-  "entidad": "DEPARTAMENTO DEL ARAUCA",
-  "departamento_entidad": "Arauca",
-  "ciudad_entidad": "Arauca",
-  "nombre_del_procedimiento": "INTERVENTORIA TECNICA; ADMINISTRATIVA; FINANCIERA Y JURIDICA DEL PROYECTO: PRESTACION DEL SERVICIO DE TRANSPORTE ESCOLAR PARA GARANTIZAR EL ACCESO Y PERMANENCIA DE LOS ESTUDIANTES EN LOS ESTABLECIMIEN",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, ADMINISTRATIVA, FINANCIERA Y JURIDICA DEL PROYECTO: PRESTACION DEL SERVICIO DE TRANSPORTE ESCOLAR PARA GARANTIZAR EL ACCESO Y PERMANENCIA DE LOS ESTUDIANTES EN LOS ESTABLECIMIENTOS EDUCATIVOS OFICIALES DEL DEPARTAMENTO DE ARAUCA",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "594022100",
-  "fecha_de_recepcion_de": "2026-12-23T07:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-18T12:03:56.441",
-  "duracion": "5",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11385553"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11528891",
-  "referencia_del_proceso": "CMA-004-2026 (Presentación de oferta)",
-  "entidad": "ALCALDIA DE AGUACHICA",
-  "departamento_entidad": "Cesar",
-  "ciudad_entidad": "Aguachica",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; AMBIENTAL Y SOCIAL AL PROYECTO DE RESTAURACIÓN ECOLÓGICA PARTICIPATIVA EN ÁREAS ESTRATÉGICAS DEL MUNICIPIO DE AGUACHICA; DEPARTAMENTO DEL CESAR (Pres",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, AMBIENTAL Y SOCIAL AL PROYECTO DE RESTAURACIÓN ECOLÓGICA PARTICIPATIVA EN ÁREAS ESTRATÉGICAS DEL MUNICIPIO DE AGUACHICA, DEPARTAMENTO DEL CESAR",
-  "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "125738720",
-  "fecha_de_recepcion_de": "2026-12-23T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-17T12:12:55.442",
+  "id_del_proceso": "CO1.REQ.11535358",
+  "referencia_del_proceso": "MP-SGIS-MC-INT-063-2026",
+  "entidad": "MUNICIPIO DE PITALITO",
+  "departamento_entidad": "Huila",
+  "ciudad_entidad": "Pitalito",
+  "nombre_del_procedimiento": "INTERVENTORIA TECNICA ADMINISTRATIVA Y FINANCIERA DEL CONTRATO DE ESTUDIOS Y DISEÑOS PARA LA COSNTRUCCION DEL CENTRO DE BIENESTAR ANIMAL PUBLICO EN EL MUNICIPIO DE PITALITO",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA ADMINISTRATIVA Y FINANCIERA DEL CONTRATO DE ESTUDIOS Y DISEÑOS PARA LA COSNTRUCCION DEL CENTRO DE BIENESTAR ANIMAL PUBLICO EN EL MUNICIPIO DE PITALITO",
+  "modalidad_de_contratacion": "Mínima cuantía",
+  "precio_base": "34800000",
+  "fecha_de_recepcion_de": "2026-12-24T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-18T18:31:47.758",
   "duracion": "4",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11381446"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387586"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11488836",
-  "referencia_del_proceso": "AMJI CMA 005 DE 2026",
-  "entidad": "ALCALDIA MUNICIPAL DE LA JAGUA DE IBIRICO",
-  "departamento_entidad": "Cesar",
-  "ciudad_entidad": "La Jagua De Ibirico",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA y FINANCIERA A LA IMPLEMENTACIÓN DE UN SISTEMA DE ENERGÍA SOLAR FOTOVOLTAICA PARA LA MODERNIZACIÓN ENERGÉTICA DEL CENTRO ADMINISTRATIVO MUNICIPAL DE LA JAGUA DE I",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA y FINANCIERA A LA IMPLEMENTACIÓN DE UN SISTEMA DE ENERGÍA SOLAR FOTOVOLTAICA PARA LA MODERNIZACIÓN ENERGÉTICA DEL CENTRO ADMINISTRATIVO MUNICIPAL DE LA JAGUA DE IBIRICO, CESAR.",
+  "id_del_proceso": "CO1.REQ.11516754",
+  "referencia_del_proceso": "CM-SAPSB-05749-2026",
+  "entidad": "Gobernación Norte de Santander*",
+  "departamento_entidad": "Norte de Santander",
+  "ciudad_entidad": "Cúcuta",
+  "nombre_del_procedimiento": "INTERVENTORIA TECNICA; JURIDICA; FINANCIERA Y ADMINISTRATIVA A LA OPTIMIZACION ACUEDUCTO MUNICIPIO DE DURANIA; NORTE DE SANTANDER",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, JURIDICA, FINANCIERA Y ADMINISTRATIVA A LA OPTIMIZACION ACUEDUCTO MUNICIPIO DE DURANIA, NORTE DE SANTANDER",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "216703562",
-  "fecha_de_recepcion_de": "2026-12-23T08:30:00.000",
-  "fecha_de_publicacion_del": "2026-12-07T16:21:41.908",
-  "duracion": "0",
+  "precio_base": "211830302",
+  "fecha_de_recepcion_de": "2026-12-24T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-15T17:53:43.103",
+  "duracion": "8",
+  "unidad_de_duracion": "Mes(es)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11372718"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11537711",
+  "referencia_del_proceso": "CMA-002-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO DE SANTA ROSA DEL SUR",
+  "departamento_entidad": "Bolívar",
+  "ciudad_entidad": "Santa Rosa Del Sur",
+  "nombre_del_procedimiento": "CONSULTORÍA TÉCNICA ESPECIALIZADA (Presentación de oferta)",
+  "descripci_n_del_procedimiento": "CONSULTORÍA PARA LA ELABORACIÓN DEL DIAGNÓSTICO Y ESTUDIO TÉCNICO DE SEÑALIZACIÓN VIAL EN EL CASCO URBANO DEL MUNICIPIO DE SANTA ROSA DEL SUR, BOLÍVAR",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "120368500",
+  "fecha_de_recepcion_de": "2026-12-24T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-19T19:57:29.517",
+  "duracion": "45",
   "unidad_de_duracion": "día(s)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11341090"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11389710"
   }
  }
 ]
