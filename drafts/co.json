@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25T12:34:51+00:00",
+ "asOf": "2026-12-25T22:05:53+00:00",
  "today": "2026-12-25",
  "sources": [
   {
@@ -15,10 +15,9 @@
    "id": "mininterior",
    "entity": "MinInterior",
    "url": "https://www.mininterior.gov.co/proyectos-de-decreto/",
-   "ok": true,
-   "n": 47,
-   "dated": 13,
-   "error": null
+   "ok": false,
+   "n": 0,
+   "error": "Page.goto: net::ERR_SOCKET_NOT_CONNECTED at https://www.mininterior.gov.co/proyectos-de-decreto/\nCall log:\n  - navigating to \"https://www.mininterior.gov.co/proyectos-de-decreto/\", waiting until \"domcontentloaded\"\n"
   },
   {
    "id": "minhacienda",
@@ -33,33 +32,37 @@
    "id": "mincit-dec",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 47,
+   "dated": 47,
+   "error": null
   },
   {
    "id": "mincit-res",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 9,
+   "dated": 9,
+   "error": null
   },
   {
    "id": "mincit-cir",
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\nCall log:\n  - navigating to \"https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 14,
+   "dated": 14,
+   "error": null
   },
   {
    "id": "minenergia",
    "entity": "MinEnergía",
    "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://minenergia.gov.co/es/servicio-al-ciudadano/foros/\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 9,
+   "dated": 9,
+   "error": null
   },
   {
    "id": "dian",
@@ -184,6 +187,17 @@
    "from": "2026-12-15",
    "until": "2026-12-29",
    "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "45b9d0f6bddd",
+   "src": "minenergia",
+   "entity": "MinEnergía",
+   "kind": "circular",
+   "title": "proyecto de decreto \"Por el cual se adiciona un artículo transitorio al Decreto 1073 de 2015, Único Reglamentario del Sector Administrativo de Minas y Energía, en relación con la disponibilidad de gas natural para la generación térmica durante el período de baja hidrología determinado mediante la Circular 40071 de 2026 del Ministerio de Minas y Energía",
+   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/disponibilidad-gas-natural-para-generacion-termica-durante-periodo-de-baja-hidrologia-determinado-mediante-circular-40071-de-2026-mme/",
+   "from": "2026-12-24",
+   "until": "2026-12-29",
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "97b48fb42cdc",
