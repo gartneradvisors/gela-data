@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11535358",
-  "referencia_del_proceso": "MP-SGIS-MC-INT-063-2026",
-  "entidad": "MUNICIPIO DE PITALITO",
-  "departamento_entidad": "Huila",
-  "ciudad_entidad": "Pitalito",
-  "nombre_del_procedimiento": "INTERVENTORIA TECNICA ADMINISTRATIVA Y FINANCIERA DEL CONTRATO DE ESTUDIOS Y DISEÑOS PARA LA COSNTRUCCION DEL CENTRO DE BIENESTAR ANIMAL PUBLICO EN EL MUNICIPIO DE PITALITO",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA ADMINISTRATIVA Y FINANCIERA DEL CONTRATO DE ESTUDIOS Y DISEÑOS PARA LA COSNTRUCCION DEL CENTRO DE BIENESTAR ANIMAL PUBLICO EN EL MUNICIPIO DE PITALITO",
-  "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "34800000",
-  "fecha_de_recepcion_de": "2026-12-24T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-18T18:31:47.758",
-  "duracion": "4",
+  "id_del_proceso": "CO1.REQ.11513933",
+  "referencia_del_proceso": "GC-CM-082-2026 (Presentación de oferta)",
+  "entidad": "INSTITUTO COLOMBIANO AGROPECUARIO - ICA",
+  "departamento_entidad": "Distrito Capital de Bogotá",
+  "ciudad_entidad": "Bogotá",
+  "nombre_del_procedimiento": "CONTRATAR LOS SERVICIOS DE UN CORREDOR DE SEGUROS; LEGALMENTE CONSTITUIDO EN COLOMBIA; PARA QUE REALICE EL PROCESO DE CONTRATACIÓN DE LAS PÓLIZAS REQUERIDAS POR LA ENTIDAD; Y LE BRINDE ASESORÍA JURÍDI",
+  "descripci_n_del_procedimiento": "CONTRATAR LOS SERVICIOS DE UN CORREDOR DE SEGUROS, LEGALMENTE CONSTITUIDO EN COLOMBIA, PARA QUE REALICE EL PROCESO DE CONTRATACIÓN DE LAS PÓLIZAS REQUERIDAS POR LA ENTIDAD, Y LE BRINDE ASESORÍA JURÍDICA, TÉCNICA Y FINANCIERA INTEGRAL EN LA ADMINISTRACIÓN DEL PROGRAMA DE SEGUROS INSTITUCIONAL, DESTINADO A PROTEGER A LAS PERSONAS, LOS BIENES Y LOS INTERESES PATRIMONIALES DEL ICA, ASÍ COMO AQUELLOS POR LOS CUALES SEA O LLEGARE A SER LEGALMENTE RESPONSABLE",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "0",
+  "fecha_de_recepcion_de": "2026-12-25T08:30:00.000",
+  "fecha_de_publicacion_del": "2026-12-15T00:30:49.002",
+  "duracion": "12",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11387586"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11368339"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11516754",
-  "referencia_del_proceso": "CM-SAPSB-05749-2026",
-  "entidad": "Gobernación Norte de Santander*",
-  "departamento_entidad": "Norte de Santander",
-  "ciudad_entidad": "Cúcuta",
-  "nombre_del_procedimiento": "INTERVENTORIA TECNICA; JURIDICA; FINANCIERA Y ADMINISTRATIVA A LA OPTIMIZACION ACUEDUCTO MUNICIPIO DE DURANIA; NORTE DE SANTANDER",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TECNICA, JURIDICA, FINANCIERA Y ADMINISTRATIVA A LA OPTIMIZACION ACUEDUCTO MUNICIPIO DE DURANIA, NORTE DE SANTANDER",
+  "id_del_proceso": "CO1.REQ.11530401",
+  "referencia_del_proceso": "CM-003-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO DE PUERTO COLOMBIA",
+  "departamento_entidad": "Atlántico",
+  "ciudad_entidad": "No Definido",
+  "nombre_del_procedimiento": "INTERVENTORÍA A LA AMPLIACIÓN CONDUCCIÓN PLANTA DE TRATAMIENTO DE AGUA POTABLE LAS FLORES - TANQUE DE REBOMBEO SALGAR. TRAMO LOS MANATÍES - SALGAR (ISSA ABUCHAIBE) DEL SISTEMA DE ACUEDUCTO DEL MUNICIP",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA A LA AMPLIACIÓN CONDUCCIÓN PLANTA DE TRATAMIENTO DE AGUA POTABLE LAS FLORES - TANQUE DE REBOMBEO SALGAR. TRAMO LOS MANATÍES - SALGAR (ISSA ABUCHAIBE) DEL SISTEMA DE ACUEDUCTO DEL MUNICIPIO DE PUERTO COLOMBIA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "211830302",
-  "fecha_de_recepcion_de": "2026-12-24T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-15T17:53:43.103",
-  "duracion": "8",
+  "precio_base": "856621443",
+  "fecha_de_recepcion_de": "2026-12-28T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-17T15:49:43.445",
+  "duracion": "10",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11372718"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11382449"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11537711",
-  "referencia_del_proceso": "CMA-002-2026 (Presentación de oferta)",
-  "entidad": "MUNICIPIO DE SANTA ROSA DEL SUR",
-  "departamento_entidad": "Bolívar",
-  "ciudad_entidad": "Santa Rosa Del Sur",
-  "nombre_del_procedimiento": "CONSULTORÍA TÉCNICA ESPECIALIZADA (Presentación de oferta)",
-  "descripci_n_del_procedimiento": "CONSULTORÍA PARA LA ELABORACIÓN DEL DIAGNÓSTICO Y ESTUDIO TÉCNICO DE SEÑALIZACIÓN VIAL EN EL CASCO URBANO DEL MUNICIPIO DE SANTA ROSA DEL SUR, BOLÍVAR",
+  "id_del_proceso": "CO1.REQ.11526545",
+  "referencia_del_proceso": "CM-021-2026 (Presentación de oferta)",
+  "entidad": "INSTITUTO DE DEPORTES Y RECREACION DE MEDELLIN",
+  "departamento_entidad": "Antioquia",
+  "ciudad_entidad": "Medellín",
+  "nombre_del_procedimiento": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; CONTABLE; LEGAL; AMBIENTAL Y FINANCIERA PARA EL MEJORAMIENTO Y/O MANTENIMIENTO Y/O ADECUACIÓN DE LA INFRAESTRUCTURA FÍSICA DE LAS PLACAS POLIDEPORTIVAS Y ESCENAR",
+  "descripci_n_del_procedimiento": "INTERVENTORIA TÉCNICA, ADMINISTRATIVA, CONTABLE, LEGAL, AMBIENTAL Y FINANCIERA PARA EL MEJORAMIENTO Y/O MANTENIMIENTO Y/O ADECUACIÓN DE LA INFRAESTRUCTURA FÍSICA DE LAS PLACAS POLIDEPORTIVAS Y ESCENARIOS DEPORTIVOS Y RECREATIVOS, ASÍ COMO DE SUS AREAS COMPLEMENTARIAS, ADMINISTRADOS POR EL INDER MEDELLÍN.",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "120368500",
-  "fecha_de_recepcion_de": "2026-12-24T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-19T19:57:29.517",
-  "duracion": "45",
-  "unidad_de_duracion": "día(s)",
+  "precio_base": "495545776",
+  "fecha_de_recepcion_de": "2026-12-28T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-16T21:03:40.724",
+  "duracion": "5",
+  "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11389710"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378775"
   }
  }
 ]
