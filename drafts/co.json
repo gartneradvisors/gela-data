@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-25T22:05:53+00:00",
- "today": "2026-12-25",
+ "asOf": "2026-12-26T11:54:28+00:00",
+ "today": "2026-12-26",
  "sources": [
   {
    "id": "minambiente",
@@ -15,9 +15,10 @@
    "id": "mininterior",
    "entity": "MinInterior",
    "url": "https://www.mininterior.gov.co/proyectos-de-decreto/",
-   "ok": false,
-   "n": 0,
-   "error": "Page.goto: net::ERR_SOCKET_NOT_CONNECTED at https://www.mininterior.gov.co/proyectos-de-decreto/\nCall log:\n  - navigating to \"https://www.mininterior.gov.co/proyectos-de-decreto/\", waiting until \"domcontentloaded\"\n"
+   "ok": true,
+   "n": 47,
+   "dated": 13,
+   "error": null
   },
   {
    "id": "minhacienda",
@@ -790,28 +791,6 @@
    "from": "2026-10-15",
    "until": "2026-10-30",
    "firstSeen": "2026-11-03"
-  },
-  {
-   "id": "de20e3c8bbc5",
-   "src": "dian",
-   "entity": "DIAN",
-   "kind": "resolución",
-   "title": "Proyecto Resolución 000000 de 21-10-2026",
-   "url": "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto Resolución 000000 de 21-10-2026.pdf",
-   "from": "2026-10-21",
-   "until": "2026-10-26",
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "id": "c6d850f06c77",
-   "src": "minenergia",
-   "entity": "MinEnergía",
-   "kind": "resolución",
-   "title": "proyecto de resolución \"Por la cual se declara el inicio de un Racionamiento Programado de Gas Natural",
-   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/declarar-el-inicio-de-un-racionamiento-programado-de-gas-natural-261026/",
-   "from": "2026-10-26",
-   "until": "2026-10-26",
-   "firstSeen": "2026-10-27"
   }
  ]
 }
