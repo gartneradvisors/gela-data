@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-26T21:04:40+00:00",
- "today": "2026-12-26",
+ "asOf": "2026-12-27T12:01:38+00:00",
+ "today": "2026-12-27",
  "sources": [
   {
    "id": "minambiente",
@@ -87,9 +87,10 @@
    "id": "minhacienda-res",
    "entity": "MinHacienda",
    "url": "https://www.minhacienda.gov.co/normativa/proyectos-de-resolucion-circulares/2026",
-   "ok": false,
-   "n": 0,
-   "error": "La página bloqueó la lectura (anti-bots); se reintenta en la próxima corrida"
+   "ok": true,
+   "n": 6,
+   "dated": 5,
+   "error": null
   }
  ],
  "items": [
@@ -102,6 +103,16 @@
    "url": "https://www.minhacienda.gov.co/documents/20119/2873514/20261126_PD_MJ_DT_Actualizacion_Prudencial_FE.pdf/92d0391d-8f1c-ae8f-ed2c-1e192d2723bf?t=1795755554653",
    "published": "2026-11-26",
    "firstSeen": "2026-11-27"
+  },
+  {
+   "id": "bbb476b646d7",
+   "src": "minhacienda-res",
+   "entity": "MinHacienda",
+   "kind": "resolución",
+   "title": "Por medio de la cual se modifica el parámetro para la estimación de los retiros programados del literal d) del artículo 4° de la Resolución No 3099 de 2015 del Ministerio de Hacienda y Crédito Público abril 10, 2026 Modificar la fórmula para calcular el capital que debe acreditarse en una cuenta de ahorro individual, suficiente para cubrir vitaliciamente una pensión mínima, en la modalidad de reti",
+   "url": "https://www.minhacienda.gov.co/documents/20119/2110487/PR+formula+pensi%C3%B3n+m%C3%ADnima%2C+en+la+modalidad+de+retiro+programado..pdf/9f662a7e-b825-8ecd-886e-1d89f858897d?t=1775834423479",
+   "published": "2026-04-10",
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "9903057772eb",
@@ -291,6 +302,18 @@
    "from": "2026-12-18",
    "until": "2026-12-20",
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "063fbc4d18b5",
+   "src": "minhacienda-res",
+   "entity": "MinHacienda",
+   "kind": "resolución",
+   "title": "P.R - Por la cual se establecen las condiciones para la destinación, asignación, desembolso, ejecución, seguimiento, control y reintegro de los aportes no reembolsables autorizados mediante el Decreto 1380 de 2026”",
+   "url": "https://www.minhacienda.gov.co/documents/20119/3417562/Resoluci%C3%B3n+%2B+Memoria+J.pdf/aa7576bc-fa2f-f2e2-8309-eb43cc2824b4?t=1797017364947",
+   "published": "2026-12-11",
+   "from": "2026-12-11",
+   "until": "2026-12-19",
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "5fe8076613c5",
@@ -496,6 +519,18 @@
    "from": "2026-11-14",
    "until": "2026-11-28",
    "firstSeen": "2026-11-14"
+  },
+  {
+   "id": "efaeff51b451",
+   "src": "minhacienda-res",
+   "entity": "MinHacienda",
+   "kind": "resolución",
+   "title": "P.R - Por medio de la cual se adiciona un parágrafo al artículo 4 de la Resolución 3099 de 2015 del Ministerio de Hacienda y Crédito Público.",
+   "url": "https://www.minhacienda.gov.co/documents/20119/3417562/Resoluci%C3%B3n+mas+memoria+justificativa.pdf/ea752503-8ee9-7b04-98a0-097474dbbb48?t=1794607586111",
+   "published": "2026-11-13",
+   "from": "2026-11-13",
+   "until": "2026-11-28",
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "8c43ee410380",
