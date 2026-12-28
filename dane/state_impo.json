@@ -53,6 +53,24 @@
    "len": "553041192",
    "mod": null,
    "etag": null
+  },
+  "https://microdatos.dane.gov.co/index.php/catalog/856/download/24950": {
+   "name": "Impo_2026.zip",
+   "len": "622383605",
+   "mod": null,
+   "etag": null
+  },
+  "https://microdatos.dane.gov.co/index.php/catalog/856/download/24951": {
+   "name": "Impo_2025_2.zip",
+   "len": "375118098",
+   "mod": null,
+   "etag": null
+  },
+  "https://microdatos.dane.gov.co/index.php/catalog/856/download/24952": {
+   "name": "Impo_2025_1.zip",
+   "len": "338351369",
+   "mod": null,
+   "etag": null
   }
  }
 }

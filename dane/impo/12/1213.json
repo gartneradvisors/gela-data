@@ -1,0 +1,1 @@
+{"asOf":"2026-12-28T14:58:33+00:00","lastMonth":"2026-10","window":["2025-11","2026-10"],"unit":"USD","fields":["fob","cif","cifIndirecta"],"source":"DANE, microdatos de importaciones","codes":{"121300":{"ES":{"2026-10":[5149,7481,0]}}},"rates":{"121300":{"ES":{"cif":7481,"applied":0.0,"agreements":{"124":[1.0,0.0]}}}},"routes":{},"names":{}}
