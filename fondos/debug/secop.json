@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11545650",
-  "referencia_del_proceso": "MC-046-2026",
-  "entidad": "ALCALDIA MUNICIPIO DE CAJICA",
-  "departamento_entidad": "Cundinamarca",
-  "ciudad_entidad": "Cajicá",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) PARA EL CONTROL; SEGUIMIENTO Y VIGILANCIA DE LA EJECUCIÓN DEL CONTRATO DE OBRA PÚBLICA",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA, AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) PARA EL CONTROL, SEGUIMIENTO Y VIGILANCIA DE LA EJECUCIÓN DEL CONTRATO DE OBRA PÚBLICA CUYO OBJETO ES LA CONSTRUCCIÓN DEL COMPLEJO DEPORTIVO Y CULTURAL DE LA JUNTA DE ACCIÓN (JAC) SANTA INES EN EL MUNICIPIO DE CAJICÁ - CUNDINAMARCA EN EL MARCO DE LOS PRESUPUESTOS PARTICIPATIVOS BPIN 2024251260010",
-  "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "67201618",
-  "fecha_de_recepcion_de": "2026-12-28T07:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-22T19:22:23.508",
+  "id_del_proceso": "CO1.REQ.11474722",
+  "referencia_del_proceso": "SI-SI-CMA-013-2026",
+  "entidad": "MUNICIPIO DE BUCARAMANGA",
+  "departamento_entidad": "Santander",
+  "ciudad_entidad": "Bucaramanga",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA Y FINANCIERA PARA LOS  ESTUDIOS Y DISEÑOS PARA LA INSPECCION DETALLADA; DIAGNOSTICO; VULNERABILIDAD; REFORZAMIENTO ESTRUCTURAL Y DETERMINACION DE ACTIVIDADES DE M",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA Y FINANCIERA PARA LOS  ESTUDIOS Y DISEÑOS PARA LA INSPECCION DETALLADA, DIAGNOSTICO, VULNERABILIDAD, REFORZAMIENTO ESTRUCTURAL Y DETERMINACION DE ACTIVIDADES DE MANTENIMIENTO Y CONSERVACIÓN DE VIADUCTO PROVINCIAL ALEJANDRO GALVIS RAMIREZ EN EL MUNICIPIO DE BUCARAMANGA",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "395754536",
+  "fecha_de_recepcion_de": "2026-12-29T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-16T21:10:15.992",
   "duracion": "6",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398817"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11378781"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11545220",
-  "referencia_del_proceso": "MC-045-2026",
-  "entidad": "ALCALDIA MUNICIPIO DE CAJICA",
-  "departamento_entidad": "Cundinamarca",
-  "ciudad_entidad": "Cajicá",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA; JURÍDICA; AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) PARA EL CONTROL; SEGUIMIENTO Y VIGILANCIA DE LA EJECUCIÓN DEL CONTRATO DE OBRA PÚBLICA",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA, JURÍDICA, AMBIENTAL Y DE SEGURIDAD Y SALUD EN EL TRABAJO (SST) PARA EL CONTROL, SEGUIMIENTO Y VIGILANCIA DE LA EJECUCIÓN DEL CONTRATO DE OBRA PÚBLICA CUYO OBJETO ES LA CONSTRUCCIÓN DEL COMPLEJO CULTURAL DE LA JUNTA DE ACCIÓN (JAC) AGUANICA EN EL MUNICIPIO DE CAJICÁ - CUNDINAMARCA EN EL MARCO DE LOS PRESUPUESTOS PARTICIPATIVOS BPIN 2024251260010",
+  "id_del_proceso": "CO1.REQ.11546720",
+  "referencia_del_proceso": "MC-SI-047-2026",
+  "entidad": "MUNICIPIO DE MARIQUTA",
+  "departamento_entidad": "Tolima",
+  "ciudad_entidad": "Mariquita",
+  "nombre_del_procedimiento": "INTERVENTORIA ADMINISTRATIVA; TECNICA; FINANCIERA Y AMBIENTAL AL CONTRATO DE OBRA; QUE TIENE COMO OBJETO  CONSTRUCCIÓN DE PLACA HUELLAS PARA EL MEJORAMIENTO VIAL EN DIFERENTES SECTORES DEL MUNICIPIO",
+  "descripci_n_del_procedimiento": "CONTRATO DE INTERVENTORIA ADMINISTRATIVA, TECNICA, FINANCIERA Y AMBIENTAL AL CONTRATO DE OBRA, QUE TIENE COMO OBJETO  CONSTRUCCIÓN DE PLACA HUELLAS PARA EL MEJORAMIENTO VIAL EN DIFERENTES SECTORES DEL MUNICIPIO DE SAN SEBASTIAN DE MARIQUITA - TOLIMA",
   "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "77733163",
-  "fecha_de_recepcion_de": "2026-12-28T07:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-22T19:22:00.185",
-  "duracion": "6",
-  "unidad_de_duracion": "Mes(es)",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398911"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11547651",
-  "referencia_del_proceso": "M.C. 018 DE 2026",
-  "entidad": "CORPOBOYACA",
-  "departamento_entidad": "Boyacá",
-  "ciudad_entidad": "Tunja",
-  "nombre_del_procedimiento": "M.C. 018 DE 2026",
-  "descripci_n_del_procedimiento": "PRESTACIÓN DEL SERVICIO DE CONECTIVIDAD A INTERNET DEDICADO PARA LOS EQUIPOS DE CÓMPUTO DE LAS SEDES DE LA CORPORACIÓN AUTÓNOMA REGIONAL DE BOYACÁ, UBICADAS EN TUNJA, SOATÁ, SOCHA, PAUNA, MIRAFLORES Y AQUITANIA, DE CONFORMIDAD CON LAS ESPECIFICACIONES TÉCNICAS QUE OBRAN EN LOS ESTUDIOS PREVIOS - VIGENCIA FUTURA.",
-  "modalidad_de_contratacion": "Mínima cuantía",
-  "precio_base": "48827506",
-  "fecha_de_recepcion_de": "2026-12-28T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-23T00:12:38.161",
-  "duracion": "61",
+  "precio_base": "30309986",
+  "fecha_de_recepcion_de": "2026-12-29T09:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-22T19:52:35.227",
+  "duracion": "90",
   "unidad_de_duracion": "día(s)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398991"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11398922"
+  }
+ },
+ {
+  "id_del_proceso": "CO1.REQ.11507281",
+  "referencia_del_proceso": "SINF-CM-004-2026 (Presentación de oferta)",
+  "entidad": "MUNICIPIO DE PIEDECUESTA",
+  "departamento_entidad": "Santander",
+  "ciudad_entidad": "Piedecuesta",
+  "nombre_del_procedimiento": "INTERVENTORIA CONSTRUCCION DEL PUENTE VEHICULAR SOBRE EL RIO DE ORO (Presentación de oferta)",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL AL CONTRATO CUYO OBJETO ES CONSTRUCCION DEL PUENTE VEHICULAR SOBRE EL RIO DE ORO, QUE COMUNICA AL BARRIO NUEVA CANDELARIA CON EL MOLINO DEL MUNICIPIO DE PIEDECUESTA, SANTANDER.",
+  "modalidad_de_contratacion": "Concurso de méritos abierto",
+  "precio_base": "356916026",
+  "fecha_de_recepcion_de": "2026-12-29T10:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-11T20:16:09.046",
+  "duracion": "30",
+  "unidad_de_duracion": "día(s)",
+  "urlproceso": {
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11359493"
   }
  }
 ]
