@@ -3476,6 +3476,55 @@
 "kind": "decreto",
 "summary": "",
 "checked": "2026-12-29"
+},
+"74c545ea104a": {
+"id": "74c545ea104a",
+"src": "minambiente",
+"entity": "MinAmbiente",
+"url": "https://www.minambiente.gov.co/consulta/plan-de-accion-institucional-2027/",
+"firstSeen": "2026-12-29",
+"baseline": false,
+"title": "Plan de Acción Institucional 2027",
+"lastSeen": "2026-12-29",
+"published": "2026-12-29",
+"kind": "otro",
+"from": "2026-12-29",
+"until": "2027-01-14",
+"docs": [
+"https://www.minambiente.gov.co/wp-content/uploads/2026/12/Plan-de-Accion-2027-1.pdf"
+],
+"summary": "Saltar al contenido clave Nombre del proyecto: Plan de Acción Institucional 2027 Desde: 29-12-2026 Hasta: 14-01-2027 Contacto: olbautista@minambiente.gov.co; dmunoz@minambiente.gov.co Realice sus aportes Respuestas a comentarios Descargar Dependencia: Oficina Asesora de Planeación Contraste Reducir letra Aumentar letra Centro de relevo Ministerio de Ambiente y Desarrollo Sostenible Dirección ventanilla única de radicación: Calle 37 Nº 8-40, Bogotá DC Horario de atención: Lunes a Viernes de 8:00 am a 4:00 pm. Dirección de Atención Presencial de Servicio a la Ciudadanía: Calle 37 Nº 8-40, Bogotá",
+"checked": "2026-12-29"
+},
+"8b81c3c3d9e5": {
+"id": "8b81c3c3d9e5",
+"src": "minenergia",
+"entity": "MinEnergía",
+"url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/lineamientos-para-reporte-informacion-control-y-vigilancia-medida-de-exclusion-del-mecanismo-estabilizacion-fepc/",
+"firstSeen": "2026-12-29",
+"baseline": false,
+"title": "proyecto de resolución \"Por la cual se establecen los lineamientos para el reporte de información, el control y vigilancia de la medida de exclusión del mecanismo de estabilización del Fondo de Estabilización de Precios de los Combustibles (FEPC) de los combustibles líquidos derivados del petróleo utilizados como materia prima para la producción de otros combustibles derivados del petróleo, de que",
+"lastSeen": "2026-12-29",
+"from": "2026-12-29",
+"until": "2027-01-13",
+"kind": "resolución",
+"summary": "",
+"checked": "2026-12-29"
+},
+"2c05bec39b56": {
+"id": "2c05bec39b56",
+"src": "minenergia",
+"entity": "MinEnergía",
+"url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/prorrogar-la-vigencia-de-algunos-reglamentos-tecnicos-del-subsector-de-gas-combustible/",
+"firstSeen": "2026-12-29",
+"baseline": false,
+"title": "proyecto de resolución \"Por la cual se prorroga la vigencia de algunos reglamentos técnicos del subsector de gas combustible",
+"lastSeen": "2026-12-29",
+"from": "2026-12-29",
+"until": "2026-12-30",
+"kind": "resolución",
+"summary": "",
+"checked": "2026-12-29"
 }
 },
 "baseline": {
