@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29T01:15:35+00:00",
- "today": "2026-12-28",
+ "asOf": "2026-12-29T13:53:32+00:00",
+ "today": "2026-12-29",
  "sources": [
   {
    "id": "minambiente",
@@ -43,8 +43,8 @@
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026",
    "ok": true,
-   "n": 9,
-   "dated": 9,
+   "n": 10,
+   "dated": 10,
    "error": null
   },
   {
@@ -52,8 +52,8 @@
    "entity": "MinCIT",
    "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026",
    "ok": true,
-   "n": 14,
-   "dated": 14,
+   "n": 15,
+   "dated": 15,
    "error": null
   },
   {
@@ -104,6 +104,18 @@
    "firstSeen": "2026-12-27"
   },
   {
+   "id": "2661641080c6",
+   "src": "mincit-res",
+   "entity": "MinCIT",
+   "kind": "resolución",
+   "title": "Proyecto de Resolución, \"por la cual se reglamenta la acreditación de las condiciones previstas en el artículo 9 y se dictan disposiciones para la aplicación de las medidas de los artículos 10 a 16 del Decreto Legislativo 1418 de 2026",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026/28-12-2026-pr-decreto-legislativo-1418-de-2026.aspx",
+   "published": "2026-12-28",
+   "from": "2026-12-29",
+   "until": "2027-01-12",
+   "firstSeen": "2026-12-29"
+  },
+  {
    "id": "9903057772eb",
    "src": "minambiente",
    "entity": "MinAmbiente",
@@ -118,6 +130,18 @@
    "until": "2027-01-07",
    "firstSeen": "2026-12-24",
    "summary": "Saltar al contenido clave Nombre del proyecto: Componente Programático del Programa de Transparencia y Ética Pública (PTEP) – Vigencia 2027 Desde: 23-12-2026 Hasta: 07-01-2027 Contacto: dperalta@minambiente.gov.co; cacentenor@minambiente.gov.co Realice sus aportes Respuestas a comentarios Descargar Dependencia: Despacho Viceministro (a) de Políticas y Normalización Ambiental Contraste Reducir letra Aumentar letra Centro de relevo Ministerio de Ambiente y Desarrollo Sostenible Dirección ventanilla única de radicación: Calle 37 Nº 8-40, Bogotá DC Horario de atención: Lunes a Viernes de 8:00 am a"
+  },
+  {
+   "id": "e01a8db3acd0",
+   "src": "mincit-cir",
+   "entity": "MinCIT",
+   "kind": "circular",
+   "title": "Proyecto de Circular para \"administración de los contingentes de exportación de confitería y chocolates para Argentina, establecidos por el Decreto 666 de 2019 - Año 2027\". Se publica para recibir comentarios de la ciudadanía y de los grupos de valor, los cuales podrán remitirse a los correos electr",
+   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-circular-2026/28-12-2026-pc-chocolateria-argentina-2027.aspx",
+   "published": "2026-12-28",
+   "from": "2026-12-29",
+   "until": "2027-01-02",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "3bd8a19650b6",
@@ -152,6 +176,17 @@
    "from": "2026-12-16",
    "until": "2026-12-31",
    "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "c8ea846d06ad",
+   "src": "minenergia",
+   "entity": "MinEnergía",
+   "kind": "decreto",
+   "title": "proyecto de decreto \"Por el cual se adiciona transitoriamente la Sección 9 al Capítulo 2 del Título 3 de la Parte 2 del Libro 2 del Decreto 1073 de 2015, Decreto Único Reglamentario del Sector Administrativo de Minas y Energía, para adoptar un mecanismo competitivo de generación de respaldo",
+   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/adoptar-un-mecanismo-competitivo-de-generacion-de-respaldo/",
+   "from": "2026-12-28",
+   "until": "2026-12-31",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "c0910d3579ff",
