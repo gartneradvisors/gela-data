@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T13:11:37+00:00",
+ "asOf": "2026-12-30T23:56:14+00:00",
  "today": "2026-12-30",
  "sources": [
   {
@@ -7,7 +7,7 @@
    "entity": "MinAmbiente",
    "url": "https://www.minambiente.gov.co/consulta/feed/",
    "ok": true,
-   "n": 11,
+   "n": 10,
    "dated": 8,
    "error": null
   },
@@ -61,8 +61,8 @@
    "entity": "MinEnergía",
    "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/",
    "ok": true,
-   "n": 9,
-   "dated": 9,
+   "n": 10,
+   "dated": 10,
    "error": null
   },
   {
@@ -141,6 +141,17 @@
    "from": "2026-12-29",
    "until": "2027-01-12",
    "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "e17fe343e748",
+   "src": "minenergia",
+   "entity": "MinEnergía",
+   "kind": "resolución",
+   "title": "proyecto de resolución \"Por la cual se deroga la Resolución 40341 de 2026, “Por la cual se expide el Plan de Continuidad de combustibles líquidos derivados del petróleo y se adoptan unos proyectos con base en el Plan Indicativo de Abastecimiento de Combustibles Líquidos de la UPME",
+   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/derogar-la-resolucion-40341-de-2026/",
+   "from": "2026-12-30",
+   "until": "2027-01-09",
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "9903057772eb",

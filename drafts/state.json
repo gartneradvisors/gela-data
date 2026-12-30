@@ -3525,6 +3525,21 @@
 "kind": "resolución",
 "summary": "",
 "checked": "2026-12-30"
+},
+"e17fe343e748": {
+"id": "e17fe343e748",
+"src": "minenergia",
+"entity": "MinEnergía",
+"url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/derogar-la-resolucion-40341-de-2026/",
+"firstSeen": "2026-12-30",
+"baseline": false,
+"title": "proyecto de resolución \"Por la cual se deroga la Resolución 40341 de 2026, “Por la cual se expide el Plan de Continuidad de combustibles líquidos derivados del petróleo y se adoptan unos proyectos con base en el Plan Indicativo de Abastecimiento de Combustibles Líquidos de la UPME",
+"lastSeen": "2026-12-30",
+"from": "2026-12-30",
+"until": "2027-01-09",
+"kind": "resolución",
+"summary": "",
+"checked": "2026-12-30"
 }
 },
 "baseline": {
