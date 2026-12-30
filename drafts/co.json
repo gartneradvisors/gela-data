@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29T22:51:13+00:00",
- "today": "2026-12-29",
+ "asOf": "2026-12-30T13:11:37+00:00",
+ "today": "2026-12-30",
  "sources": [
   {
    "id": "minambiente",
@@ -852,42 +852,6 @@
    "from": "2026-10-31",
    "until": "2026-10-31",
    "firstSeen": "2026-11-01"
-  },
-  {
-   "id": "2e441c71faf0",
-   "src": "minhacienda",
-   "entity": "MinHacienda",
-   "kind": "decreto",
-   "title": "PD \"Por el cual se reglamenta el artículo 4 del Decreto Legislativo 1416 de 2026 en lo relacionado con las condiciones estatutarias y de gobierno corporativo de las sociedades por acciones simplificadas que emitan valores representativos de deuda en el segundo mercado en el marco del Estado de Emergencia Económica, Social y Ecológica.\"",
-   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD.+Deuda+SAS.pdf/b06d549b-aca8-044c-1a37-6c0eb25eafb5?t=1792077889170",
-   "published": "2026-10-15",
-   "from": "2026-10-15",
-   "until": "2026-10-30",
-   "firstSeen": "2026-10-15"
-  },
-  {
-   "id": "57d92ef0b657",
-   "src": "mincit-res",
-   "entity": "MinCIT",
-   "kind": "resolución",
-   "title": "Proyecto de Resolución, \"por medio de la cual se reglamentan los medios probatorios, el trámite para acreditar la afectación directa y el registro de beneficiarios de las medidas previstas en el Decreto 1418 de 2026",
-   "url": "https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-resolucion-2026/15-10-2026-pr-medios-probatorios-decreto-1418-de-2.aspx",
-   "published": "2026-10-15",
-   "from": "2026-10-16",
-   "until": "2026-10-30",
-   "firstSeen": "2026-10-16"
-  },
-  {
-   "id": "e55f06ab3691",
-   "src": "minhacienda",
-   "entity": "MinHacienda",
-   "kind": "decreto",
-   "title": "PD \"Por el cual se reglamenta el artículo 4 del Decreto Legislativo 1416 de 2026 en lo relacionado con las condiciones estatutarias y de gobierno corporativo de las sociedades por acciones simplificadas que emitan valores representativos de deuda en el segundo mercado en el marco del Estado de Emergencia Económica, Social y Ecológica.\"",
-   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD.+Deuda+SAS.pdf/b06d549b-aca8-044c-1a37-6c0eb25eafb5?t=1792059889170",
-   "published": "2026-10-15",
-   "from": "2026-10-15",
-   "until": "2026-10-30",
-   "firstSeen": "2026-11-03"
   }
  ]
 }
