@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-30T23:56:14+00:00",
- "today": "2026-12-30",
+ "asOf": "2026-12-31T13:26:04+00:00",
+ "today": "2026-12-31",
  "sources": [
   {
    "id": "minambiente",
@@ -225,6 +225,17 @@
    "from": "2026-12-28",
    "until": "2026-12-31",
    "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "5edc64a75bba",
+   "src": "minenergia",
+   "entity": "MinEnergía",
+   "kind": "resolución",
+   "title": "proyecto de resolución \"Por la cual se adopta una medida técnica de emergencia que modifica transitoriamente la Resolución 40284 de 2026 (RETIE) para el reconocimiento temporal de certificaciones internacionales de equipos solares fotovoltaicos para uso propio, ante el riesgo de desabastecimiento asociado al fenómeno de El Niño 2026-2027, y la validación documental condicionada de grupos electróge",
+   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/adoptar-una-medida-tecnica-de-emergencia-que-modifica-transitoriamente-la-resolucion-40284-de-2026-retie/",
+   "from": "2026-12-30",
+   "until": "2026-12-31",
+   "firstSeen": "2026-12-31"
   },
   {
    "id": "2c05bec39b56",
@@ -827,41 +838,6 @@
    "url": "https://www.dian.gov.co/normatividad/Proyectosnormas/Proyecto-Resolucion-000000-de-31-10-20262.pdf",
    "from": "2026-10-31",
    "until": "2026-11-02",
-   "firstSeen": "2026-11-01"
-  },
-  {
-   "id": "4359fd656bce",
-   "src": "minhacienda",
-   "entity": "MinHacienda",
-   "kind": "decreto",
-   "title": "PD \"Por el cual se sustituye el Título 17 del libro 2 parte 2 “Mecanismo de cobertura de deslizamiento del salario mínimo” del Decreto 1833 de 2016, por medio del cual se compilan las normas del Sistema General de Pensiones.”",
-   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD+normas+del+Sistema+General+de+Pensiones.pdf/1aa5ca68-d9bc-9115-7fcf-d0867e973322?t=1792207785553",
-   "published": "2026-10-16",
-   "from": "2026-10-16",
-   "until": "2026-10-31",
-   "firstSeen": "2026-10-17"
-  },
-  {
-   "id": "4265fbef1065",
-   "src": "minhacienda",
-   "entity": "MinHacienda",
-   "kind": "decreto",
-   "title": "PD \"Por el cual se sustituye el Título 17 del libro 2 parte 2 “Mecanismo de cobertura de deslizamiento del salario mínimo” del Decreto 1833 de 2016, por medio del cual se compilan las normas del Sistema General de Pensiones.”",
-   "url": "https://www.minhacienda.gov.co/documents/20119/2873514/PD+normas+del+Sistema+General+de+Pensiones.pdf/1aa5ca68-d9bc-9115-7fcf-d0867e973322?t=1792189785553",
-   "published": "2026-10-16",
-   "from": "2026-10-16",
-   "until": "2026-10-31",
-   "firstSeen": "2026-11-03"
-  },
-  {
-   "id": "ed9d61a6e13f",
-   "src": "minenergia",
-   "entity": "MinEnergía",
-   "kind": "resolución",
-   "title": "proyecto de resolución \"Por la cual se declara el cese del Racionamiento Programado de Gas Natural declarado mediante la Resolución 40585 del 26 de octubre de 2026",
-   "url": "https://minenergia.gov.co/es/servicio-al-ciudadano/foros/declarar-el-cese-del-racionamiento-programado-de-gas-natural/",
-   "from": "2026-10-31",
-   "until": "2026-10-31",
    "firstSeen": "2026-11-01"
   }
  ]
