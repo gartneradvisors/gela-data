@@ -1,56 +1,56 @@
 [
  {
-  "id_del_proceso": "CO1.REQ.11518138",
-  "referencia_del_proceso": "2000.46.03.009-2026",
-  "entidad": "VALLECAUCANA DE AGUAS S.A. E.S.P",
-  "departamento_entidad": "Valle del Cauca",
-  "ciudad_entidad": "Cali",
-  "nombre_del_procedimiento": "INTRVENTORIA",
-  "descripci_n_del_procedimiento": "CONTRATAR LA INTERVENTORÍA INTEGRAL TÉCNICA, ADMINISTRATIVA, FINANCIERA, CONTABLE, JURÍDICA Y AMBIENTAL A LOS CONTRATOS DE INTERVENTORÍA DERIVADOS DE LOS CONCURSOS DE MÉRITOS ABIERTOS No. 2000.46.03.003-2026 Y No. 2000.46.03.005-2026, CUYO ALCANCE COMPRENDE LA FORMULACIÓN, ESTRUCTURACIÓN, DIAGNÓSTICO Y ELABORACIÓN DE ESTUDIOS Y DISEÑOS DE PROYECTOS DE ACUEDUCTO, ALCANTARILLADO Y SOLUCIONES PARA EL MANEJO Y DISPOSICIÓN DE AGUAS RESIDUALES EN LOS MUNICIPIOS DE PALMIRA, TORO Y LA UNIÓN, DEPARTAMENT",
+  "id_del_proceso": "CO1.REQ.11525027",
+  "referencia_del_proceso": "DC-PDA-CMA-014-2026",
+  "entidad": "GOBERNACION DEL CAQUETA**",
+  "departamento_entidad": "Caquetá",
+  "ciudad_entidad": "No Definido",
+  "nombre_del_procedimiento": "CONSULTORÍA PARA LA ELABORACIÓN DE ESTUDIOS AMBIENTALES PARA EL TRÁMITE DE LA LICENCIA AMBIENTAL DEL PROYECTO: CONSTRUCCIÓN DEL RELLENO SANITARIO Y OBRAS COMPLEMENTARIAS EN EL MUNICIPIO DE CARTAGENA D",
+  "descripci_n_del_procedimiento": "CONSULTORÍA PARA LA ELABORACIÓN DE ESTUDIOS AMBIENTALES PARA EL TRÁMITE DE LA LICENCIA AMBIENTAL DEL PROYECTO: CONSTRUCCIÓN DEL RELLENO SANITARIO Y OBRAS COMPLEMENTARIAS EN EL MUNICIPIO DE CARTAGENA DEL CHAIRÁ DEPARTAMENTO DE CAQUETÁ",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "255842736",
-  "fecha_de_recepcion_de": "2026-12-30T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-15T19:35:52.988",
-  "duracion": "9",
+  "precio_base": "300000000",
+  "fecha_de_recepcion_de": "2026-12-31T08:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-18T06:43:09.267",
+  "duracion": "5",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11373023"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11384608"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11513020",
-  "referencia_del_proceso": "CM- MP-009-2026",
-  "entidad": "MUNICIPIO DE PLATO",
-  "departamento_entidad": "Magdalena",
-  "ciudad_entidad": "Plato",
-  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL; PARA EL PROYECTO: CONSTRUCCIÓN DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO DE CERRO GRANDE Y OPTIMIZACIÓN ENERGÉTICA DEL ACUEDUCTO DEL COR",
-  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL, PARA EL PROYECTO: CONSTRUCCIÓN DEL SISTEMA DE ACUEDUCTO DEL CORREGIMIENTO DE CERRO GRANDE Y OPTIMIZACIÓN ENERGÉTICA DEL ACUEDUCTO DEL CORREGIMIENTO DE SAN JOSÉ DE PURGATORIO, ZONA RURAL DEL MUNICIPIO DE PLATO",
+  "id_del_proceso": "CO1.REQ.11531224",
+  "referencia_del_proceso": "CM-DGEP-005-2026",
+  "entidad": "ALCALDIA DE GUAMAL - META",
+  "departamento_entidad": "Meta",
+  "ciudad_entidad": "Guamal",
+  "nombre_del_procedimiento": "FORMULAR LA POLÍTICA PÚBLICA DE EQUIDAD DE GÉNERO PARA LAS MUJERES DEL MUNICIPIO DE GUAMAL - META",
+  "descripci_n_del_procedimiento": "FORMULAR LA POLÍTICA PÚBLICA DE EQUIDAD DE GÉNERO PARA LAS MUJERES DEL MUNICIPIO DE GUAMAL - META",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "72800000",
-  "fecha_de_recepcion_de": "2026-12-30T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-14T15:20:12.112",
+  "precio_base": "79966810",
+  "fecha_de_recepcion_de": "2026-12-31T11:00:00.000",
+  "fecha_de_publicacion_del": "2026-12-17T18:06:24.170",
   "duracion": "4",
   "unidad_de_duracion": "Mes(es)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11366003"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383284"
   }
  },
  {
-  "id_del_proceso": "CO1.REQ.11519525",
-  "referencia_del_proceso": "MP-SGIS-CMA-INT-005-2026",
-  "entidad": "MUNICIPIO DE PITALITO",
-  "departamento_entidad": "Huila",
-  "ciudad_entidad": "Pitalito",
-  "nombre_del_procedimiento": "INTERVENTORIA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL DEL CONTRATO DE ESTUDIOS; DISEÑOS Y CONSTRUCCIÓN DE LA FASE I DEL CENTRO VIDA PUBLICO DEL MUNICIPIO DE PITALITO",
-  "descripci_n_del_procedimiento": "INTERVENTORIA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL DEL CONTRATO DE ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN DE LA FASE I DEL CENTRO VIDA PUBLICO DEL MUNICIPIO DE PITALITO",
+  "id_del_proceso": "CO1.REQ.11519465",
+  "referencia_del_proceso": "CM-FRL-SPI-001-2026",
+  "entidad": "MUNICIPIO DE FORTUL",
+  "departamento_entidad": "Arauca",
+  "ciudad_entidad": "Fortul",
+  "nombre_del_procedimiento": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL AL MEJORAMIENTO DE LA RED VIAL URBANA MEDIANTE LA CONSTRUCCIÓN DE PAVIMENTO RÍGIDO EN EL MUNICIPIO DE FORTUL; DEPARTAMENTO DE ARAUCA",
+  "descripci_n_del_procedimiento": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL AL MEJORAMIENTO DE LA RED VIAL URBANA MEDIANTE LA CONSTRUCCIÓN DE PAVIMENTO RÍGIDO EN EL MUNICIPIO DE FORTUL, DEPARTAMENTO DE ARAUCA",
   "modalidad_de_contratacion": "Concurso de méritos abierto",
-  "precio_base": "267772649",
-  "fecha_de_recepcion_de": "2026-12-30T08:00:00.000",
-  "fecha_de_publicacion_del": "2026-12-15T18:16:43.832",
-  "duracion": "10",
-  "unidad_de_duracion": "Mes(es)",
+  "precio_base": "105839731",
+  "fecha_de_recepcion_de": "2027-01-04T07:45:00.000",
+  "fecha_de_publicacion_del": "2026-12-15T17:13:22.919",
+  "duracion": "75",
+  "unidad_de_duracion": "día(s)",
   "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11372339"
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11372246"
   }
  }
 ]
