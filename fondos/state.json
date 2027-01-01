@@ -45,8 +45,8 @@
    "dates": []
   },
   "developpp": {
-   "hash": "c84abd5e5d899592",
-   "changedAt": "2026-12-31",
+   "hash": "111ed4606870f83f",
+   "changedAt": "2027-01-01",
    "firstSeen": "2026-12-03",
    "dates": []
   },
@@ -63,8 +63,8 @@
    "dates": []
   },
   "gif": {
-   "hash": "a85431f419efd52a",
-   "changedAt": null,
+   "hash": "d6e0033a6bc3d4af",
+   "changedAt": "2027-01-01",
    "firstSeen": "2026-12-03",
    "dates": []
   },
@@ -109,8 +109,8 @@
    "dates": []
   },
   "bonventure": {
-   "hash": "444787e2c65be381",
-   "changedAt": "2026-12-11",
+   "hash": "6daf5f5f9b05a9ca",
+   "changedAt": "2027-01-01",
    "firstSeen": "2026-12-03",
    "dates": []
   }
@@ -5494,6 +5494,7 @@
   "ted:881997-2026": "2026-12-31",
   "ted:882030-2026": "2026-12-31",
   "ungm:326799": "2026-12-31",
-  "ungm:326800": "2026-12-31"
+  "ungm:326800": "2026-12-31",
+  "ungm:326862": "2027-01-01"
  }
 }

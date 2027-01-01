@@ -263,134 +263,21 @@
  },
  {
   "apiVersion": "2.161",
-  "reference": "13328COMPETITIVE_CALLen",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596",
+  "reference": "12447COMPETITIVE_CALLen",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45114064",
   "contentType": "text/plain",
   "language": "en",
   "databaseLabel": "SEDIA",
   "database": "SEDIA",
-  "summary": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
+  "summary": "TU Graz GreenChips-EDU Scholarship",
   "weight": 3.0,
   "groupById": "1",
-  "content": "FuseNet Call for the Organisation of Mini-Workshops in Fusion",
+  "content": "TU Graz GreenChips-EDU Scholarship",
   "accessRestriction": false,
-  "checksum": "ABDE8BED77EAD1067E5B41AA57547333806EF57917ABBE1CC139EB41143F5F2D",
+  "checksum": "5671AA7978F1FFBF10B8F09D24075EFC84F0A87650BD571F09B968F31BC29FF1",
   "metadata": {
    "es_SortDate": [
-    "2026-02-18T00:00:00.000+0000"
+    "2025-12-01T00:00:00.000+0000"
    ],
    "beneficiaryAdministration": [
-    "<p>After viewing the terms and conditions, the FuseNet member institutions must submit their proposal to the FuseNet Executive Office. The submitted proposals will be evaluated by the FuseNet Board of Governors. The awarded institution will be notified via email of the decision.</p>"
-   ],
-   "sortStatus": [
-    "1"
-   ],
-   "description": [
-    "<p>As part of its activities, FuseNet supports the FuseNet member institutions with the organisation of mini-workshops. These are small-scale workshops that aim to connect young talents with experienced researchers. They have the set-up of masterclasses on a dedicated topic, include interaction between experts and students and are organised for either MSc or PhD students. Such events typically last 2–5 days. This call is for mini-workshops that are to be organised before the end of this year.</p>"
-   ],
-   "language": [
-    "en"
-   ],
-   "title": [
-    "Euratom-Adhoc-2021-2027"
-   ],
-   "type": [
-    "8"
-   ],
-   "esST_checksum": [
-    "ABDE8BED77EAD1067E5B41AA57547333806EF57917ABBE1CC139EB41143F5F2D"
-   ],
-   "duration": [
-    "Between 2 and 5 days"
-   ],
-   "destinationDetails": [
-    "<p>After viewing the terms and conditions, the FuseNet member institutions must submit their proposal to the FuseNet Executive Office. The submitted proposals will be evaluated by the FuseNet Board of Governors. The awarded institution will be notified via email of the decision.</p>"
-   ],
-   "esST_FileName": [
-    "file.txt"
-   ],
-   "ccm2Id": [
-    "43549596"
-   ],
-   "callccm2Id": [
-    "13328"
-   ],
-   "DATASOURCE": [
-    "SEDIA"
-   ],
-   "REFERENCE": [
-    "13328COMPETITIVE_CALLen"
-   ],
-   "projectAcronym": [
-    "EUROfusion"
-   ],
-   "callTitle": [
-    "FuseNet Call for the Organisation of Mini-Workshops in Fusion"
-   ],
-   "frameworkProgramme": [
-    "43298916"
-   ],
-   "budget": [
-    "10000"
-   ],
-   "identifier": [
-    "EURATOM-2021-ADHOC-IBA"
-   ],
-   "furtherInformation": [
-    "<p>The terms and conditions of the call are available at the FuseNet website:</p><p><u><a href=\"https://fusenet.eu/education/support/workshops\" rel=\"noopener noreferrer\" target=\"_blank\">https://fusenet.eu/education/support/workshops</a></u></p>"
-   ],
-   "caName": [
-    "FuseNet Call for the Organisation of Mini-Workshops in Fusion"
-   ],
-   "es_ContentType": [
-    "text/plain"
-   ],
-   "esDA_FirstIngestDate": [
-    "2026-02-19T12:59:40.163+0100"
-   ],
-   "programmePeriod": [
-    "2021 - 2027"
-   ],
-   "deadlineDate": [
-    "2026-12-31T23:59:00.000+0000"
-   ],
-   "esDA_IngestDate": [
-    "2026-05-19T14:05:28.745+0200"
-   ],
-   "closingDate": [
-    "2026-05-19T00:00:00Z"
-   ],
-   "url": [
-    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596"
-   ],
-   "es_Combine": [
-    "1"
-   ],
-   "esST_URL": [
-    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596"
-   ],
-   "esDA_QueueDate": [
-    "2026-05-19T14:05:28.728+0200"
-   ],
-   "projectName": [
-    "Implementation of activities described in the Roadmap to Fusion during Horizon Europe through a joint programme of the members of the EUROfusion consortium"
-   ],
-   "projectId": [
-    "101052200"
-   ],
-   "startDate": [
-    "2026-02-18T00:00:00.000+0000"
-   ],
-   "deadlineModel": [
-    "single-stage"
-   ],
-   "status": [
-    "31094502"
-   ]
-  },
-  "enrichedMetadata": {},
-  "children": [],
-  "highlightedFragments": [],
-  "citation": "Euratom-Adhoc-2021-2027. Available at: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/43549596"
- }
-]
+    "<h1 class=\"ql-align-center\"><strong>GreenChips-EDU Scholarship</strong></h1><h1><strong>1. Purpose of the call</strong></h1><h1><br></h1><p>The <a href=\"https://www.tugraz.at/projekte/greenchips-edu/home\" rel=\"noopener noreferrer\" target=\"_blank\">GreenChips-EDU Project</a> was launched in 2023 with the aim of supporting talents in sustainable semiconductor technologies across Europe. The project seeks to educate students and researchers, equipping them with knowledge that will contribute to eco-friendly chip design, energy-efficient manufacturing, and materials innovation for the future of the EU.</p><p>As part of this initiative, TU Graz is pleased to announce a call for applications for scholarships <strong>supporting Master’s students enrolled or planning to enroll in the relevant study programmes at TU Graz</strong>:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Electrical and Electronics Engineering</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Information and Computer Engineering</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Biomedical Engineering</li></ol><p>The scholarship is intended to provide financial support to students participating in academia-industry collaborations through <strong>mobility programmes</strong>. The goal is to foster cooperation between academia and industry and enrich the educational experience of students dedicated to advancing sustainable and innovative technologies in the electronics and microelectronics sectors.</p><p><br></p><h1><strong>2. Type of grants</strong></h1><h1><br></h1><p>The eligible expenses outlined in this document must be directly related to international and domestic mobility activities carried out at partner institutions participating in the GreenChips-EDU project. These mobility activities may also take place at industrial partner sites, including those that are not formal project partners, provided they align with the project's objectives and offer meaningful academic or professional engagement. In such cases, the mobility may take the form of professional training, enabling students to gain hands-on experience and develop practical skills within relevant industry settings.</p><p>University partner institutions include the following:</p><p><strong>Politecnico di Torino (PoliTo) </strong>– Italy</p><p><strong>Technische Universität Darmstadt (TUDa) </strong>– Germany</p><p><strong>Universitat Politècnica de Catalunya (UPC) </strong>– Spain</p><p><strong>Grenoble INP – UGA </strong>– France</p><p><strong>Universidade de Lisboa (ULisboa) </strong>– Portugal</p><p><strong>Carinthia University of Applied Sciences (CUAS) – Austria</strong></p><p>Industry, SME and research partners include:</p><p><strong>INESC ID </strong>– Portugal</p><p><strong>Joanneum Research </strong>– Austria</p><p><strong>Infineon Technologies Austria </strong>– Austria (and global)</p><p><strong>Končar Inem </strong>– Croatia</p><p><strong>Silicongate LDA </strong>– Portugal</p><p><strong>Aedvices Consulting </strong>– France</p><p><strong>RUSZ</strong> – Austria</p><p><strong>Business Konsens OG</strong> – Austria</p><p>This funding call offers six distinct types of grants. While students are permitted to apply for multiple grants, the total amount awarded to any individual must not exceed €10,000, regardless of the maximum limits assigned to each grant type. Financial aid may be provided in the form of reimbursement and/or a fixed amount granted in advance. Each type of grant specifies which of these funding methods applies.</p><p>The total funding available is <strong>€40,000.</strong></p><p>Students/applicants must disclose any other scholarships or fellowships they have already been awarded or are currently applying for at the time of submitting their application for this scholarship program. Additionally, they must inform us of any scholarships or fellowships they are granted thereafter.</p><p><br></p><h2>2.1. Coverage for tuition and registration fees</h2><h2><br></h2><p>Only semesters that commence before 30 June 2027 are considered eligible. Funding may be provided for up to a maximum of four consecutive semesters, covering credits taken both at TU Graz and at the mobility destination.</p><p><strong>Scope of coverage:</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Waiver of Tuition Fees for all first-time enrolled credits, provided they align with the academic path designed for the academic activity</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Coverage of any mandatory administrative fees</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Coverage of any optional fees, if they align with the goals of the scholarship programme</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>For students, enrolled in a double degree programme, tuitions and fees occurring at host institution</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>For students enrolled in a double degree programme, cost related to the issuance of the Master’s Degree certificate at both institutions (TU Graz and host institution)</li></ol><p><strong>Funding Limit:</strong></p><p>Under this grant type, each beneficiary may receive a maximum of <strong>€3,500</strong> as reimbursement.</p><p><br></p><h2>2.2. Coverage for participating specialised courses/trainings</h2><h2><br></h2><p>This grant type supports participation in specialization courses or training programmes offered by universities or industries affiliated with the GreenChips-EDU project. It is intended to complement international and domestic mobility activities. All expenses must be incurred <strong>before 30 June 2027.</strong></p><p><strong>Scope of coverage:</strong></p><p>These expenses are related to activities additional to those initially agreed upon for the mobility period. Examples of concepts that could be covered by the programme include:</p><p>· Courses beyond those offered by the TU Graz degree programme, such as specialisation courses, introductory training related to topics addressed in the Master’s thesis, or similar initiatives in the GreenChips-EDU thematic areas, are also eligible.</p><p>· Micro-credentials are also eligible for funding under the scholarship programme.</p><p><strong>Covered Expenses:</strong></p><p>Registration or tuition fees for extra courses, certification costs for micro-credentials, Material or software required for those additional courses, travel or accommodation if the course or training is held at a different location (if justified).</p><p><strong>Funding Limit:</strong></p><p>Under this grant type, each beneficiary may receive up to €1,500 as reimbursement. The grant type 2.2 grant includes a travel allowance of max. 500 €, including a daily scholarship rate (ranging from 5 -15 €, depending on the host country), and reimbursement of the course fees, up to a maximum of 1000 €.</p><p>An initial 80% of the funding will be disbursed upfront, with the remaining 20% released upon submission of the student’s report.</p><p><br></p><h2>2.3. Coverage for the costs of issuing documentation</h2><h2><br></h2><p>This grant type covers essential expenses related to obtaining the documentation required by the host institution, provided these are necessary for international mobility. All expenses must be incurred <strong>before 30 June 2027.</strong></p><p><strong>Covered Expenses:</strong></p><p>· Visa & Residence Permit Application and Issuance</p><p>– Costs associated with applying for and obtaining a visa/ residence permit.</p><p>· Insurance Coverage</p><p>– Expenses for life, health, accident, and civil liability insurance required during the mobility period.</p><p>· Language Accreditation</p><p>– Fees for language proficiency exams and official language certificates.</p><p>· Translation fees</p><p>– Costs for translations of required documents.</p><p><strong>Funding Limit:</strong></p><p>Under this grant type, each beneficiary may receive up to <strong>€1,000</strong> as reimbursement.</p><p><br></p><h2>2.4. Contribution to the costs of short-term mobility stays related to the Master's Degree</h2><h2><br></h2><p>This grant type supports short-term mobility expenses not covered by the Erasmus+ Programme. It specifically excludes participation in Blended Intensive Programmes (BIPs).</p><p><strong>Scope of Coverage: </strong></p><p>To be eligible for the grant, applicants must meet <strong>all </strong>of the following conditions:</p><p>All activities must be completed by 30 June 2027. The mobility period must typically be less than 2 months. The proposed activity must fall under one of the following eligible categories:</p><p>· Participation in international or domestic events, such as summer schools, workshops, or conferences.<
