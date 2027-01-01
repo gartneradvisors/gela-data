@@ -1,0 +1,1 @@
+{"metric":"CostMargDesp","entity":"Sistema","unit":"COP/kWh","granularity":"HourlyEntities","year":2027,"cell":["sum","mean","min","max","hours"],"codes":["Sistema"],"dates":["2027-01-01"],"rows":[[[11416.605,475.691875,97.392,618.605,24]]]}
